@@ -18,15 +18,11 @@
 * **Block 4**: Web Applications Programming
 * Final Project
 
-# Teachers
-
-* [Juan González-Gómez](https://github.com/Obijuan)
-
 # Students 
 
 TODO
 
-# Author
+# Teacher
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 

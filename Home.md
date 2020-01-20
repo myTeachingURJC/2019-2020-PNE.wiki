@@ -20,7 +20,6 @@
 
 # Teachers
 
-* [Boni García](https://github.com/bonigarcia)
 * [Juan González-Gómez](https://github.com/Obijuan)
 
 # Students 

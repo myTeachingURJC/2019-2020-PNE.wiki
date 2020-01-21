@@ -66,8 +66,6 @@
 * [](https://github.com/)
 
 
-TODO
-
 # Teacher
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

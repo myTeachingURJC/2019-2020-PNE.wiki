@@ -23,7 +23,7 @@
 * [Martina López González](https://github.com/MartinaLopez27)
 * [Ferran García Torres](https://github.com/ferran-garcia)  
 * [Lorena Aznaran Alcantara](https://github.com/lcaznaran)
-* [](https://github.com/)
+* [Costa Diaz Sanchez](https://github.com/costita)
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)

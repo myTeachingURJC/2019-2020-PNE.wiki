@@ -22,7 +22,7 @@
 # Students 
 * [Martina López González](https://github.com/MartinaLopez27)
 * [Ferran García Torres](https://github.com/ferran-garcia)  
-* [](https://github.com/)
+* [Lorena Aznaran Alcantara](https://github.com/lcaznaran)
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)

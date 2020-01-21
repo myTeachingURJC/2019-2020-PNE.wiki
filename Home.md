@@ -20,6 +20,13 @@
 * Final Project
 
 # Students 
+* [Martina López González](https://github.com/MartinaLopez27)
+* [Ferran García Torres](https://github.com/ferran-garcia)  
+* [](https://github.com/)
+* [](https://github.com/)
+* [](https://github.com/)
+* [](https://github.com/)
+* [](https://github.com/)
 
 TODO
 

@@ -53,14 +53,13 @@ All the process can be seen in this **animation**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
 
-**You are watching the Teacher's screen now!** My recomendation is that you put the Teacher's screen on your right, with its real size. Use the left space for working. The Teacher's desktop is in low resolution (because of the connection to the projector).Therefore you should have enough room in your screen for seeing all the details very clearly. You will not miss anything!
+**You are watching the Teacher's screen now!** My recomendation is that you place the **Teacher's screen** on your right in real size. Use the left space for working. The Teacher's desktop is in low resolution (because of the connection to the projector). Therefore you should have enough room in your screen for seeing all the details very clearly. You will not miss anything!
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
 
-El tener la ventana de profesor en tu escritorio también te permite **tomar pantallazos** en cualquier momento (tecla fn + Impr-Pant), o incluso **grabar vídeos**. ¡Tú decides! :-)
+Having the Teacher's windows on your desktop will allow you to **take screenshots** whenever you want or even **record your desktop**! It is your choice!
 
-¡Listos para empezar nuestro viaje!
-
+We are now ready to start our journey!
 
 # Introduction to Github
 

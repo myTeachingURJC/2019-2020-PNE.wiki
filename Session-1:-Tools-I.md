@@ -14,6 +14,7 @@
 
 * [Introduction](#introduction)  
 * [Watching the Teacher's screen on your computer](#watching-the-teachers-screen-on-your-computer)  
+* [Introduction to Github](#introduction-to-github)  
 
 TODO
 * [End of the session](#end-of-the-session)
@@ -61,7 +62,7 @@ Having the Teacher's windows on your desktop will allow you to **take screenshot
 
 We are now ready to start our journey!
 
-# Introduction to Github
+## Introduction to Github
 
 Modern **programming projects** have thousand of lines of code and hundred of **developers** working on them. It is necessary to use **powerful tools** to manage it: [The revision control systems](https://en.wikipedia.org/wiki/Repository_(version_control)). The projects are located into a **repository**
 

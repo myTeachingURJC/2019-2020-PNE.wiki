@@ -6,7 +6,7 @@
 * **Year**: 1st
 * **Semester**: 2Q
 * **Credits**: 6
-* **Room:**: 105 Aulario I, Alcorcon
+* **Room:**: 106 Aulario I, Alcorcon
 * **Description**: The subject will train the students the different techniques for programming computerized systems in network, in the field of Biomedicine
 
 # Contents

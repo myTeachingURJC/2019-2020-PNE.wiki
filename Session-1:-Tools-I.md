@@ -19,6 +19,7 @@
   * [Playing with repositories](#playing-with-repositories)  
   * [Wikis](#wikis)  
   * [Downloading all the files in a repo](#downloading-all-the-files-in-a-repo) 
+  * [Creating a working repo](#creating-our-working-repo)  
 
 TODO
 * [End of the session](#end-of-the-session)

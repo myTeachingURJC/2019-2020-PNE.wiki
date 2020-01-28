@@ -246,7 +246,17 @@ This window shows up. It is asking us for the location of our project in the rep
 
 We change to the Browser and go to our **working repo** main page at Github and click on the **Clone or download** button
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-08.png)
 
+Click on the **copy button** on the right side
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-09.png)
+
+Then move to the Pycharm Windows and paste the URL by pressing Ctrl-V on the keyboard:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-10.png)
+
+Then select below the **local folder** were you want to store your project. By default it is located in the **PycharmProjects** folder in your home. I will use the default folder. Click on the **Clone** button
 
 ** TODO **
 

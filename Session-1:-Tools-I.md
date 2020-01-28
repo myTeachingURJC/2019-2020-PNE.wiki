@@ -343,6 +343,10 @@ Select the first option: **Virtual Environmnet**. Check **New Environment** and 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-04.png)
 
+And click again on **OK** for closing the Settings Windows
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-05.png)
+
 
 
 

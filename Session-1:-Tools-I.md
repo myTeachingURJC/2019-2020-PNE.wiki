@@ -12,7 +12,8 @@
 
 # Contents
 
-* [Introduction](#introduction)
+* [Introduction](#introduction)  
+* [Watching the Teacher's screen on your computer](#watching-the-teachers-screen-on-your-computer)  
 
 TODO
 * [End of the session](#end-of-the-session)
@@ -30,6 +31,37 @@ But first, we need to learn about the tools we are going to use: [Github](https:
 
 ## Watching the Teacher's screen on your computer
 
+This Subject is mainly **practical**: the only way to learn how to program is programming! The Teacher will be using the computer all the time. In order to watch it better, you can **connect to the Teacher's desktop** to see all the stuff. Just follow this steps:
+
+(**Note for the Teacher**: Execute the script *share-screen*)
+
+* Click on the upper left corner, in the Activities menu
+* In the search box write: "Visor". You will see the icon in the left. Click on it
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
+
+* Aparece el **visor de escritorio** en blanco:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-02.png)
+
+Para conectarte haz lo siguiente:
+* Pincha en **Conectar** (en la parte superior)
+* Selecciona el **protocolo VNC** (si no lo estaba ya)
+* Pincha en **Buscar**: Aparecerán todos los equipos a los que te podrás conectar. Busca uno en el que ponga **Escritorio remoto de Obijuan**
+* Pincha en **Aceptar**
+* y por último en **Conectar**,en la parte inferior derecha
+
+En este GIF animado se resume todo el proceso
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
+
+**¡Ya ves la pantalla del profesor en tu escritorio!** Mi recomendación es que dejes la ventana del profesor a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio del profesor es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada :-)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
+
+El tener la ventana de profesor en tu escritorio también te permite **tomar pantallazos** en cualquier momento (tecla fn + Impr-Pant), o incluso **grabar vídeos**. ¡Tú decides! :-)
+
+¡Listos para empezar nuestro viaje!
 
 
 # Introduction to Github

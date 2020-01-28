@@ -25,6 +25,7 @@
   * [Cloning our working repo](#cloning-our-working-repo)  
   * [Our first commit to the repo](#our-first-commit-to-the-repo)  
 * [Hello world with Pycharm!](#hello-world-with-pycharm)
+  * []()
 
 TODO
 * [End of the session](#end-of-the-session)
@@ -322,7 +323,11 @@ If you go to your github repo page you will see your changes
 
 ## Hello world with Pycharm!
 
-Let's write our first python program in Pycharm. The first step is to configure the python environment. We have to chose which python interpreter to use. Go to **File/Setting** and click on the **Project:2019-2020-PNE-Practices/Project Interpreter** option
+Let's write our first python program in Pycharm. The first step is to configure the python environment.
+
+### Configuring the python environment
+
+We have to chose which python interpreter to use. Go to **File/Setting** and click on the **Project:2019-2020-PNE-Practices/Project Interpreter** option
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-01.png)
 

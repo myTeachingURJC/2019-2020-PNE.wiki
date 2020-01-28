@@ -181,7 +181,7 @@ This is the repository. Click on the link to enter: [2019-2020-PNE-Practices](ht
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/github-01.png)
 
-Están las **carpetas** correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
+You can see al the folders were you should store all your practices and work, as well as the **README.md** file. The firs step is to create a copy of this template repo in your Github's account. Press the green button: **Use this template**
 
 Nos aparece una pantalla nueva para **introducir el nombre del repositorio**. Usaremos el mismo nombre: **2019-2020-CSAAI-Practicas** y pinchamos en **Create repository from Template**
 

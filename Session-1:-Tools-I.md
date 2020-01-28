@@ -148,27 +148,29 @@ In this **animation** you can see our **journey** though the wiki
 
 ### Downloading all the files in a repo
 
-Además de bajarte ficheros individuales, puedes **descargarlos todos de golpe**. Vamos a hacer una prueba con este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (No usamos el de 3D-parts porque es muy grande y nos llevaría más tiempo)
+You can download either individual files from the repo or all of them. Let's try the second option with this repo [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (We do not use the previous repo because is too big and it will take us more time)
 
-Desde la **página principal del repositorio** pinchamos en el botón verde que pone **Clone or Donwload""
+In the **main page** of the repo, click on the **Clone or Download** green button
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-15.png)
 
-En la ventana que se despliga, pinchamos en la parte inferior donde pone **DONWLOAD ZIP**
+Select the **DOWNLOAD ZIP** option in the bottom of the new windows
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-16.png)
 
-El navegador nos mostrará la ventana con el **fichero a descargar**. Pinchamos en OK
+The browser will show us another window with the **file to download**. Click on the **OK** button
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-17.png)
+
+The complete process is shown in this animation
 
 El proceso lo vemos en esta **animación**: 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-18.gif)
 
-En la **carpeta de descargas** tendremos el fichero **RISC-V-FPGA.zip** con todos los ficheros y directorios de ese repositorio. Pero **¡OJO!**. ¡Sólo están los ficheros! Lo que nos hemos bajado **NO es el repositorio**, sino su contenido. Toda la información sobre las versiones y cambios no la tenemos
+In our Download folder there wil be the file **RISC-V-FPGA.zip**, which contains all of the files and folders of that repo. But, **Be carefull!**. It only contains the latest version of the files, not the repo itself. All the information regarding changes, revisions and versions is not there
 
-Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los ficheros y carpetas
+We can **decompress** this file as usual to have access to all the files and folders
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-19.gif)
 

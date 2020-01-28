@@ -212,6 +212,9 @@ For developing in python we are going to use the [PyCharm IDE](https://www.jetbr
 
 Go to the **activities menu** in the top left corner and write pycharm. Click on the PyCharm icon. **CAUTION!** In the lab there are two version of PC. We will use the **Community Edition** (which is OpenSource). Make sure the icon looks like this one:
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-01.png)
+
+If this is **the first time** it is open, some configuration windows will appear
 
 
 

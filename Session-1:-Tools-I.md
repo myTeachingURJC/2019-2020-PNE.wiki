@@ -17,6 +17,7 @@
 * [Introduction to Github](#introduction-to-github)  
   * [Our Github's account](#our-githubs-account)  
   * [Playing with repositories](#playing-with-repositories)  
+  * [Wikis](#wikis)  
 
 TODO
 * [End of the session](#end-of-the-session)

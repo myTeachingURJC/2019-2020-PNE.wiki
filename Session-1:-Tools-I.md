@@ -203,7 +203,7 @@ In this **animation** you can see all the process:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/github-05.gif)
 
-# Using the PyCharm IDE
+# Working with Pycharm and Github
 
 For developing in python we are going to use the [PyCharm IDE](https://www.jetbrains.com/pycharm/download/?gclid=Cj0KCQiA-JXiBRCpARIsAGqF8wU4k1AvuaMc2tQ7gsbn23gdFIMNlczsnPDi-WyXa-cKkdUgxcbW7hYaAn2uEALw_wcB&gclsrc=aw.ds#section=linux) (Community edition) It is already install in the Linux machines in the 106 Lab
 

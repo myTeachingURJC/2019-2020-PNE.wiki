@@ -12,16 +12,7 @@
 
 # Contents
 
-* [Introduction to Github](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#introduction-to-github)
-  * [About Github](#about-github)
-  * [Github repos](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#github-repos)
-  * [Organizations](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#organizations)
-  * [Github wikis](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#github-wikis)
-  * [Downloading a complete repo](#downloading-a-complete-repo)
-  * [Projects related to Biomedical engineering](#projects-related-to-biomedical-engineering)
-  * [Your github page](#your-page-in-github)
-  * [Your account in github](#exercise-your-account-in-github)
-* [Using the pycharm IDE](#using-the-pycharm-ide)
+TODO
 * [End of the session](#end-of-the-session)
 * [Authors](#authors)
 * [Credits](#credits)

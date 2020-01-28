@@ -315,7 +315,10 @@ After some seconds your changes will be pushed
 
 **Congrats!** You've made your first contribution to your remote github repository!
 
-(Check it)
+If you go to your github repo page you will see your changes
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-24.png)
+
 
 ** TODO **
 

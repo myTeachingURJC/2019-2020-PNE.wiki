@@ -240,6 +240,12 @@ From the main Pycharm windows we select the option **Get from version Control**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-05.png)
 
+This window shows up. It is asking us for the location of our project in the repository:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-07.png)
+
+We change to the Browser and go to our **working repo** main page at Github and click on the **Clone or download** button
+
 
 
 ** TODO **

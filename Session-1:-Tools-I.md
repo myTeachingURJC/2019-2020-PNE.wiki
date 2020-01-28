@@ -18,6 +18,7 @@
   * [Our Github's account](#our-githubs-account)  
   * [Playing with repositories](#playing-with-repositories)  
   * [Wikis](#wikis)  
+  * [Downloading all the files in a repo](#downloading-all-the-files-in-a-repo) 
 
 TODO
 * [End of the session](#end-of-the-session)

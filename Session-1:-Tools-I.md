@@ -22,6 +22,13 @@ TODO
 
 ## Introduction
 
+In the **Programming in Network Environment** subject we will learn how to create programs capable of **communicating** one to other through Internet
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/intro-01.png)
+
+But first, we need to learn about the tools we are going to use: [Github](https://github.com/), [Python](https://www.python.org/), [Firefox](https://www.mozilla.org/es-ES/firefox/new/) and [Pycharm](https://www.jetbrains.com/es-es/pycharm/download) (Community Edition)
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/intro-01.png)
 
 TODO
 

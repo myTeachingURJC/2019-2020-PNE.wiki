@@ -289,6 +289,18 @@ Let's **commit** that change. Click on the **green tick** in the upper right cor
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-17.png)
 
+Everytime you commit a change, you should write a comment. In this case we can write *my first change*. Then click on the **commit** button
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-18.png)
+
+Congrats! You've done your first commit! 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-19.png)
+
+But you have committed your change to the **local repository** in your computer. It is not yet in github
+
+
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

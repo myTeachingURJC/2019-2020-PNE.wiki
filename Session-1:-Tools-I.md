@@ -35,8 +35,8 @@ This Subject is mainly **practical**: the only way to learn how to program is pr
 
 (**Note for the Teacher**: Execute the script *share-screen*)
 
-* Click on the upper left corner, in the Activities menu
-* In the search box write: "Visor". You will see the icon in the left. Click on it
+* Click on the upper left corner, in the **Activities** menu
+* In the **search box** write: "Visor". You will see the icon in the left. **Click** on it
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
 

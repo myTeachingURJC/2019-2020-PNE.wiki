@@ -271,6 +271,8 @@ Click on the **Close** button. **We are ready to work on our projects!**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-13.png)
 
+In this **animation** the whole process is shown
+
 ### Our first commit to the repo
 
 ** TODO **

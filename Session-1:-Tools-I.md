@@ -31,7 +31,7 @@ But first, we need to learn about the tools we are going to use: [Github](https:
 
 ## Watching the Teacher's screen on your computer
 
-This Subject is mainly **practical**: the only way to learn how to program is programming! The Teacher will be using the computer all the time. In order to watch it better, you can **connect to the Teacher's desktop** to see all the stuff. Just follow this steps:
+This Subject is mainly **practical**: the only way to learn how to program is programming! The Teacher will be using the computer all the time. In order to watch it better, you can **connect to the Teacher's desktop** to see all the stuff. Just follow these steps:
 
 (**Note for the Teacher**: Execute the script *share-screen*)
 

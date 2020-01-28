@@ -44,26 +44,8 @@
 * [Carolina Manso de Zúñiga Ajuria](https://github.com/Carol-mza)
 * [](https://github.com/)
 * [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
+
+
 
 
 # Teacher

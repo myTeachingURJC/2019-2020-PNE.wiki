@@ -206,9 +206,7 @@ In this **animation** you can see all the process:
 
 # Working with Pycharm and Github
 
-For developing in python we are going to use the [PyCharm IDE](https://www.jetbrains.com/pycharm/download/?gclid=Cj0KCQiA-JXiBRCpARIsAGqF8wU4k1AvuaMc2tQ7gsbn23gdFIMNlczsnPDi-WyXa-cKkdUgxcbW7hYaAn2uEALw_wcB&gclsrc=aw.ds#section=linux) (Community edition) It is already install in the Linux machines in the 106 Lab
-
-**Follow the instructions** given by the teacher
+For developing in python we are going to use the [PyCharm IDE](https://www.jetbrains.com/pycharm/download/?gclid=Cj0KCQiA-JXiBRCpARIsAGqF8wU4k1AvuaMc2tQ7gsbn23gdFIMNlczsnPDi-WyXa-cKkdUgxcbW7hYaAn2uEALw_wcB&gclsrc=aw.ds#section=linux) (Community edition 2019.3) It is already installed in the Linux machines of the Lab
 
 * **Open** the pycharm environment (Go to actividades and write pycharm. Select the Pycharm community edition (PC))
 

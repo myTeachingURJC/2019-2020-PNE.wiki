@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/Cover/cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Cover/Cover.png)
 
 # Session 1: Tools-I
 

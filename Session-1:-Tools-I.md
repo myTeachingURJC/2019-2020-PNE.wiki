@@ -216,6 +216,20 @@ Go to the **activities menu** in the top left corner and write pycharm. Click on
 
 If this is **the first time** it is open, some configuration windows will appear
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-02.png)
+
+Select **Do not import setting** and click on **OK**. Another window will apper asking you to select the Pycharm color theme
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-03.png)
+
+I will use the default theme: **Darcula**. Click on **Next:Featured plugins**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-04.png)
+
+In this windows just click on **Start using PyCharm**. The initial window will show up:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-05.png)
+
 
 
 * **Open** the pycharm environment (Go to actividades and write pycharm. Select the Pycharm community edition (PC))

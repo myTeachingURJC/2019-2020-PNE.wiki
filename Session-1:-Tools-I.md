@@ -23,6 +23,7 @@
 * [Working with PyCharm and Github](#working-with-pycharm-and-github)  
   * [Opening Pycharm](#opening-pycharm)  
   * [Cloning our working repo](#cloning-our-working-repo)  
+  * [Our first commit to the repo](#our-first-commit-to-the-repo)  
 
 TODO
 * [End of the session](#end-of-the-session)

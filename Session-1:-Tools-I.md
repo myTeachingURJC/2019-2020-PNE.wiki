@@ -122,6 +122,31 @@ In this **animation** you can see our journey though this repository
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-07.gif)
 
+#### Wikis
+
+Junto a cada **repositorio**, de manera **opcional**, se puede crear una wiki para añadir documentación, y hacer que la información sea más fácil de mostrar a los usuarios. Así, en el repositorio 3D-parts que vimos estamos viendo, tengo puesto un pequeño **índice** con algunas de las **piezas 3D**
+
+Para acceder a la wiki hay que pinchar sobre la **pestaña wiki**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-08.png)
+
+También disponemos de su enlace ([https://github.com/Obijuan/3D-parts/wiki](https://github.com/Obijuan/3D-parts/wiki)) para acceder como si fuese una página web cualquier. Tiene un **aspecto** como el siguiente
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-09.png)
+
+Ahora podemos navegar normalmente. Esta documentación que están leyendo, del Laboratorio de Construcción de Servicios y Aplicaciones Audiovisuales está alojada en una **wiki de Github** :-)
+
+Desde la [wiki de los objetos 3D](https://github.com/Obijuan/3D-parts/wiki), accedemos al [llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC). Es la misma carpeta a la que hemos accedido antes, pero ahora está en una forma más sencilla para su uso
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-10.png)
+
+En esta **animación** damos un **paseo** por la wiki
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
+
+
+
+
 ## About Github
 
 Currently Github stores more than **90 Millions of projects**. These projects are **Opensource** and we are granted permission for studying, using and modifying them. You can find more information in the [Octoverse page](https://octoverse.github.com/)

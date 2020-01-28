@@ -183,19 +183,26 @@ This is the repository. Click on the link to enter: [2019-2020-PNE-Practices](ht
 
 You can see al the folders were you should store all your practices and work, as well as the **README.md** file. The firs step is to create a copy of this template repo in your Github's account. Press the green button: **Use this template**
 
-Now we should chose a new for the repo. Use the same name of the template repo: **2019-2020-PNE-Practices**. Write an optional description for the repo and click on the **Create repository from Template** button
+Now we should chose a new for the repo.  In the upper left part you will see your **username** (in the pictures you will see mine (obijuan) but you should see yours) Use the same name of the template repo: **2019-2020-PNE-Practices**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/github-02.png)
 
-Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuestra **página principal de github**
+Write an optional description for the repo and click on the **Create repository from Template** button.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-14.png)
+You will see a this screen: 
 
-¡Ya tenemos nuestro repo listo para trabajar!
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/github-03.png)
 
-En esta **animnación** se resume el proceso:
+After some seconds **your repository will be ready**. You can have a look at your main github page. It should looks like this, but with your username instead of mine:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/blob/master/s1-tool-1/github-04.png)
+
+Our repo is ready for working!
+
+In this **animation** you can see all the process:
+
+
+![]()
 
 ## About Github
 

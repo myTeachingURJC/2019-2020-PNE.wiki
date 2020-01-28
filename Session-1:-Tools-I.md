@@ -229,11 +229,19 @@ I will use the default theme: **Darcula**. Click on **Next:Featured plugins**
 
 In this windows just click on **Start using PyCharm**. The initial window will show up:
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-06.png)
+
+### Cloning our working repo
+
+We are going to work on our **working repository** that is in Github. The first step is called c**loning the repo**. It will **copy the repository** from github and creates a **local copy** in **our computer**.This operation is executed only **one time per computer**. If you are working in two computers, one in this Lab and the other at home, you will have to **clone twice**: one per computer
+
+From the main Pycharm windows we select the option **Get from version Control**
+
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-05.png)
 
 
 
-* **Open** the pycharm environment (Go to actividades and write pycharm. Select the Pycharm community edition (PC))
+** TODO **
 
 * **Create** a new project: **PNE_session-1**
 * **Example 1**: Hello world (**hello.py**)

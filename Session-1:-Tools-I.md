@@ -179,7 +179,7 @@ In this subject, all your work will be stored in a **public Github repo**. In th
 
 This is the repository. Click on the link to enter: [2019-2020-PNE-Practices](https://github.com/myTeachingURJC/2019-2020-PNE-Practices)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/github-01.png)
 
 Están las **carpetas** correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
 

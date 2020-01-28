@@ -347,8 +347,9 @@ And click again on **OK** for closing the Settings Windows
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-05.png)
 
+The **python interpreter** is ready! You will see the new folder called **venv**. It contains the python interpreter and all the related files needed
 
-
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-06.png)
 
 ** TODO **
 

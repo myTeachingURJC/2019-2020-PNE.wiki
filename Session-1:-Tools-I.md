@@ -1,6 +1,14 @@
-* **Goals**: Brief introduction to Github. Learn how to use the pycharm IDE
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/Cover/cover.png)
+
+# Session 1: Tools-I
+
 * **Time**: 2h
-* **Date**: Tuesday, Jan-28th-2020
+* **Date**: Wednesday, Jan-29th-2020
+* **Goals**:
+  * Brief introduction to Github
+  * Create your first repository
+  * Learn how to access to github from the Pycharm IDE
+  * Testing the "Hello world" program in Pycharm
 
 # Contents
 

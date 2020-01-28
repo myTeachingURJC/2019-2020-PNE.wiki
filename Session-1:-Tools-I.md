@@ -87,6 +87,40 @@ In this **subject** we will focus on the use of **Github**
 
 You can find a repository tap in the top. It will show you all your current repos. In your profile page Github places the most popular repos 
 
+### Playing with repositories
+
+Para familiarizarnos un poco, vamos a pinchar en el repositorio que pone [3D-parts](https://github.com/Obijuan/3D-parts). Ese es el que uso para subir los diseños que hago en 3D para imprimirlos con al impresora 3D
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-02.gif)
+
+Los diseños están metidos cada uno en su **carpeta**. Los repositorios los podemos organizar **como queramos**, con todos los directorios que queramos. En la parte inferior se ven **imágenes** y **texto**. Se corresponden con el contenido del fichero **README.md**, que opcionalmente podemos colocar en cada repositorio o carpeta  
+
+Seguimos cotilleando. Vamos a meternos por ejemplo en la carpeta [2017-10-09-urjc-logo](https://github.com/Obijuan/3D-parts/tree/master/2017-10-09-urjc-logo)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-03.png)
+
+Vemos que hay **3 ficheros** y **3 carpetas**. Muchos de los ficheros son visibles pinchando directamente en ellos. Por ejemplo, vamos a ver el fichero [Logo_URJC.png](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/Logo_URJC.png)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-04.png)
+
+Como es un **fichero png** (imagen), Github nos lo muestra como imagen. Si queremos **bajarlo**, no hay más que pinchar en el botón superior derecho que dice **Download**
+
+Cualquier fichero lo podemos **bajar** del repositorio, y **NO HACE FALTA ESTAR** registrado
+
+Vamos a **visualizar** este otro fichero [logo-urjc.svg](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/logo-urjc.svg). Es un dibujo, en formato en formato vectorial [SVG](https://es.wikipedia.org/wiki/Gr%C3%A1ficos_vectoriales_escalables)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-05.png)
+
+Como se trata de un **fichero de texto** (el formato .svg es un texto plano), en vez del botón de Download nos pararece **RAW**. Para **descargarlo** no hay más que apretar con el **botón derecho** y seleccionar la opción de "Guardar enlace como" (Save link as)
+
+Si entramos en el directorio **stl** y vemos el fichero [urjc-coin.stl](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/stl/urjc-coin.stl), como se trata de un diseño 3D, Github nos lo renderiza y nos permite **rotarlo** y verlo desde **diferentes ángulos**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-06.png)
+
+En esta **animación** vemos un **resumen** de este paseo por el repositorio
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-07.gif)
+
 ## About Github
 
 Currently Github stores more than **90 Millions of projects**. These projects are **Opensource** and we are granted permission for studying, using and modifying them. You can find more information in the [Octoverse page](https://octoverse.github.com/)

@@ -174,6 +174,31 @@ We can **decompress** this file as usual to have access to all the files and fol
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-19.gif)
 
+### Creating our working repo
+
+In this subject, all your work will be stored in a **public Github repo**. In this section we will create it from a **template repository**, which has beeen already configured
+
+En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
+
+This is the repository. Click on the link to enter: [2019-2020-CSAAI-Practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
+
+Están las **carpetas** correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
+
+Nos aparece una pantalla nueva para **introducir el nombre del repositorio**. Usaremos el mismo nombre: **2019-2020-CSAAI-Practicas** y pinchamos en **Create repository from Template**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-13.png)
+
+Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuestra **página principal de github**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-14.png)
+
+¡Ya tenemos nuestro repo listo para trabajar!
+
+En esta **animnación** se resume el proceso:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
 
 ## About Github
 

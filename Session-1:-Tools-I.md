@@ -297,7 +297,9 @@ Congrats! You've done your first commit!
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-19.png)
 
-But you have committed your change to the **local repository** in your computer. It is not yet in github
+But you have committed your change to the **local repository** in your computer. It is not yet in github. You have to execute a **push command**. Click on the option at **VCS/Git/Push**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-20.png)
 
 
 

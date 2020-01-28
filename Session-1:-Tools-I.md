@@ -16,6 +16,7 @@
 * [Watching the Teacher's screen on your computer](#watching-the-teachers-screen-on-your-computer)  
 * [Introduction to Github](#introduction-to-github)  
   * [Our Github's account](#our-githubs-account)  
+  * [Playing with repositories](#playing-with-repositories)  
 
 TODO
 * [End of the session](#end-of-the-session)

@@ -90,7 +90,7 @@ You can find a repository tap in the top. It will show you all your current repo
 
 ### Playing with repositories
 
-Para familiarizarnos un poco, vamos a pinchar en el repositorio que pone [3D-parts](https://github.com/Obijuan/3D-parts). Ese es el que uso para subir los diseños que hago en 3D para imprimirlos con al impresora 3D
+Just to get familiar with Github, Let's see some of my repositories. Click on the [3D-parts](https://github.com/Obijuan/3D-parts) repo. This is the one I use for sharing all my **3D printable designs**. Anyone can download them, and print them on a **3D printer**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-02.gif)
 

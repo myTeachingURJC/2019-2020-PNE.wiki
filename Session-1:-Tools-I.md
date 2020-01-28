@@ -285,6 +285,10 @@ Before doing our first python program, let's make some **changes** to the **READ
 
 Add some text. Notice how the color of the README file has changed. It is indicating that a change has been made: The **current README** file is **different** than the file stored in the **repository**
 
+Let's **commit** that change. Click on the **green tick** in the upper right corner
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-16.png)
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

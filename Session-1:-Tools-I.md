@@ -24,6 +24,7 @@
   * [Opening Pycharm](#opening-pycharm)  
   * [Cloning our working repo](#cloning-our-working-repo)  
   * [Our first commit to the repo](#our-first-commit-to-the-repo)  
+* [Hello world with Pycharm!](#hello-world-with-pycharm)
 
 TODO
 * [End of the session](#end-of-the-session)

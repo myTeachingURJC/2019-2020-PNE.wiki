@@ -165,8 +165,6 @@ The browser will show us another window with the **file to download**. Click on 
 
 The complete process is shown in this animation
 
-El proceso lo vemos en esta **animación**: 
-
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-18.gif)
 
 In our Download folder there wil be the file **RISC-V-FPGA.zip**, which contains all of the files and folders of that repo. But, **Be carefull!**. It only contains the latest version of the files, not the repo itself. All the information regarding changes, revisions and versions is not there
@@ -179,7 +177,7 @@ We can **decompress** this file as usual to have access to all the files and fol
 
 In this subject, all your work will be stored in a **public Github repo**. In this section we will create it from a **template repository**, which has beeen already configured
 
-This is the repository. Click on the link to enter: [2019-2020-CSAAI-Practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas)
+This is the repository. Click on the link to enter: [2019-2020-PNE-Practices](https://github.com/myTeachingURJC/2019-2020-PNE-Practices)
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
 

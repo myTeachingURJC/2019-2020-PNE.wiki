@@ -74,6 +74,18 @@ Currently, the two most used controls systems are [Github](https://github.com/) 
 
 In this **subject** we will focus on the use of **Github**
 
+### Our Github's account
+
+* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
+
+Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
+
+* **Enlace**: https://github.com/obijuan
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-01.png)
+
+En la parte superior, hay una pestaña que pone repositorios. Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
+
 ## About Github
 
 Currently Github stores more than **90 Millions of projects**. These projects are **Opensource** and we are granted permission for studying, using and modifying them. You can find more information in the [Octoverse page](https://octoverse.github.com/)

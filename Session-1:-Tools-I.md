@@ -137,11 +137,11 @@ The wiki's link is also available: [https://github.com/Obijuan/3D-parts/wiki](ht
  
 Now we can browse normally. The documentation that you are reading now, from the Programming  in Network Environment subject, is located **its own wiki page** at Github 🙂
 
-Desde la [wiki de los objetos 3D](https://github.com/Obijuan/3D-parts/wiki), accedemos al [llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC). Es la misma carpeta a la que hemos accedido antes, pero ahora está en una forma más sencilla para su uso
+From the [3D parts wiki](https://github.com/Obijuan/3D-parts/wiki), enter to the this design: [URJC Keyring/coin](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC). It is located on the same folder we saw before, but now you are looking at the wiki, that is easier for the users
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-10.png)
 
-En esta **animación** damos un **paseo** por la wiki
+In this **animation** you can see our **journey** though the wiki
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
 

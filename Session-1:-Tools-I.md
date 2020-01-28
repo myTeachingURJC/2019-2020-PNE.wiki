@@ -85,7 +85,7 @@ In this **subject** we will focus on the use of **Github**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-01.png)
 
-En la parte superior, hay una pestaña que pone repositorios. Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
+You can find a repository tap in the top. It will show you all your current repos. In your profile page Github places the most popular repos 
 
 ## About Github
 

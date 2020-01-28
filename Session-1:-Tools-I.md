@@ -145,7 +145,31 @@ In this **animation** you can see our **journey** though the wiki
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
 
+### Downloading all the files in a repo
 
+Además de bajarte ficheros individuales, puedes **descargarlos todos de golpe**. Vamos a hacer una prueba con este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (No usamos el de 3D-parts porque es muy grande y nos llevaría más tiempo)
+
+Desde la **página principal del repositorio** pinchamos en el botón verde que pone **Clone or Donwload""
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-15.png)
+
+En la ventana que se despliga, pinchamos en la parte inferior donde pone **DONWLOAD ZIP**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-16.png)
+
+El navegador nos mostrará la ventana con el **fichero a descargar**. Pinchamos en OK
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-17.png)
+
+El proceso lo vemos en esta **animación**: 
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-18.gif)
+
+En la **carpeta de descargas** tendremos el fichero **RISC-V-FPGA.zip** con todos los ficheros y directorios de ese repositorio. Pero **¡OJO!**. ¡Sólo están los ficheros! Lo que nos hemos bajado **NO es el repositorio**, sino su contenido. Toda la información sobre las versiones y cambios no la tenemos
+
+Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los ficheros y carpetas
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-19.gif)
 
 
 ## About Github

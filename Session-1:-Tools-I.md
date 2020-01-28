@@ -40,22 +40,20 @@ This Subject is mainly **practical**: the only way to learn how to program is pr
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
 
-* Aparece el **visor de escritorio** en blanco:
+* You will seee the **Desktop Viewer** blank Window:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-02.png)
 
-Para conectarte haz lo siguiente:
-* Pincha en **Conectar** (en la parte superior)
-* Selecciona el **protocolo VNC** (si no lo estaba ya)
-* Pincha en **Buscar**: Aparecerán todos los equipos a los que te podrás conectar. Busca uno en el que ponga **Escritorio remoto de Obijuan**
-* Pincha en **Aceptar**
-* y por último en **Conectar**,en la parte inferior derecha
+* Click on **Conectar** (in the top)
+* Select the **VNC protocol** (Protocolo VNC)
+* Click on **Buscar** (Search): There appear all the machines to which desktop you can connect. Chose the one that says something like "Obijuan's remote desktop" (Escritorio remoto de Obijuan)
+* Finally, click on **Conectar** (Connect), in the bottom right corner
 
-En este GIF animado se resume todo el proceso
+All the process can be seen in this **animation**:
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
 
-**¡Ya ves la pantalla del profesor en tu escritorio!** Mi recomendación es que dejes la ventana del profesor a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio del profesor es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada :-)
+**You are watching the Teacher's screen now!** My recomendation is that you put the Teacher's screen on your right, with its real size. Use the left space for working. The Teacher's desktop is in low resolution (because of the connection to the projector).Therefore you should have enough room in your screen for seeing all the details very clearly. You will not miss anything!
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
 

@@ -301,7 +301,21 @@ But you have committed your change to the **local repository** in your computer.
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-20.png)
 
+In the next screen click on the **Push** button
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-21.png)
+
+Enter your Github **username** and **password**. Then click on **Log In**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-22.png)
+
+After some seconds your changes will be pushed
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-23.png)
+
+**Congrats!** You've made your first contribution to your remote github repository!
+
+(Check it)
 
 ** TODO **
 

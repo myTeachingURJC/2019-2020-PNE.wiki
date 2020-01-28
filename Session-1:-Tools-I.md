@@ -339,6 +339,12 @@ And then on the **ADD** option
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-03.png)
 
+Select the first option: **Virtual Environmnet**. Check **New Environment** and click on **OK**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-04.png)
+
+
+
 
 ** TODO **
 

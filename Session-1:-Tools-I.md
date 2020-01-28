@@ -78,7 +78,7 @@ In this **subject** we will focus on the use of **Github**
 
 ### Our Github's account
 
-* Open your account on [Github](https://github.com/). Do not forget to send your **real name** and your **username** in the post in Aula Virtual
+* Create your account on [Github](https://github.com/). Do not forget to send your **real name** and your **username** in the post in Aula Virtual
 
 * Once you have your account, Github will enable a link to your profile. This is my link (username: Obijuan):
 

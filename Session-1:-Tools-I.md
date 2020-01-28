@@ -201,8 +201,7 @@ Our repo is ready for working!
 
 In this **animation** you can see all the process:
 
-
-![]()
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/github-05.gif)
 
 ## About Github
 

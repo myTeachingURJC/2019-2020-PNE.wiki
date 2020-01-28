@@ -183,9 +183,9 @@ This is the repository. Click on the link to enter: [2019-2020-PNE-Practices](ht
 
 You can see al the folders were you should store all your practices and work, as well as the **README.md** file. The firs step is to create a copy of this template repo in your Github's account. Press the green button: **Use this template**
 
-Nos aparece una pantalla nueva para **introducir el nombre del repositorio**. Usaremos el mismo nombre: **2019-2020-CSAAI-Practicas** y pinchamos en **Create repository from Template**
+Now we should chose a new for the repo. Use the same name of the template repo: **2019-2020-PNE-Practices**. Write an optional description for the repo and click on the **Create repository from Template** button
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-13.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/github-02.png)
 
 Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuestra **página principal de github**
 

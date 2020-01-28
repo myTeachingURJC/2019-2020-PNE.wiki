@@ -179,8 +179,6 @@ We can **decompress** this file as usual to have access to all the files and fol
 
 In this subject, all your work will be stored in a **public Github repo**. In this section we will create it from a **template repository**, which has beeen already configured
 
-En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
-
 This is the repository. Click on the link to enter: [2019-2020-CSAAI-Practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas)
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)

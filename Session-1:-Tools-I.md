@@ -287,7 +287,7 @@ Add some text. Notice how the color of the README file has changed. It is indica
 
 Let's **commit** that change. Click on the **green tick** in the upper right corner
 
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-16.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-17.png)
 
 ** TODO **
 

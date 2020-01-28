@@ -258,6 +258,20 @@ Then move to the Pycharm Windows and paste the URL by pressing Ctrl-V on the key
 
 Then select below the **local folder** were you want to store your project. By default it is located in the **PycharmProjects** folder in your home. I will use the default folder. Click on the **Clone** button
 
+Now you will be asked if you want to **open** the new project
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-11.png)
+
+Click on **YES**. The main window appears along with a welcome message
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-12.png)
+
+Click on the **Close** button. **We are ready to work on our projects!**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-13.png)
+
+### Our first commit to the repo
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

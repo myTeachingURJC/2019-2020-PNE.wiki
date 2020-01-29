@@ -510,6 +510,14 @@ Notice that now the hello.py file is **NOT green anymore**. It has the same colo
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-04.png)
 
+After some seconds, you will see the **confirmation message**. Our local repo has been pushed to Github!
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-05.png)
+
+* Go to the browser and **check** that the changes are in **Github**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-06.png)
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

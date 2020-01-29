@@ -481,7 +481,7 @@ Click on the **hello** option
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/run-03.png)
 
-The program will **run**. A new tab 
+The program will **run**. A **new run** tab is open in the bottom. There you will see the **messages** we have printed. Also notice that now there is a **new configuration**, called **hello** and the run and debug **green buttons** are activated
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/run-04.png)
 

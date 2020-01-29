@@ -542,8 +542,8 @@ The only way of **mastering** something is practicing, practicing and practicing
 ### Ex-2: count.py 
 
 * In the **2019-2020-PNE-Practice** project create a **new folder** called: **Session-01**
-* Inside the Session-01 folder, write a python program (count.py) that prints the number from 1 to 20 in the console
-* Upload that new file in your github repo
+* Inside the **Session-01 folder**, write a python the **count.py** program that prints the number from 1 to 20 in the console
+* **Upload** that new file in your github repo
 
 ### Ex-3: sum20.py
 

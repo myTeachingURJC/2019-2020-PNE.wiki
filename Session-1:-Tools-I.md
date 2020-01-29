@@ -475,6 +475,7 @@ The first time a file is created, cannot be executed directly. The buttons for r
 
 Instead of creating a custom configuration, we will let Pycharm to create one for us. Click on **Run/Run**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/run-02.png)
 
 
 ** TODO **

@@ -552,15 +552,18 @@ The only way of **mastering** something is practicing, practicing and practicing
 
 # END of the session
 
-* **You should also know the following**:
-  * How to create a new project with pycharm
-  * How to add new python files to a pycharm project
-  * How to execute python program from pycharm
-  * How to execute python programs step by step (debugging)
+The session is finished. Make sure, during this week, that everything in this list is checked!
 
-# Authors
+* [ ] You have a Github account
+* [ ] You have sent me your real name and Github user name
+* [ ] You have the **2019-2020-PNE-Practices** working repo created in your account
+* [ ] You know how to write and run programs in Pycharm
+* [ ] You have uploaded the **Hello folder** with the **hello.py** program to the repo
+* [ ] Exercise 1 done!
+* [ ] Exercise 2 done!
+* [ ] Exercise 3 done!
 
-* [Boni García](https://github.com/bonigarcia)
+# Author
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 

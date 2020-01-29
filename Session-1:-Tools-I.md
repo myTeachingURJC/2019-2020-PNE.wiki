@@ -390,13 +390,22 @@ Let's create our first python file. Make sure the **Hello folder is selected**, 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-05.png)
 
+**Type in** the **filename**. For example **hello**. It is not necessary to introduce the extesion (.py) 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-06.png)
+
+
+
+
+
+
 
 
 Then select the **Python File option**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-09.png)
 
-and **type in** the **filename**. For hexample **hello**. It is not necessary to introduce the extesion (.py) 
+and 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-10.png)
 

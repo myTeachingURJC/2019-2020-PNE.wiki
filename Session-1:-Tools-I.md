@@ -394,22 +394,18 @@ Let's create our first python file. Make sure the **Hello folder is selected**, 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-06.png)
 
+As we are working with the **Github repo**, Pycharm ask us if we want this new file to be **added** to our **local repository**. Click on **ADD**. Sometimes you just want to make a quick test on a temporary file. In that case you do not want it to be included in the repo. But in this case, we want to include our **hello.py** file into the repo for learning
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-07.png)
 
 
 
 
 
 
-
-Then select the **Python File option**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-09.png)
-
-and 
-
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-10.png)
-
-As we are working with the **Github repo**, Pycharm ask us if we want this new file to be **added** to our local repository. Click on **ADD**. Sometimes you just want to make a quick test on a temporary file. In that case you do not want it to be included in the repo. But in this case, we want to include our **hello.py** file into the repo for learning
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-11.png)
 

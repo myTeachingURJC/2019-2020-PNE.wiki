@@ -30,6 +30,7 @@
     * [Creating the hello folder](#creating-the-hello-folder)
     * [Creating a python file](#creating-a-python-file)  
     * [Writing the code](#writing-the-code)  
+    * [Running the program](#running-the-program)  
 
 TODO
 * [End of the session](#end-of-the-session)

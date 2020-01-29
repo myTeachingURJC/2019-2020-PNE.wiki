@@ -464,6 +464,9 @@ In this **animation** the process of **writing the hello world** is shown
 
 In this **animation** some **errors** are forced and corrected
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-11.gif)
+
+#### Running the program
 
 
 ** TODO **

@@ -370,11 +370,13 @@ and **type in** the **filename**. For hexample **hello**. It is not necessary to
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-10.png)
 
-As we are working with the **Github repo**, Pycharm ask us if we want this new file to be **added** to our local repository. Click on **ADD**. Sometimes you just want to make a quick test on a temporary file. In that case you do not want it to be included in the repo. But in this case, we want to include our hello.py file into the repo for learning
+As we are working with the **Github repo**, Pycharm ask us if we want this new file to be **added** to our local repository. Click on **ADD**. Sometimes you just want to make a quick test on a temporary file. In that case you do not want it to be included in the repo. But in this case, we want to include our **hello.py** file into the repo for learning
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-11.png)
 
+We can see now the file 
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-12.png)
 
 
 ** TODO **

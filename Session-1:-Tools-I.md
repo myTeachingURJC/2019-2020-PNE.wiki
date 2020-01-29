@@ -434,7 +434,11 @@ We continue writing the string we want to print. Finish pressing the **enter** k
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-03.png)
 
+Imagine that you make a mistake typing the print. You delete accidentaly the final bracket. In that case you will see a **red exclamation** and a **red mark** on the location where the error is detected
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-04.png)
+
+If you place the **mouse pointer** on the **red line** below the red exclamation, you will get **more information** about the error
 
 
 ** TODO **

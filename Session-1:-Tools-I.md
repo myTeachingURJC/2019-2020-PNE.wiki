@@ -404,6 +404,8 @@ We can see now the **new hello.py file** in the **project view** on the right si
 
 Also, the file is opened on a new tap. **We are now ready for typing python code!**. Look at the **green tick** in the upper right corner. It tells us that the hello.py is **ok**, with **no errors**
 
+Notice the color of the new file: green. It means that is a new file, added to the project, but it is not already in the repository, because we still have **not committed** the file
+
 In this **animation** the process of creating a **new python file** is shown
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-09.gif)

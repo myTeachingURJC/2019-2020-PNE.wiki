@@ -442,6 +442,23 @@ If you place the **mouse pointer** on the **red line** below the red exclamation
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-05.png)
 
+Let's finish our program. Write the second line
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-06.png)
+
+A typical error is to add a **blank new line** after the last line. The **python style guide** recommends not to do that. Therefore, you will see a **warning** in that case:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-07.png)
+
+If you place the pointer in the **upper mark**, you will read that there is **1 week error**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-08.png)
+
+If you place the pointer in the **second mark** on the right, you will see the **error message**
+
+
+
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

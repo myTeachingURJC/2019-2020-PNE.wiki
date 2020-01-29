@@ -384,10 +384,11 @@ In **animation** the process of creating a **new folder** is shown:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-04.gif)
 
-
 #### Creating a python file
 
+Let's create our first python file. Make sure the **Hello folder is selected**, as we want to create our new file in that directory. Then click on **File/new/python file**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-05.png)
 
 
 

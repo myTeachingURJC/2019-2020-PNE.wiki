@@ -531,15 +531,15 @@ The only way of **mastering** something is practicing, practicing and practicing
 
 ### Ex-1: hello.py
 
-* Add another print() statement to the hello.py program
-* Add some comments
-* Make sure you get a green tick
-* Run the program
-* Upload the changes to your github repo
+* Add another **print()** statement to the hello.py program
+* Add some **comments**
+* Make sure you get a **green tick**
+* **Run** the program
+* **Upload** the changes to your github repo
 
 ### Ex-2: count.py 
 
-* In the 2019-2020-PNE-Practice project create a new folder called: Session-01
+* In the **2019-2020-PNE-Practice** project create a **new folder** called: **Session-01**
 * Inside the Session-01 folder, write a python program (count.py) that prints the number from 1 to 20 in the console
 * Upload that new file in your github repo
 

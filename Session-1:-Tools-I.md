@@ -33,6 +33,7 @@
   * [Running the program](#running-the-program)  
   * [Adding the program to the Github Repo](#adding-the-program-to-the-github-repo)  
 * [Exercises](#exercises)
+  * [Ex-1: hello.py](#ex-1-hellopy)
 
 TODO
 * [End of the session](#end-of-the-session)

@@ -502,9 +502,13 @@ Now that the program is working, it is time to **add** it to our **repo**. First
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-02.png)
 
-* Now go to **VCS/Git/Push** and click on Push
+Notice that now the hello.py file is **NOT green anymore**. It has the same color than the other files in the local repo
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-03.png)
+
+* Now go to **VCS/Git/Push** and click on **Push**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-04.png)
 
 ** TODO **
 

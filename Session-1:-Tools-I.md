@@ -422,6 +422,10 @@ print("Hello world!!")
 
 In the **hello.py tab** type start typing in the **code**
 
+When the editor detects you have written the first letters, *pr*, it shows below some of the functions that matches. You can continue typing or pressing the **TAB key** for accepting the first choice
+
+
+
 
 ** TODO **
 

@@ -518,6 +518,10 @@ After some seconds, you will see the **confirmation message**. Our local repo ha
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-06.png)
 
+If you enter into the Hello folder, the hello.py file will be there
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-07.png)
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

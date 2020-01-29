@@ -371,15 +371,20 @@ Then select the **Directory** option
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-01.png)
 
-and type in the new directory file: **Hello**
+and type in the new directory file: **Hello**. Press the **Enter** Key
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-03.png)
 
-In our project view, on the right we can see now the new empty folder: **Hello**
+In our **project view**, on the right we can see now the new empty folder: **Hello**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-02.png)
 
+In **animation** the process of creating a **new folder** is shown:
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-04.gif)
+
+
+#### Creating a python file
 
 
 

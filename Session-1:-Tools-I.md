@@ -527,37 +527,28 @@ Congrats! You have created, running and committed to the Github repo your first 
 
 ## Exercises
 
+The only way of **mastering** something is practicing, practicing and practicing!
 
+### Ex-1: hello.py
 
-** TODO **
+* Add another print() statement to the hello.py program
+* Add some comments
+* Make sure you get a green tick
+* Run the program
+* Upload the changes to your github repo
 
-* **Create** a new project: **PNE_session-1**
-* **Example 1**: Hello world (**hello.py**)
-  * Execute it serveral times
-  * Debug the hello world program step by step (Using the **STEP OVER** button)
-* **Example 2**: Print the numbers from 1 to 20. One number per line (**print_numbers.py**)
-  * Execute it
-  * Execute it step by step (Using the **STEP OVER** button)
-* **Exercise 3**: Write a python program, using pycharm, that perform the sum of the first 100 integer numbers (1+2+3...+100). Do it from the main program (**sum.py**)
-* **Exercise 4**: Create a function called sum(n), which calculates the sum of the n first integers and returns the result. The main program should ask the user for the numbers to sum, and print the result (**sumN.py**)
-   * Execute with different values of n
-   * Execute step by step
-* Learning about the **STEP INTO**: Execute step by step, but using the step INTO button
-* Execute it using a **Breakpoint** inside the sum function
-* **Exercise 5**: Write a program, called fibonacci.py, that calculates the nth term of the fibonacci series. You should implement the function fibonacci(n) and call it from the main program. The user should introduce the number of term to calculate
-* **Exercise 6**: Write a program (fibonacci_sum.py) for adding all the fibonacci terms from 1 to n. It should call the previous fibonacci function. Ask the user to input the n value
+### Ex-2: count.py 
+
+* In the 2019-2020-PNE-Practice project create a new folder called: Session-01
+* Inside the Session-01 folder, write a python program (count.py) that prints the number from 1 to 20 in the console
+* Upload that new file in your github repo
+
+### Ex-3: sum20.py
+
+* Inside the Session-01 folder, write a python program (sum20.py) that calculates the sum of the first 20 integer numbers (1+2+3+...+20). The result should be printed on the console
+* Upload that file in your github repo
 
 # END of the session
-
-At the **end of this session** you should have the following python programs:
-* hello.py
-* print_numbers.py
-* sum.py
-* sumN.py
-* fibonacci.py
-* fibonacci_sum.py
-
-Keep them. In the next session we will upload them into github
 
 * **You should also know the following**:
   * How to create a new project with pycharm

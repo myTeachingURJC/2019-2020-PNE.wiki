@@ -29,6 +29,7 @@
   * [Writting the Hello world program](#writing-the-hello-world-program)  
     * [Creating the hello folder](#creating-the-hello-folder)
     * [Creating a python file](#creating-a-python-file)  
+    * [Writing the code](#writing-the-code)  
 
 TODO
 * [End of the session](#end-of-the-session)

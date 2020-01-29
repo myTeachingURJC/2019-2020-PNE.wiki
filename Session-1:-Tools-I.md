@@ -354,6 +354,15 @@ The **python interpreter** is ready! You will see the new folder called **venv**
 
 ### Writing the Hello world program
 
+Let's write our first Hello world program in Pycharm. First we create a new folder called Hello for working there. In the the Pycharm project windows select the **2019-2020-PNE-Practices** project 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-07.png)
+
+and click on the **File/New** Menu
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-08.png)
+
+
 
 
 ** TODO **

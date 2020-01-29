@@ -27,6 +27,7 @@
 * [Hello world with Pycharm!](#hello-world-with-pycharm)
   * [Configuring the python environment](#configuring-the-python-environment)  
   * [Writting the Hello world program](#writing-the-hello-world-program)  
+    * [Creating the hello folder](#creating-the-hello-folder)
 
 TODO
 * [End of the session](#end-of-the-session)

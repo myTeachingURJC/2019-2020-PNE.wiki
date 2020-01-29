@@ -227,7 +227,7 @@ Go to the **activities menu** in the top left corner and write pycharm. Click on
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-01.png)
 
-If this is **the first time** it is open, some configuration windows will appear
+If this is **the first time** it is opened, some configuration windows will appear
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/pycharm-02.png)
 

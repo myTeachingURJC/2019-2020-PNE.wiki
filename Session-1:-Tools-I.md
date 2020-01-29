@@ -404,7 +404,7 @@ We can see now the **new hello.py file** in the **project view** on the right si
 
 Also, the file is opened on a new tap. **We are now ready for typing python code!**. Look at the **green tick** in the upper right corner. It tells us that the hello.py is **ok**, with **no errors**
 
-
+#### Writing the code
 
 ** TODO **
 

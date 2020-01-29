@@ -362,6 +362,20 @@ and click on the **File/New** Menu
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-08.png)
 
+Then select the **Directory** option
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-01.png)
+
+and type in the new directory file: **Hello**
+
+
+
+
+
+
+
+
+
 Then select the **Python File option**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-09.png)

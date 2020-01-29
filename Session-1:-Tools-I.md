@@ -532,7 +532,7 @@ The only way of **mastering** something is practicing, practicing and practicing
 
 ### Ex-1: hello.py
 
-* Add another **print()** statement to the hello.py program
+* Add another **print()** statement to the *hello.py* program
 * Add some **comments**
 * Make sure you get a **green tick**
 * **Run** the program

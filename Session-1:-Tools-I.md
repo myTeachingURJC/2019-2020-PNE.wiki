@@ -413,6 +413,16 @@ In this **animation** the process of creating a **new python file** is shown
 
 #### Writing the code
 
+It is time to write the **hello world program**. It consist of two print stataments:
+
+```python
+print("This is my first python program in the Pycharm IDE")
+print("Hello world!!")
+```
+
+In the **hello.py tab** type start typing in the **code**
+
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

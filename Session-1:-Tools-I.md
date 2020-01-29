@@ -426,6 +426,16 @@ When the editor detects you have written the first letters, *pr*, it shows below
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-01.png)
 
+Once the **print()** function is typed, the editor will show us all the possible **parameters** that the print function has. The first one (values) are variables or strings we want to print
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-02.png)
+
+We continue writing the string we want to print. Finish pressing the **enter** key. You should see something like this, with the **green tick** on the right
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-03.png)
+
+
+
 
 ** TODO **
 

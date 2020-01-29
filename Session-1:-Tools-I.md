@@ -456,6 +456,7 @@ If you place the pointer in the **upper mark**, you will read that there is **1 
 
 If you place the pointer in the **second mark** on the right, you will see the **error message**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-09.png)
 
 
 

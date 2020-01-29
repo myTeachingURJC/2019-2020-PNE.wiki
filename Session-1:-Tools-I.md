@@ -32,6 +32,7 @@
     * [Writing the code](#writing-the-code)  
   * [Running the program](#running-the-program)  
   * [Adding the program to the Github Repo](#adding-the-program-to-the-github-repo)  
+* [Exercises](#exercises)
 
 TODO
 * [End of the session](#end-of-the-session)

@@ -469,6 +469,11 @@ In this **animation** some **errors** are forced and corrected
 
 #### Running the program
 
+The first time a file is created, cannot be executed directly. The buttons for running and debugging cannot be pressed. Also there is an option that says: **add configuration** 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/run-01.png)
+
+
 
 ** TODO **
 

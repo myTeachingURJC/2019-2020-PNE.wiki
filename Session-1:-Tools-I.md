@@ -368,7 +368,7 @@ Then select the **Directory** option
 
 and type in the new directory file: **Hello**
 
-
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-02.png)
 
 
 

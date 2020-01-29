@@ -440,6 +440,7 @@ Imagine that you make a mistake typing the print. You delete accidentaly the fin
 
 If you place the **mouse pointer** on the **red line** below the red exclamation, you will get **more information** about the error
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-05.png)
 
 ** TODO **
 

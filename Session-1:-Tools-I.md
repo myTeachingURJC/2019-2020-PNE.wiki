@@ -502,6 +502,10 @@ Now that the program is working, it is time to **add** it to our **repo**. First
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-02.png)
 
+* Now go to **VCS/Git/Push** and click on Push
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-03.png)
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

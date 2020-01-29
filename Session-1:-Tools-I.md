@@ -498,6 +498,10 @@ Now that the program is working, it is time to **add** it to our **repo**. First
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-01.png)
 
+* Add a **comment** to the commit and press the commit button
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/push-02.png)
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

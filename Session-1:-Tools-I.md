@@ -283,6 +283,8 @@ Click on the **Close** button. **We are ready to work on our projects!**
 
 In this **animation** the whole process is shown
 
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-2020-PNE/master/s1-tool-1/pycharm-14.gif) 
+
 ### Our first commit to the repo
 
 If you click on the top left **2019-2020-PNE folder**, you will see all the **contents** of your working project, with all the folder for the practices

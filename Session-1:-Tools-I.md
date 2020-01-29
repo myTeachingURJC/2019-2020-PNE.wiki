@@ -35,10 +35,9 @@
 * [Exercises](#exercises)
   * [Ex-1: hello.py](#ex-1-hellopy)
   * [Ex-2: count.py](#ex-2-countpy)  
-
-TODO
+  * [Ex-3: sum20.py](#ex-3-sum20py)  
 * [End of the session](#end-of-the-session)
-* [Authors](#authors)
+* [Author](#author)
 * [Credits](#credits)
 * [License](#license)
 

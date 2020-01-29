@@ -489,6 +489,10 @@ Once the configuration has been created, **running the program is straightforwar
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/run-05.gif)
 
+### Adding the program to the github repo
+
+Now that the program is working, it is time to **add** it to our **repo**. First we have lo add it to our **local repo** (commit) and then **pushing** it to the **remote repo** at Github 
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

@@ -398,20 +398,12 @@ As we are working with the **Github repo**, Pycharm ask us if we want this new f
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-07.png)
 
+We can see now the **new hello.py file** in the **project view** on the right side
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello2-08.png)
 
+Also, the file is opened on a new tap. **We are now ready for typing python code!**. Look at the **green tick** in the upper right corner. It tells us that the hello.py is **ok**, with **no errors**
 
-
-
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-09.png)
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-10.png)
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-11.png)
-
-We can see now the file 
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/Hello-12.png)
 
 
 ** TODO **

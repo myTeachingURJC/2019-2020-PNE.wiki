@@ -42,7 +42,8 @@
 * [Julia Montoya](https://github.com/juliamontoya)
 * [María Conde](https://github.com/mariaconde01)
 * [Carolina Manso de Zúñiga Ajuria](https://github.com/Carol-mza)
-* [](https://github.com/)
+* [María Jiangxin Lozano Bazo](https://github.com/mjlozanob)
+* [Gregorio Caballero Rodriguez](https://github.com/gcaballeror2019)
 * [](https://github.com/)
 
 

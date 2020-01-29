@@ -485,6 +485,10 @@ The program will **run**. A **new run** tab is open in the bottom. There you wil
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/run-04.png)
 
+Once the configuration has been created, **running the program is straightforward**. Just click on the green run button in the toolbar 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/run-05.gif)
+
 ** TODO **
 
 * **Create** a new project: **PNE_session-1**

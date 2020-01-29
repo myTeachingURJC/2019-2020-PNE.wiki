@@ -458,6 +458,12 @@ If you place the pointer in the **second mark** on the right, you will see the *
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-09.png)
 
+In this **animation** the process of **writing the hello world** is shown
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s1-tool-1/typing-10.gif)
+
+In this **animation** some **errors** are forced and corrected
+
 
 
 ** TODO **

@@ -139,7 +139,13 @@ Now, instead of Stepping over, let's resume the program clicking on the **resume
 
 The program is executed until the **next breakpoint** is reached:
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-06.png)
 
+We press the **resume button** again. We reach the same line, but the **variable i has been incremented**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-07.png)
+
+We **repeat** this process until we reach the last value
 
 # Author
 

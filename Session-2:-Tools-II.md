@@ -15,6 +15,7 @@
     * [Entering the debug mode](#entering-the-debug-mode)  
     * [Our first step: Step OVER](#our-first-step-step-over)  
     * [Stepping over the next instructions](#stepping-over-the-next-instructions)  
+  * [Count.py: Print the numbers from 1 to 20](#countpy-printing-numbers-from-1-to-20)  
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

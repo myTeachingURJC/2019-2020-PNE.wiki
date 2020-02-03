@@ -9,6 +9,7 @@
 ## Contents
 
 * [Introduction](#introduction)  
+* [Step by Step execution](#step-by-step-execution)  
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

@@ -85,9 +85,11 @@ We can see on the console the message printed by the first instruction. The line
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-08.png)
 
-Congrats!! You have executed your first instruction in debug mode!
+**Congrats!!** You have executed your first instruction in debug mode!
 
 ### Stepping over the next instructions
+
+We repeat the process for executing the other two remaining instructions: We click on the **STEP OVER** button again and the next **message** is shown in the **debug console**
 
 (Screenshot)
 

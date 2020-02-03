@@ -33,6 +33,14 @@ Let's practice with the **hello.py** program that we already did in the **sessio
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-01.png)
 
+As we have already execute it one time, there is an **existing configuration**. Therefore, we can execute again very easily just by **clicking on the green play button** (make sure that the selected configuration is hello)
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-02.png)
+
+A **new Run panel** is opened below. We can see there the **output** of the **print instructions**
+
+(Screenshot)
+
 # Author
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

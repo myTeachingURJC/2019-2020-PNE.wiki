@@ -54,6 +54,8 @@ Let's place a **Breakpoint** in the **first print** instruction. Go to the **rig
 
 We have placed a **Breakpoint** in the **line number 1** 
 
+#### Entering the debug mode
+
 (Screenshot)
 
 # Author

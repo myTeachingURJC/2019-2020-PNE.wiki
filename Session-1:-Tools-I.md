@@ -548,7 +548,7 @@ The only way of **mastering** something is practicing, practicing and practicing
 
 ### Ex-3: sum20.py
 
-* Inside the **Session-01** folder, write a python the sum20.py program for calculating the sum of the first 20 integer numbers (1+2+3+...+20). The result should be printed on the console
+* Inside the **Session-01** folder, write the python **sum20.py** program for calculating the sum of the first 20 integer numbers (1+2+3+...+20). The result should be printed on the console
 * Upload that file in your github repo
 
 # END of the session

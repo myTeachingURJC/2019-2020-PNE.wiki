@@ -303,6 +303,9 @@ Make sure that you have **upload all the exercises** form the **session 1** (tha
 * The main program should call the fibon() function and print the 5th, 10th and 15th terms in the console
 * **Execute** the program **step by step**
 * Use the step into button for watching how the fibon() function works. Try also the step out button
+* The function should be like this:
+
+(todo)
 
 # Author
 

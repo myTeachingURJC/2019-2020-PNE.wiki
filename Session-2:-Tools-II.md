@@ -75,7 +75,9 @@ There is were the **printed messages** will appear
 
 #### Our first step: STEP OVER
 
+Let's execute the **current instruction**. Press on the small button that says **STEP OVER** (or press the F8 key)
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-07.png)
 
 (Screenshot)
 

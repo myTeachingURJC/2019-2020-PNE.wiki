@@ -179,7 +179,21 @@ for i in range(1, 21):
 print("Total sum: ", res)
 ```
 
-Let's place the **Breakpoint** on the line number 10 (on the *res += i* sentence) and click on the debug button
+Let's place the **Breakpoint** on the line number 10 (on the *res += i* sentence), chose the **sum20 configuration** and click on the **debug button**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sum-01.png)
+
+Now there are **two integer** variables: i and res. We see them in the **Variables tab** and in the **code window**. We press the **resume button** several time to see how the res variable is changed
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sum-02.png)
+
+We **repeat** the process. Then the **variable i** is 20 (last value) this is what we see:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sum-03.png)
+
+we press the resume button for the last time and see the result on the console. The debug is finished
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sum-04.png)
 
 
 

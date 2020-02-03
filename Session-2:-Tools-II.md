@@ -101,7 +101,8 @@ The **debug mode is finished**. We no longer see the green dot under the bug
 
 In this **animation** all the process is shown
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-11.gif)
+
 
 # Author
 

@@ -290,10 +290,12 @@ Make sure that you have **upload all the exercises** form the **session 1** (tha
 
 * **Filename**: Session-02/fibonacci.py
 * **Description**: Write a program (without creating any function) that prints on the console the first 11 terms of the [Fibonacci series](https://en.wikipedia.org/wiki/Fibonacci_number) (staring from 0)
+* **Execute** the program **step by step**
 * The output should be like this:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/ex1-01.png)
-* **Execute** the program **step by step**
+
+### Exercise 2
 
 # Author
 

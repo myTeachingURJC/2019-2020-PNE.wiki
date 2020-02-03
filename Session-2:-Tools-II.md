@@ -1,12 +1,10 @@
-# Session 1: Tools-I
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/Cover/Cover.png)
+# Session 2: Tools-II
 
 * **Time**: 2h
-* **Date**: Wednesday, Jan-29th-2020
+* **Date**: Tuesday, Feb-4th-2020
 * **Goals**:
-  * Brief introduction to Github
-  * Create your first repository
-  * Learn how to access to github from the Pycharm IDE
-  * Testing the "Hello world" program in Pycharm
+  * TODO
 
 # Contents
 

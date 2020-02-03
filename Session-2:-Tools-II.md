@@ -162,6 +162,27 @@ In this **animation** the above execution can be seen
 
 ### Sum20.py: Sum the 20 first integer numbers
 
+Let's debug the exercise 3 from the session 1: summing the first 20 integer numbers. This is the code:
+
+```python
+# Session 1. Exercise 3
+# Calculate the sum of the 20 first integer numbers
+# 1 + 2 + 3 + ... + 20
+# Example working!
+
+# -- Store the result
+res = 0
+
+for i in range(1, 21):
+    res += i
+
+print("Total sum: ", res)
+```
+
+Let's place the **Breakpoint** on the line number 10 (on the *res += i* sentence) and click on the debug button
+
+
+
 TODO
 
 # Author

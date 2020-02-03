@@ -276,9 +276,15 @@ As we are calling the sumn function with the parameter 100, the **n variables** 
 
 We can finish the execution by clicking on the **resume button**. As there are no more Breakpoints, it will complete the execution until the end
 
+The execution explained above can be seen in this **animation**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-13.gif)
+
 ## Exercises
 
 Now it is your turn. The only way of learning how to debug a program, is debugging many programs!
+
+Make sure that you have **upload all the exercises** form the **session 1** (that we have already solved in this session) in **Github**. The more you practice, the better. Then, continue with the exercises from the **session 2**:
 
 ### Exercise 1
 

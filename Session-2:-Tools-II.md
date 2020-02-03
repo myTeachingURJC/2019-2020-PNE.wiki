@@ -91,6 +91,10 @@ We can see on the console the message printed by the first instruction. The line
 
 We repeat the process for executing the other two remaining instructions: We click on the **STEP OVER** button again and the next **message** is shown in the **debug console**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-09.png)
+
+Finally, we click on **STEP OVER** again and the last instruction is executed and the program finished
+
 (Screenshot)
 
 # Author

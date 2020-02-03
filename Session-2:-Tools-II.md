@@ -57,6 +57,18 @@ We have placed a **Breakpoint** in the **line number 1**
 
 #### Entering the debug mode
 
+once the Breakpoints are set (we can place more than one if we want) we press the **green bug button** on the right side of the run button
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-04.png)
+
+The program begins to execute until the first breakpoint is reached. In  our example, as the breakpoint is on the first line, none instruction is executed. The instruction on the breakpoint is **highlighted**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-05.png)
+
+A new **debug panel** opens in the bottom. The **debugger tab** is automatically selected. we can also notice a **green point** on the bug. This is for indicating that currently we are in **debug mode**
+
+Click on the **Console Tab** right to the debugger tab
+
 (Screenshot)
 
 # Author

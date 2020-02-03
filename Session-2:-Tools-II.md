@@ -17,6 +17,9 @@
 
 ## Introduction
 
+Writing programs is not difficult. What is more complex is making them work as expected. When our programs do not work or generate strange errors, we say they have **bugs**. The process of **finding the errors** is called **debuging**: we want to remove all the bugs
+
+In this session we will learn **how to debug** our programs by executing them **step by step**
 
 # Author
 

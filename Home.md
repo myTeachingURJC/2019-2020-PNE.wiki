@@ -44,6 +44,11 @@
 * [Carolina Manso de Zúñiga Ajuria](https://github.com/Carol-mza)
 * [María Jiangxin Lozano Bazo](https://github.com/mjlozanob)
 * [Gregorio Caballero Rodriguez](https://github.com/gcaballeror2019)
+* [Enrique Feito Casares](https://github.com/by3nrique)
+* [Pilar Aguilar de la Fuente](https://github.com/pilaraguilar)
+* [Alvaro Espinosa Ferreras](https://github.com/alvaroef)
+* [Alba Centeno Lopez](https://github.com/acenlop)
+* [Raquel Perea Calvo](https://github.com/raquelperea)
 * [](https://github.com/)
 
 

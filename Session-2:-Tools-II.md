@@ -155,6 +155,10 @@ We **repeat** this process until we reach the last value
 
 It is easy to debug the programs, right? 😉
 
+In this **animation** the above execution can be seen
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-10.gif)
+
 # Author
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

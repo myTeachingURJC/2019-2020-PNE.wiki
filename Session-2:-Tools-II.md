@@ -303,9 +303,18 @@ Make sure that you have **upload all the exercises** form the **session 1** (tha
 * The main program should call the fibon() function and print the 5th, 10th and 15th terms in the console
 * **Execute** the program **step by step**
 * Use the step into button for watching how the fibon() function works. Try also the step out button
-* The function should be like this:
+* The output should be like this:
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/ex2-01.png)
 
-(todo)
+### Exercise 3
+
+* **Filename**: Session-02/fibo-sumN.py
+* **Description**: Write a function called fibosum(n) that calculates the sum of the n first fibonacci terms. The main program should call this function twices, with the arguments n=5 and n=10
+* **Execute** the program **step by step**
+* Use the **step into** and **step out** buttons for debugging. Notice that now you have 2 functions at different levels (one function is calling the other). Use step into twice to enter into the fibon() function
+* The output should be like this:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/ex3-01.png)
 
 # Author
 

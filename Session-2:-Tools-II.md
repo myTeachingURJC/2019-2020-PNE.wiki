@@ -69,6 +69,14 @@ A new **debug panel** opens in the bottom. The **debugger tab** is automatically
 
 Click on the **Console Tab** right to the debugger tab
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-06.png)
+
+There is were the **printed messages** will appear
+
+#### Our first step: STEP OVER
+
+
+
 (Screenshot)
 
 # Author

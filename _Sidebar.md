@@ -2,7 +2,7 @@
 
 [S0: Introduction](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Introduction)   
 [S1: Tools I](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-1:-Tools-I)  
-[S2: Tools II]  
+[S2: Tools II](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-2:-Tools-II)  
 
 ### Practice 0
 [S3-S4: Tools III]  

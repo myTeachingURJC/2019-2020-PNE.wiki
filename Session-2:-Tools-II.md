@@ -119,6 +119,14 @@ Let's place a **breakpoint** in the print statement, in line 4. Chose the **coun
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-01.png)
 
+The program is executed. It enters the for loop and reach the Breakpoint. Notice that inside the loop there is one variable i. Its value can be seen on the lower panel in the right. Currently i = 1
+
+The **i** variable can also be seen on the right of the **for statement** ( i: 1). Click on the **Console TAB** and **STEP OVER** the print instruction
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-02.png)
+
+The next instruction is **highlighted** (for) and the value of the **i variable** is printed on the **console**. **STEP OVER** again
+
 
 
 # Author

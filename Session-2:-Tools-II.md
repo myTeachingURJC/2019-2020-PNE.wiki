@@ -17,6 +17,7 @@
     * [Stepping over the next instructions](#stepping-over-the-next-instructions)  
   * [Count.py: Print the numbers from 1 to 20](#countpy-printing-numbers-from-1-to-20)  
   * [Sum20.py: Sum the 20 first integer numbers](#sum20py-sum-the-20-first-integer-numbers)  
+* [Stepping into a function](#stepping-into-a-function)  
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

@@ -153,7 +153,7 @@ We **repeat** this process until we reach the last value
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-09.png)
 
-It is easy to debug the programs, right? 😉
+It is easy to debug the programs, right? 🙂
 
 In this **animation** the above execution can be seen
 

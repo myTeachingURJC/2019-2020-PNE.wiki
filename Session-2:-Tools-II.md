@@ -298,6 +298,12 @@ Make sure that you have **upload all the exercises** form the **session 1** (tha
 
 ### Exercise 2
 
+* **Filename**: Session-02/fiboN.py
+* **Description**: Convert the previous program into the function fibon(n) that calculates the nth Fibonacci term and return it
+* The main program should call the fibon() function and print the 5th, 10th and 15th terms in the console
+* **Execute** the program **step by step**
+* Use the step into button for watching how the fibon() function works. Try also the step out button
+
 # Author
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

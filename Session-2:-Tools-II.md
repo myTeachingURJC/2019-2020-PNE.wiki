@@ -255,7 +255,25 @@ After executing some instruction, this is what we see:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-08.png)
 
-TODO
+If we want to finish the execution of the sumn function and stop in the upper level, were the function was previously called, we press the **STEP out** button
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-09.png)
+
+After that, the instruction were the sumn function was called is **highlated**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-10.png)
+
+We press the **STEP over** function and see the result on the console, just like the previous debugging. The next instruction is **highlighted**. Notice that now we **no longer see** the **n,res and i variables**. We are in an outer scope where that variables do not exists. They only exist in the sumn scope
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-11.png)
+
+We can now **step over** or **step into** the sumn function. Let's step into again
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-12.png) 
+
+As we are calling the sumn function with the parameter 100, the **n variables** equals **100** now (in the previous call it was n = 20)
+
+We can finish the execution by clicking on the **resume button**. As there are no more Breakpoints, it will complete the execution until the end
 
 # Author
 

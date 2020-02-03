@@ -21,6 +21,8 @@ Writing programs is not difficult. What is more complex is making them work as e
 
 In this session we will learn **how to debug** our programs by executing them **step by step**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/intro-01.jpg)
+
 # Author
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

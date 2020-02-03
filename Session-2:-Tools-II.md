@@ -243,6 +243,12 @@ Let's debug again. Click on the **debug button**. Now, click on the **Step into*
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-06.png)
 
+You can see that the **next instruction highlighted** is now the first **inside the sumn** function. Instead of moving to the next instruction in the main program, it has stopped in the first instruction inside the function
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-07.png)
+
+If we press the **Step over** function, we can see whats going on inside de function, exactly in the same way than we did before. We can also see the **variables** used in the sumn function
+
 TODO
 
 # Author

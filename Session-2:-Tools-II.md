@@ -12,6 +12,7 @@
 * [Step by Step execution](#step-by-step-execution)  
   * [Hello world step by step](#hello-world-step-by-step)  
     * [Setting our first breakpoint](#setting-our-first-breakpoint)  
+    * [Entering the debug mode](#entering-the-debug-mode)  
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

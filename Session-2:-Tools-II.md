@@ -195,6 +195,7 @@ we press the resume button for the last time and see the result on the console. 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sum-04.png)
 
+## Stepping into a function
 
 
 TODO

@@ -147,6 +147,12 @@ We press the **resume button** again. We reach the same line, but the **variable
 
 We **repeat** this process until we reach the last value
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-08.png)
+
+**The variable i is 20** (but it has not been printed yet on the console). We press the **resume button** for the last time. The execution is **completed** and the **debug mode ended**
+
+
+
 # Author
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

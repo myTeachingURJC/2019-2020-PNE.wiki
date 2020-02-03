@@ -79,6 +79,10 @@ Let's execute the **current instruction**. Press on the small button that says *
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-07.png)
 
+We can see on the console the message printed by the first instruction. The line with the next instruction is **highlighted**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-08.png)
+
 (Screenshot)
 
 # Author

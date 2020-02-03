@@ -127,6 +127,9 @@ The **i** variable can also be seen on the right of the **for statement** ( i: 1
 
 The next instruction is **highlighted** (for) and the value of the **i variable** is printed on the **console**. **STEP OVER** again
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-03.png)
+
+The **variable i** is **incremented to 2**, and the next print instruction is highlighted
 
 
 # Author

@@ -4,7 +4,9 @@
 * **Time**: 2h
 * **Date**: Tuesday, Feb-4th-2020
 * **Goals**:
-  * TODO
+  * Learn how to execute programs step by step
+  * Learn the difference between step over, step into and step out
+  * Practice with all the concepts introduced so far
 
 ## Contents
 

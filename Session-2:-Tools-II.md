@@ -6,7 +6,7 @@
 * **Goals**:
   * TODO
 
-# Contents
+## Contents
 
 * [Introduction](#introduction)  
 * TODO
@@ -22,6 +22,16 @@ Writing programs is not difficult. What is more complex is making them work as e
 In this session we will learn **how to debug** our programs by executing them **step by step**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/intro-01.jpg)
+
+## Step by step Execution
+
+The Pycharm IDE has an integrated tool for letting us to execute our programs line by line. This is what is called as **step by step execution**
+
+### Hello world: step by step
+
+Let's practice with the **hello.py** program that we already did in the session 1. It should be in the **Hello folder** in our **local working repository** (2019-2020-PNE-Practices)
+
+
 
 # Author
 

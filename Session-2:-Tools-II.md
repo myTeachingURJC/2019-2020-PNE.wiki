@@ -135,6 +135,10 @@ The **variable i** is **incremented to 2**, and the next print instruction is **
 
 Now, instead of Stepping over, let's resume the program clicking on the **resume button** (on the left) or by pressing the **F9 key**:
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-05.png)
+
+The program is executed until the **next breakpoint** is reached:
+
 
 
 # Author

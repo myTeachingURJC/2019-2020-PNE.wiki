@@ -247,7 +247,13 @@ You can see that the **next instruction highlighted** is now the first **inside 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-07.png)
 
-If we press the **Step over** function, we can see whats going on inside de function, exactly in the same way than we did before. We can also see the **variables** used in the sumn function
+If we press the **Step over** function, we can see what is going on **inside de function**, exactly in the same way than we did before. We can also see the **variables** used in the sumn function
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-08.png)
+
+After executing some instruction, this is what we see:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-08.png)
 
 TODO
 

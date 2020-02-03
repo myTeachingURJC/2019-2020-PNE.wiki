@@ -39,6 +39,18 @@ As we have already execute it one time, there is an **existing configuration**. 
 
 A **new Run panel** is opened below. We can see there the **output** of the **print instructions**
 
+#### Setting our first Breakpoint
+
+As we are running the program, all the prints are executed one after another until the program finished. What we want to do now is executing them **step by step**
+
+The **first step** is to select the line in which we want the program to stop. This is called a **breakpoint**. The program is executed until the breakpoint is reached. Then, the program is paused, and we can examine what has happend in the output console
+
+Let's place a **Breakpoint** in the **first print** instruction. Go to the **right side** of the **line number** and doble click with the mouse. A new **red circle** will appear
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-03.png)
+
+We have placed a **Breakpoint** in the **line number 1** 
+
 (Screenshot)
 
 # Author

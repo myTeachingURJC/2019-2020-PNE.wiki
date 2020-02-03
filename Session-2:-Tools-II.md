@@ -93,7 +93,13 @@ We repeat the process for executing the other two remaining instructions: We cli
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-09.png)
 
-Finally, we click on **STEP OVER** again and the last instruction is executed and the program finished
+Finally, we click on **STEP OVER** again and the **last instruction** is executed and the program **finished**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-10.png)
+
+The **debug mode is finished**. We no longer see the green dot under the bug
+
+In this **animation** all the process is shown
 
 (Screenshot)
 

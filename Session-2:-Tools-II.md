@@ -115,7 +115,7 @@ for i in range(1, 21):
     print(i, end=' ')
 ```
 
-Let's place a **breakpoint** in the print statement, in line 4. Chose the **count configuration** (or run the program if there is not a configuration yet) and press the **debug button***
+Let's place a **breakpoint** in the print statement, in line 4. Chose the **count configuration** (or run the program if there is not a configuration yet) and press the **debug button**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-01.png)
 

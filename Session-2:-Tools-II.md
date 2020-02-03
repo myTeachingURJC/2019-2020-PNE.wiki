@@ -103,6 +103,23 @@ In this **animation** all the process is shown
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/hello-11.gif)
 
+### Count.py: Printing numbers from 1 to 20
+
+Let's **debug our** second program. It is the **exercise number 2**, from the **session 1**. It prints the numbers from 1 to 20. This is the **code**:
+
+```python
+# Session 1. Exercise 2
+
+for i in range(1, 21):
+    print(i, end=' ')
+```
+
+Let's place a **breakpoint** in the print statement, in line 4. Chose the **count configuration** (or run the program if there is not a configuration yet) and press the **debug button***
+
+(Screenshot)
+
+
+
 
 # Author
 

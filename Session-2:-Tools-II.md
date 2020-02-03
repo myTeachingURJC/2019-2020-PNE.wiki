@@ -198,6 +198,48 @@ we press the resume button for the last time and see the result on the console. 
 
 ## Stepping into a function
 
+Let's create a **new program** for calculating the sum of the 20 first integers as well as the 100 first integers. We will call it as **sumN.py**
+
+As this is a new program created during the session 2, we will store it in a new folder called **Session-02**
+
+We need to convert the sum20.py program into a **function**, and then called it twice, using the arguments **n=20** and **n=100**. The code is this:
+
+
+```python
+# Function for calculating the sum of the
+# N first integer numbers
+
+
+def sumn(n):
+    res = 0
+    for i in range(1, n+1):
+        res += i
+    return res
+
+
+# -- The main program starts here
+print("Sum of the 20 first integers: ", sumn(20))
+print("Sum of the 100, frist integers: ", sumn(100))
+```
+Before executing step by step, let's **run** it
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-01.png)
+
+We see the results on the console. A **new configuration** called **sumN** has also been created
+
+Place a **Breakpoint** in the first print sentence and execute **debug**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-02.png)
+
+If we press the **STEP OVER** button, the **sumn** function is called, the result is calculated, printed on the console and the **next print instruction is highlighted**. Notice that we have **not executed** the instructions of the sumn function step by step
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-03.png)
+
+If we press the **STEP OVER** button again, the same happens: the new value is calculated by calling to the sumn function, and the result value is printed on the console. Then the **program is finished**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-04.png)
+
+
 
 TODO
 

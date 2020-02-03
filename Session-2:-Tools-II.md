@@ -275,7 +275,7 @@ As we are calling the sumn function with the parameter 100, the **n variables** 
 
 We can finish the execution by clicking on the **resume button**. As there are no more Breakpoints, it will complete the execution until the end
 
-## Practicing
+## Exercises
 
 Now it is your turn. The only way of learning how to debug a program, is debugging many programs!
 

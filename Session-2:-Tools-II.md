@@ -200,7 +200,7 @@ we press the resume button for the last time and see the result on the console. 
 
 Let's create a **new program** for calculating the sum of the 20 first integers as well as the 100 first integers. We will call it as **sumN.py**
 
-As this is a new program created during the session 2, we will store it in a new folder called **Session-02**
+As this is a new program created during the **session 2**, we will store it in a new folder called **Session-02**
 
 We need to convert the sum20.py program into a **function**, and then called it twice, using the arguments **n=20** and **n=100**. The code is this:
 
@@ -239,7 +239,9 @@ If we press the **STEP OVER** button again, the same happens: the new value is c
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-04.png)
 
+Let's debug again. Click on the **debug button**. Now, click on the **Step into** button
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/sumN-06.png)
 
 TODO
 

@@ -19,7 +19,7 @@
   * [Sum20.py: Sum the 20 first integer numbers](#sum20py-sum-the-20-first-integer-numbers)  
 * [Stepping into a function](#stepping-into-a-function)  
 * [Exercises](#exercises)
-* TODO
+  * [Exercise 1](#exercise-1)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

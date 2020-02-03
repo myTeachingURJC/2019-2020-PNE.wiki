@@ -319,6 +319,20 @@ Make sure that you have **upload all the exercises** form the **session 1** (tha
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/ex3-01.png)
 
+## END of the session
+
+The session is finished. Make sure, during this week, that everything in this list is checked!
+
+* [ ] You have all the items of the session 1 checked!
+* [ ] Your working repo contains the Session-01 Folder with the following files:
+  * [ ] count.py
+  * [ ] sum20.py
+* [ ] Your working repo contains the Session-02 Folder with the following files:
+  * [ ] sumN.py
+  * [ ] fibonacci.py (Exercise 1)
+  * [ ] fiboN.py (Exercise 2)
+  * [ ] fibo-sumN.py (Exercise 3)
+
 # Author
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

@@ -129,7 +129,12 @@ The next instruction is **highlighted** (for) and the value of the **i variable*
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-03.png)
 
-The **variable i** is **incremented to 2**, and the next print instruction is highlighted
+The **variable i** is **incremented to 2**, and the next print instruction is **highlighted**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/count-04.png)
+
+Now, instead of Stepping over, let's resume the program clicking on the **resume button** (on the left) or by pressing the **F9 key**:
+
 
 
 # Author

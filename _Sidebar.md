@@ -3,46 +3,47 @@
 [S0: Introduction](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Introduction)   
 [S1: Tools I](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-1:-Tools-I)  
 [S2: Tools II](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-2:-Tools-II)  
+[S3: Practicing with the tools](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-3:-Practicing-with-the-tools)
 
 ### Practice 0
-[S3-S4: Tools III]  
+[S4-S5: Tools III]  
 
-### Practice 1
-[S5: OOP-1]  
-[S6: OOP-2]  
+### pactice 1
+[S6: OOP-1]  
+[S7: OOP-2]  
 
 ### Practice 2
-[S7: Client-Server-1]  
-[S8: Client-Server-2]  
+[S8: Client-Server-1]  
+[S9: Client-Server-2]  
 
 ### Practice 3
-[S9: Client-server-3]  
-[S10: Client-server-4]  
+[S10: Client-server-3]  
+[S11: Client-server-4]  
 
 ### Practice 4
-[S11: HTTP protocol-1]  
-[S12: HTTP protocol-2]  
+[S12: HTTP protocol-1]  
+[S13: HTTP protocol-2]  
 
 ### Practice 5
-[S13: HTTP module]  
 [S14: HTTP module]  
+[S15: HTTP module]  
 
 ### Practice 6
-[S15: HTML forms]  
 [S16: HTML forms]  
+[S17: HTML forms]  
 
 ### Practice 7
-[S17: JSON and API REST]  
 [S18: JSON and API REST]  
+[S19: JSON and API REST]  
 
 ### Practice 8
 
-[S19: API REST]  
 [S20: API REST]  
+[S21: API REST]  
 
 ### Final project
 
-[S21: Final project specification]  
+[S22: Final project specification]  
 
 ### Final project 2
 

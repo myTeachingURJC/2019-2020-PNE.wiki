@@ -64,7 +64,7 @@ ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
 * [ ] You have all the items of the session 2 checked!
-* [ ] Your working repo contains the Session-03 Folder with the following files:
+* [ ] Your working repo contains the **Session-03** Folder with the following files:
   * [ ] dna_count.py
   * [ ] dna_count_file.py
 

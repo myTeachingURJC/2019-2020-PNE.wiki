@@ -16,7 +16,7 @@
 * [Introduction](#introduction)  
 * [Exercises](#exercises)
   * [Exercise 1: Finding the bug](#exercise-1-finding-the-bug)  
-  * [Exercise 3: Counting DNA bases](#exercise-2-counting-dna-bases)
+  * [Exercise 2: Counting DNA bases](#exercise-2-counting-dna-bases)
   * [Exercise 3: Counting DNA bases from a file](#exercise-3-counting-dna-bases-from-a-file)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
@@ -98,6 +98,7 @@ The session is finished. Make sure, during this week, that everything in this li
 
 * [ ] You have all the items of the session 2 checked!
 * [ ] Your working repo contains the **Session-03** Folder with the following files:
+  * [ ] debug_me.py
   * [ ] dna_count.py
   * [ ] dna_count_file.py
 

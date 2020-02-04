@@ -15,6 +15,8 @@
 
 * [Introduction](#introduction)  
 * [Exercises](#exercises)
+  * [Exercise 1: Counting DNA bases](#exercise-1-counting-dna-bases)
+  * [Exercise 2:]()
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

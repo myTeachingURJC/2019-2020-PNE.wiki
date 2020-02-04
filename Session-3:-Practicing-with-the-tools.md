@@ -24,7 +24,7 @@
 
 ## Introduction
 
-It is very important that you learn to use the tools: **Github** + **pycharm**. You should get confident. In this session you will have **time to practice** by your own. There are some proposes exercises for you to work
+It is very important that you learn to use the tools: **Github** + **pycharm**. You should get confident with them. In this session you will have **time to practice** by your own. There are some proposes exercises for you to work
 
 If you have not finished the exercises proposed in the previous sessions do it now, and when finished, continue with the exercises proposed in this session. It is very important that you try to do all the exercises
 

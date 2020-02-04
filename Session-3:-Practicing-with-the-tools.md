@@ -15,8 +15,9 @@
 
 * [Introduction](#introduction)  
 * [Exercises](#exercises)
-  * [Exercise 1: Counting DNA bases](#exercise-1-counting-dna-bases)
-  * [Exercise 2: Counting DNA bases from a file](#exercise-2-counting-dna-bases-from-a-file)
+  * [Exercise 1: Finding the bug](#exercise-1-finding-the-bug)  
+  * [Exercise 3: Counting DNA bases](#exercise-2-counting-dna-bases)
+  * [Exercise 3: Counting DNA bases from a file](#exercise-3-counting-dna-bases-from-a-file)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

@@ -51,7 +51,7 @@ Suppose that the user always introduce correct sequences (you do not have to man
 ### Exercise 2: Counting DNA bases from a file
 
 * **Filename**: Session-03/dna_count_file.py
-* **Filename**: Session-03/dna.txt. Text file with the DNA sequence. It can have sequences in separated lines. This is an example of the DNA text file: 
+* **Filename**: Session-03/dna.txt. Text file with the **DNA sequence**. It can have sequences in separated lines. This is an example of the DNA text file: 
 ```
 AGTACACTGGT
 ACCAGTGTACT

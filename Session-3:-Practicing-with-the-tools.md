@@ -32,7 +32,35 @@ If you have not finished the exercises proposed in the previous sessions do it n
 
 All these exercises should be stored in your **working repo** in the **Session-03** folder. Do not forget to upload them to Github
 
-### Exercise 1: Counting DNA Bases
+
+### Exercise 1: Finding the bug!
+* **Filename**: Session-03/debug_me.py. Create the python with this content:
+```python
+# --- Find the error!
+
+
+def g(a, b):
+    return a - b
+
+
+def f(a, b, c, d):
+    t0 = a + b - g(a, 0)
+    t1 = g(c, d)
+    t3 = 2 * (t0 / t1)
+    return t0 + 2*t1 + t3*t3
+
+
+# -- Main program
+print("Result 1: ", f(5, 2, 5, 0))
+print("Result 2: ", f(0, 2, 3, 3))
+print("Result 3: ", f(1, 3, 2, 3))
+print("Result 4: ", f(1, 9, 22.0, 3))
+```
+
+* Execute the program. What happens?
+* Execute it step by step. Could you find where is the problem!
+
+### Exercise 2: Counting DNA Bases
 
 * **Filename**: Session-03/dna_count.py
 * **Description**: Create a program for counting the number of **bases** presented in a **DNA sequence**. The user introduces a sequence of letter representing the DNA chain. For example: CATGTAGACTAG. Our program should calculate the **total length**, and the number of bases that compound the sequence. In the previous example sequence, the **output** of our program should be like this:
@@ -49,7 +77,7 @@ G: 3
   * You **must** use a *loop* for counting the bases
   * Suppose that the user always introduce **correct sequences** (you do not have to manage any error yet)
 
-### Exercise 2: Counting DNA bases from a file
+### Exercise 3: Counting DNA bases from a file
 
 * **Filename**: Session-03/dna_count_file.py
 * **Filename**: Session-03/dna.txt. Text file with the **DNA sequence**. It can have sequences in separated lines. This is an example of the DNA text file: 

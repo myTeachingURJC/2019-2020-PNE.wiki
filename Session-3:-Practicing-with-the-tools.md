@@ -101,6 +101,7 @@ The session is finished. Make sure, during this week, that everything in this li
   * [ ] debug_me.py
   * [ ] dna_count.py
   * [ ] dna_count_file.py
+  * [ ] dna.txt
 
 # Author
 

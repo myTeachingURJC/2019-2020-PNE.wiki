@@ -50,10 +50,11 @@
 * [Alba Centeno Lopez](https://github.com/acenlop)
 * [Raquel Perea Calvo](https://github.com/raquelperea)
 * [Lydia Fernández González](https://github.com/lydiafg)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
+* [Marina Rodríguez de Viguri Azor](https://github.com/marinadeviguri)
+* [Amparo Sapena](https://github.com/amparosap)
+* [Belén Chérrez Amaya](https://github.com/bcherrez)
+* [Silvia Hernández Díez-Ochoa](https://github.com/Silviahdo)
+* [Nerea Ortín Asensio](https://github.com/nereaortin)
 * [](https://github.com/)
 
 

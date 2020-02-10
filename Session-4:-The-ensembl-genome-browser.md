@@ -13,6 +13,7 @@
 * [Architecture](#architecture)
 * [Formats](#formats) 
 * [Playing with Ensembl](#playing-with-ensembl)
+  * [Accesing the Human gnome](h#accesing-the-human-gnome)  
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

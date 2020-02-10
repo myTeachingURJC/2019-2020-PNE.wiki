@@ -56,7 +56,13 @@ As Engineers we should **understand that formats**, and to be able to **create p
 
 Just to **get familiar** with the **Ensembl web page**, Let's play a little bit:
 
-* Enter into the [ensembl.org](http://www.ensembl.org/index.html) web page and have a look (5 minutes)
+* Enter into the [ensembl.org](http://www.ensembl.org/index.html) web page
+* Let's have a look of all the species available in the database. Click on **View full list of all Ensembl species**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-01.png)
+
+### TODO
+
 * Go to the [Chromosome](https://en.wikipedia.org/wiki/Chromosome) page in wikipedia. Find the link to the human chromosome 10 and enter into its page
 * Have a look to the right. can you find the link of the Chromosome 10 in Ensamb? Enter into it and play (5 minutos)
 * From the chromosome 10 Wikipedia page: find the FRAT1 gene. Enter into the page

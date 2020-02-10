@@ -14,6 +14,7 @@
 * [Formats](#formats) 
 * [Playing with Ensembl](#playing-with-ensembl)
   * [Accesing the Human gnome](#accesing-the-human-gnome)  
+  * [Accesing a single gene](#accesing-a-single-gene)  
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

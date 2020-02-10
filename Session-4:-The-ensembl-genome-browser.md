@@ -131,10 +131,11 @@ Click on the **Chromosome number 10**
 
 There you will see all the information related to this chromosome. Let's scroll down to the **Gene List section**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-04.png)
+
 
 ### TODO
 
-* Go to the [Chromosome](https://en.wikipedia.org/wiki/Chromosome) page in wikipedia. Find the link to the human chromosome 10 and enter into its page
 * Have a look to the right. can you find the link of the Chromosome 10 in Ensamb? Enter into it and play (5 minutos)
 * From the chromosome 10 Wikipedia page: find the FRAT1 gene. Enter into the page
 * FRAT1 page: Can you find the link to the Ensambl database? Enter into it

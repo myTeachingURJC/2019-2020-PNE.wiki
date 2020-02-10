@@ -138,7 +138,9 @@ You can see there the **names** of all the genes located in the Chromose 10. Let
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-05.png)
 
+**Scroll down** the page. On the **right side** there is a summary of the Gene. You will find there a **link** to the gene in the **Ensembl database**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-06.png)
 
 ### TODO
 

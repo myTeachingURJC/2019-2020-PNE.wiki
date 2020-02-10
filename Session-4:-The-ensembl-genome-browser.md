@@ -157,9 +157,17 @@ That link will take us directly to the previous **FRAT1 Ensembl page**, were we 
 
 ## Exercises
 
-TODO
+Let's practice with the ensembl database. Create the **Session-04 folder** in your working repository. Store all the files create during this session (exercises and sequences)
 
 ### Exercise 1
+
+Get from the Ensembl database the following sequences of the given **Genes**:
+
+* **RNU6_269P** gene, from Chromose 16 of the Human gnome
+  * **Filename**: Session-04/RNU6_269P.txt 
+* **FRAT1**. Chromosome 10. Human Gnome
+  * **Filename**: Session-04/FRAT1.txt
+
 
 * **Filename**: Session-02/fibonacci.py
 * **Description**: 

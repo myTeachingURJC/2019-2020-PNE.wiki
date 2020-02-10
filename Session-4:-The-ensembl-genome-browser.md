@@ -127,7 +127,9 @@ It is also possible to download the **sequence of a Gene** just knowing its **na
 
 Click on the **Chromosome number 10**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-03.png)
 
+There you will see all the information related to this chromosome. Let's scroll down to the **Gene List section**
 
 
 ### TODO

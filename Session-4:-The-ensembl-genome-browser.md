@@ -63,6 +63,11 @@ Just to **get familiar** with the **Ensembl web page**, Let's play a little bit 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-01.png)
 
+* There appear a list of all the species. Write **human** on the right for shortening the list, and then click on the **human link**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-02.png)
+
+
 ### TODO
 
 * Go to the [Chromosome](https://en.wikipedia.org/wiki/Chromosome) page in wikipedia. Find the link to the human chromosome 10 and enter into its page

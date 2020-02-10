@@ -171,12 +171,6 @@ Get from the Ensembl database the following sequences of the given **Genes**:
 * **U5**. Clown anemonefish
   * **Filename**: Session-04/U5.txt
 
-
-
-* **Filename**: Session-02/fibonacci.py
-* **Description**: 
-* The output should be like this:
-
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

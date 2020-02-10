@@ -170,6 +170,9 @@ Get from the Ensembl database the following sequences of the given **Genes**:
   * **Filename**: Session-04/FRAT1.txt
 * **U5**. Clown anemonefish
   * **Filename**: Session-04/U5.txt
+* **ADA**. Human Gnome. In which Chromosome is found?
+  * **Filename**: Session-04/ADA.txt
+
 
 ## END of the session
 

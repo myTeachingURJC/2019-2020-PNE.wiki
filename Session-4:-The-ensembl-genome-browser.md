@@ -230,6 +230,7 @@ The session is finished. Make sure, during this week, that everything in this li
   * [ ] head.py 
   * [ ] body.py
   * [ ] sequence.py
+* [ ] All the previous files have been pushed to your remote Github repo
 
 
 # Author

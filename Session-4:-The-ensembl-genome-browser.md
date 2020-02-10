@@ -67,9 +67,50 @@ Just to **get familiar** with the **Ensembl web page**, Let's play a little bit 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-02.png)
 
-* The page of the **human gnome** is shown in the browser. Let's have a look at the Human karyotype. Click on the **view karyotype** optcion
+* The page of the **human gnome** is shown in the browser. Let's have a look at the **Human karyotype**. Click on the **view karyotype** option
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-03.png)
+
+* We can see now all the **chromosomes** of the Human gnome. Let's click on the **Chromose number 16**, for example
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-04.png)
+
+* We see a summary of the chromose. Let's select now a zone, with the mouse, near the the q21 region. Then click on **Jump to region overview** 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/blob/master/s4-ensemble/ensembl-05.png)
+
+* In the new panel, below, you will find the names of the **genes** located on that **region**. Choose one, for example the **RNU6-269P**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-06.png)
+
+* Then click on **Gene ID**. We want to have **more information** about this gene
+
+https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-07.png
+
+* The **summary page** of that gene is shown. Now click on the left, on the **Sequence option**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/blob/master/s4-ensemble/ensembl-08.png)
+
+* On the **bottom left** we can see a new button for **downloading** that sequence
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-09.png)
+
+* We select the **FASTA format** (the default) and click on **Download**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-10.png)
+
+* A file called **Homo_sapiens_RNU6_269P_sequence.fa** will be download. We chose the **Save File** option and click on **OK**
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-11.png)
+
+* After some seconds we will see the file available on the folder were it was saved (in this example it is located in the Download directory) 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-12.png)
+
+* Just doble click on it from the file manager to open it. You are seeing all the bases of the RNU6-269P gene!
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-13.png)
+
+Now that we have that file with the bases, we can perform **calculations** such as the total number and the percentages of each base. We will write **python programs** to do it automatically
 
 ### TODO
 

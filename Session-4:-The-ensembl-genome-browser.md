@@ -32,9 +32,15 @@ As **Engineers**, you should understand the **technology behind these databases*
 
 ## Architecture
 
-TODO
+This is a drawing of the main ideas of the architecture we are using in this subject
 
-(Drawings!)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/architecture-01.png)
+
+We have the **Ensembl database**, that is located anywhere on the internet. It has a lot of information about the **vertebrates gnome**. There is also a **server** that is capable of accessing to this huge** database** and give the information to us. On one hand, any user can access this database using the browser. In this case the server is showing web pages. On then other hand, the server can also give that information to **other apps** on the internet (not users)
+
+We will learn how to create **python clients** capable of accessing to this information. We will also learn how to create **python apps** that are both a **client** and a **server**. On one side they offer a service to both users/apps. On the other side they are client that ask for information to the **Ensembl** database, process it and return it to the user/app
+
+We have to learn the **terminology** and all the **protocols**, **data formats** and **APIs** for implementing it in our **python apps** 
 
 ## Formats
 

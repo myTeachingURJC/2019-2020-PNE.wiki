@@ -109,11 +109,16 @@ https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-0
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-12.png)
 
-* Just doble click on it from the file manager to open it. You are seeing all the bases of the RNU6-269P gene!
+* Just doble click on it from the file manager to open it. You are seeing all the bases of the RNU6-269P gene! Congrats! You've downloaded your fist gene sequence! :-)
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-13.png)
 
 Now that we have that file with the bases, we can perform **calculations** such as the total number and the percentages of each base. We will write **python programs** to do it automatically
+
+### Accesing a single gene
+
+It is also possible to download the **sequence of a Gene** just knowing its **name**. Let's have a look at [human Chromosome in wikipedia](https://en.wikipedia.org/wiki/Human_genome)
+
 
 ### TODO
 
@@ -126,7 +131,7 @@ Now that we have that file with the bases, we can perform **calculations** such 
 * You will see the FRAT1 gene in FASTA format in the browser
 * LEt's save that information into a file. Go back and right click on the text link. Click on **save link as**. Save the file as FRAT1.txt
 * Go to your computer local file manager and open the file 
-* Congrats! You've downloaded your fist gene sequence! :-)
+* 
 
 ## Exercises
 

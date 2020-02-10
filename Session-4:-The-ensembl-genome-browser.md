@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s2-tool-2/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/Cover/Cover.png)
 
 # Session 4: The ensemble genome browser
 

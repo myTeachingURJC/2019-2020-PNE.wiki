@@ -34,6 +34,8 @@ As **Engineers**, you should understand the **technology behind these databases*
 
 TODO
 
+(Drawings!)
+
 ## Formats
 
 The information located in the databases is available in **different formats**. The most important are:

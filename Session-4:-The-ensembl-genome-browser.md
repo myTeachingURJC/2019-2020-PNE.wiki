@@ -55,7 +55,7 @@ As Engineers we should **understand that formats**, and to be able to **create p
 
 ## Activities
 
-Just to **get familiar** with the **Ensembl web page**, Let's play a little bit:
+Just to **get familiar** with the **Ensembl web page**, Let's play a little bit using the **browser**
 
 * Enter into the [ensembl.org](http://www.ensembl.org/index.html) web page
 * Let's have a look of all the species available in the database. Click on **View full list of all Ensembl species**

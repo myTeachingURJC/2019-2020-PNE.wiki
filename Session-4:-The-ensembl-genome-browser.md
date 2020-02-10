@@ -142,6 +142,12 @@ You can see there the **names** of all the genes located in the Chromose 10. Let
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-06.png)
 
+You will see the page in Ensembl, similar to the one that we already saw. Just click on the **Sequence option** on the left and repeat the previous process for **downloading the FRAT1** gene sequence to a file
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-07.png)
+
+You can also go to the **Emsambl main page** and enter **search** for the **FRAT1 gene**: 
+
 ### TODO
 
 * Let's download the data of the FRAT1 gene. Click on the Export data (on the left)

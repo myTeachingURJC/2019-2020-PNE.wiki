@@ -29,6 +29,9 @@ As **BIO-specialists**, you should be able to use the databases and understand t
 
 As **Engineers**, you should understand the **technology behind these databases**: the networks, the **internet architecture**, the **protocols**, the **formats**... and how to create **applications** that can access this databases. This is what this subject, the **Programming in Network Environments**, is about
 
+## Architecture
+
+TODO
 
 ## Exercises
 

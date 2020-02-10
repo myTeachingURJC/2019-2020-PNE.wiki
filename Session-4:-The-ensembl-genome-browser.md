@@ -7,7 +7,7 @@
 * **Goals**:
   * Learn about the Ensembl database
   * Know how to download dne sequences from Emsembl
-  * Practicing with real dna sequences files
+  * Practicing with real dna sequence files
 
 ## Contents
 

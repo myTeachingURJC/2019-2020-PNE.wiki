@@ -54,7 +54,7 @@ The information located in the databases is available in **different formats**. 
 
 As Engineers we should **understand that formats**, and to be able to **create programs** for **reading** data in those formats, and to **write** information with them
 
-## Activities
+## Playing with Ensembl
 
 Just to **get familiar** with the **Ensembl web page**, Let's play a little bit using the **browser**
 
@@ -67,6 +67,9 @@ Just to **get familiar** with the **Ensembl web page**, Let's play a little bit 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-02.png)
 
+* The page of the **human gnome** is shown in the browser. Let's have a look at the Human karyotype. Click on the **view karyotype** optcion
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/ensembl-03.png)
 
 ### TODO
 

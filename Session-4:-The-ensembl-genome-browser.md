@@ -10,6 +10,7 @@
 ## Contents
 
 * [Introduction](#introduction)  
+* [Architecture](#architecture)
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

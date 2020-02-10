@@ -174,26 +174,59 @@ Get from the **Ensembl database** the following sequences of the given **Genes**
 * **ADA**. Human Gnome. In which Chromosome is found?
   * **Filename**: Session-04/ADA.txt
 * **FXN**. Cat Gnome. In which Chromosome is found?
+  * **Filename**: Session-04/FXN.txt
 
 ### Exercise 2
 
+* **Filename**: Session-04/head.py
+* **Desription**: Write a python program that opens the file **RNU6_269P.txt** and prints only the first line
+```
+First line of the RNU6_269P.txt file:
+>16 dna:chromosome chromosome:GRCh38:16:58377452:58378748:-1
+```
+* **Consideration**: 
+  * Do not check for error when opening the file
 
+### Exercise 3
+
+* **Filename**: Session-04/body.py
+* **Description**: Write a program that opens the **U5.txt** file and prints in the console all the lines except the first one
+
+```
+Body of the U5.txt file:
+ATAGACCAAACATGAGAGGCTGTGAATGGTATAATCTTCGCCGTTCGACAGGTAAGGTTA
+TTTTTATTTTTTTTTTTTACTATTAAAGCGCTTTATAGATGTTTGTTCTTAATATTGCAG
+ATTTAACTTTAACAACTCATTGTGCACGGAAACTCTCCGTTTGAGGACAGCAGTAGCAGG
+...(the whole file is not shown in this output, but you should
+    see it in your console) ...
+TTCTTGATGCTGATGATTTAAGTCCAGTTTATGTTAACAGTGGCTAATGTTAACATAAAT
+GGAACTTACATCATTAGCATTATCTCAGACCGTAATAAAATTTGAACAGTAATA
+```
+
+* **Considerations**
+  * Do not check for error when opening the file
+
+### Exercise 4
+
+* **Session-04/sequence.py**
+* **Description**: Write a program that opens the ADA.txt file and writes the total number of bases (Have in mind that you should remove the new line ('\n') characters
+* **Considerations**: Remove the first line (the header) and all the '\n' characters. Then the total number of bases can be calculated using the len() function
 
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-TODO
+* [ ] You have all the items of the session 3 checked!
+* [ ] Your working repo contains the **Session-04 Folder** with the following files:
+  * [ ] RNU6_269P.txt
+  * [ ] FRAT1.txt
+  * [ ] U5.txt
+  * [ ] ADA.txt
+  * [ ] FXN.txt
+  * [ ] head.py 
+  * [ ] body.py
+  * [ ] sequence.py
 
-* [ ] You have all the items of the session 1 checked!
-* [ ] Your working repo contains the Session-01 Folder with the following files:
-  * [ ] count.py
-  * [ ] sum20.py
-* [ ] Your working repo contains the Session-02 Folder with the following files:
-  * [ ] sumN.py
-  * [ ] fibonacci.py (Exercise 1)
-  * [ ] fiboN.py (Exercise 2)
-  * [ ] fibo-sumN.py (Exercise 3)
 
 # Author
 

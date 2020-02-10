@@ -167,6 +167,9 @@ Get from the Ensembl database the following sequences of the given **Genes**:
   * **Filename**: Session-04/RNU6_269P.txt 
 * **FRAT1**. Chromosome 10. Human Gnome
   * **Filename**: Session-04/FRAT1.txt
+* **U5**. Clown anemonefish
+  * **Filename**: Session-04/U5.txt
+
 
 
 * **Filename**: Session-02/fibonacci.py

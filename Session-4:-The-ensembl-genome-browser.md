@@ -12,6 +12,7 @@
 * [Introduction](#introduction)  
 * [Architecture](#architecture)
 * [Formats](#formats) 
+* [Activities](#activities)
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

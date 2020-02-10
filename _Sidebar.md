@@ -6,7 +6,8 @@
 [S3: Practicing with the tools](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-3:-Practicing-with-the-tools)
 
 ### Practice 0
-[S4-S5: Tools III]  
+[S4: Ensembl I](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-4:-The-ensembl-genome-browser)
+S5: Ensembl II 
 
 ### pactice 1
 [S6: OOP-1]  

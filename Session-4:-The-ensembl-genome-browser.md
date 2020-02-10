@@ -148,14 +148,13 @@ You will see the page in Ensembl, similar to the one that we already saw. Just c
 
 You can also go to the **Emsambl main page** and enter **search** for the **FRAT1 gene**: 
 
-### TODO
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-08.png)
 
-* Let's download the data of the FRAT1 gene. Click on the Export data (on the left)
-* Then click on next. Select the text format (for example)
-* You will see the FRAT1 gene in FASTA format in the browser
-* LEt's save that information into a file. Go back and right click on the text link. Click on **save link as**. Save the file as FRAT1.txt
-* Go to your computer local file manager and open the file 
-* 
+Then press the **GO** button. The first entry is what we are looking for:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-09.png)
+
+That link will take us directly to the previous **FRAT1 Ensembl page**, were we can **download** the FRAT1 gene
 
 ## Exercises
 

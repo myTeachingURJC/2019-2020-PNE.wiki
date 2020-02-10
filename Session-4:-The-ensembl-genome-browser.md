@@ -117,7 +117,7 @@ Now that we have that file with the bases, we can perform **calculations** such 
 
 ### Accesing a single gene
 
-It is also possible to download the **sequence of a Gene** just knowing its **name**. Let's have a look at [human Chromosome in wikipedia](https://en.wikipedia.org/wiki/Human_genome)
+It is also possible to download the **sequence of a Gene** just knowing its **name**. Let's have a look at the [human Gnome in wikipedia](https://en.wikipedia.org/wiki/Human_genome)
 
 
 ### TODO

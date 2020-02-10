@@ -47,9 +47,9 @@ We have to learn the **terminology** and all the **protocols**, **data formats**
 
 The information located in the databases is available in **different formats**. The most important are:
 
-* [FASTA](https://en.wikipedia.org/wiki/FASTA_format): for representing either nucleotide sequences or peptide sequences. This is a format used in Bioinformatics applications
-* [JSON](https://en.wikipedia.org/wiki/JSON): Generic format for representing any data object
-* [XML](https://en.wikipedia.org/wiki/XML): is a markup language that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable
+* [FASTA](https://en.wikipedia.org/wiki/FASTA_format): for representing either **nucleotide** sequences or **peptide** sequences. This is a format used in **Bioinformatics** applications
+* [JSON](https://en.wikipedia.org/wiki/JSON): Generic format for representing any **data object**
+* [XML](https://en.wikipedia.org/wiki/XML): is a **markup language** that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable
 
 As Engineers we should **understand that formats**, and to be able to **create programs** for **reading** data in those formats, and to **write** information with them
 

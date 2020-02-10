@@ -16,6 +16,7 @@
   * [Accesing the Human gnome](#accesing-the-human-gnome)  
   * [Accesing a single gene](#accesing-a-single-gene)  
 * [Exercises](#exercises)
+  * [Exercise 1](#exercise-1)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

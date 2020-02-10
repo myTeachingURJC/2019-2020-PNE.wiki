@@ -12,7 +12,7 @@
 * [Introduction](#introduction)  
 * [Architecture](#architecture)
 * [Formats](#formats) 
-* [Activities](#activities)
+* [Playing with Ensembl](#playing-with-ensembl)
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

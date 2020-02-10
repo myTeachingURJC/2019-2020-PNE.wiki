@@ -136,14 +136,12 @@ There you will see all the information related to this chromosome. On the right 
 
 You can see there the **names** of all the genes located in the Chromose 10. Let's find the **FRAT1 gene**, for example, and click on it to see **more information**:
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-05.png)
 
 
 
 ### TODO
 
-* Have a look to the right. can you find the link of the Chromosome 10 in Ensamb? Enter into it and play (5 minutos)
-* From the chromosome 10 Wikipedia page: find the FRAT1 gene. Enter into the page
-* FRAT1 page: Can you find the link to the Ensambl database? Enter into it
 * Let's download the data of the FRAT1 gene. Click on the Export data (on the left)
 * Then click on next. Select the text format (for example)
 * You will see the FRAT1 gene in FASTA format in the browser

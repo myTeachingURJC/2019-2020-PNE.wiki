@@ -130,9 +130,13 @@ Click on the **Chromosome number 10**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-03.png)
 
-There you will see all the information related to this chromosome. Let's scroll down to the **Gene List section**
+There you will see all the information related to this chromosome. On the right you can also find a **link to the ensembl database**. Let's scroll down to the **Gene List section** first
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-04.png)
+
+You can see there the **names** of all the genes located in the Chromose 10. Let's find the **FRAT1 gene**, for example, and click on it to see **more information**:
+
+
 
 
 ### TODO

@@ -119,6 +119,16 @@ Now that we have that file with the bases, we can perform **calculations** such 
 
 It is also possible to download the **sequence of a Gene** just knowing its **name**. Let's have a look at the [human Gnome in wikipedia](https://en.wikipedia.org/wiki/Human_genome)
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-01.png)
+
+**Scroll down** until the section called **Molecular organization and gene content**. There we can see all the chromosomes
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/wikipedia-02.png)
+
+Click on the **Chromosome number 10**
+
+
+
 
 ### TODO
 

@@ -33,6 +33,32 @@ As **Engineers**, you should understand the **technology behind these databases*
 
 TODO
 
+## Formats
+
+The information located in the databases is available in **different formats**. The most important are:
+
+* [FASTA](https://en.wikipedia.org/wiki/FASTA_format): for representing either nucleotide sequences or peptide sequences. This is a format used in Bioinformatics applications
+* [JSON](https://en.wikipedia.org/wiki/JSON): Generic format for representing any data object
+* [XML](https://en.wikipedia.org/wiki/XML): is a markup language that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable
+
+As Engineers we should **understand that formats**, and to be able to **create programs** for **reading** data in those formats, and to **write** information with them
+
+## Activities
+
+Just to **get familiar** with the **Ensembl web page**, Let's play a little bit:
+
+* Enter into the [ensembl.org](http://www.ensembl.org/index.html) web page and have a look (5 minutes)
+* Go to the [Chromosome](https://en.wikipedia.org/wiki/Chromosome) page in wikipedia. Find the link to the human chromosome 10 and enter into its page
+* Have a look to the right. can you find the link of the Chromosome 10 in Ensamb? Enter into it and play (5 minutos)
+* From the chromosome 10 Wikipedia page: find the FRAT1 gene. Enter into the page
+* FRAT1 page: Can you find the link to the Ensambl database? Enter into it
+* Let's download the data of the FRAT1 gene. Click on the Export data (on the left)
+* Then click on next. Select the text format (for example)
+* You will see the FRAT1 gene in FASTA format in the browser
+* LEt's save that information into a file. Go back and right click on the text link. Click on **save link as**. Save the file as FRAT1.txt
+* Go to your computer local file manager and open the file 
+* Congrats! You've downloaded your fist gene sequence! :-)
+
 ## Exercises
 
 TODO

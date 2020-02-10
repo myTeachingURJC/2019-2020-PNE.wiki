@@ -6,7 +6,7 @@
 * **Date**: Tuesday, Feb-11th-2020
 * **Goals**:
   * Learn about the Ensembl database
-  * Know how to download dne sequences from Emsembl
+  * Know how to download dna sequences from Emsembl
   * Practicing with real dna sequence files
 
 ## Contents

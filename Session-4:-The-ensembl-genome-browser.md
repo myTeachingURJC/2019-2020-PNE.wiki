@@ -162,7 +162,7 @@ Let's practice with the ensembl database. Create the **Session-04 folder** in yo
 
 ### Exercise 1
 
-Get from the Ensembl database the following sequences of the given **Genes**:
+Get from the **Ensembl database** the following sequences of the given **Genes**:
 
 * **RNU6_269P** gene, from Chromose 16 of the Human gnome
   * **Filename**: Session-04/RNU6_269P.txt 
@@ -172,6 +172,10 @@ Get from the Ensembl database the following sequences of the given **Genes**:
   * **Filename**: Session-04/U5.txt
 * **ADA**. Human Gnome. In which Chromosome is found?
   * **Filename**: Session-04/ADA.txt
+* **FXN**. Cat Gnome. In which Chromosome is found?
+
+### Exercise 2
+
 
 
 ## END of the session

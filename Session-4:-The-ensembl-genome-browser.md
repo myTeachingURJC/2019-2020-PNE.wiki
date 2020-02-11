@@ -187,7 +187,7 @@ From now on, we will use the **module Path** from the [Pathlib library](https://
 * **Filename**: Session-04/print_file.py
 * **Description**: This program just opens a text file (for example a dna file) and prints the contents on the console. The goal is to **get familiar** with the **Path module**. This exercise is already solve for your. Just try it and make sure you understand it. No error control is implemented yet
 
-```
+```python3
 from pathlib import Path
 
 # -- Constant with the new of the file to open

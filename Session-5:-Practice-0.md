@@ -25,7 +25,7 @@ These are all the functions that should be **implemented**. They all will be sto
 
 |  Function name  | Parameters  | Return value | Description |
 |-----------------|-------------|--------------|--------------|
-| ** Seq_ping()**     |   none      | none         | Test function. It just prints the "OK" message on the console  |
+| **Seq_ping()**     |   none      | none         | Test function. It just prints the "OK" message on the console  |
 |  **Seq_read_FASTA(filename)** | filename: string |  String | Open a DNA file in FASTA format and return a string with only the characteres 'A', 'T', 'G' or 'C |
 | **Seq_count_base(Seq, base) |  Seq:String; base: character | Integer | Calculate the number of the given base in the Sequence |
 | **Seq_count(Seq) | Seq: String | A dicctionary | Calculate the number of all the bases in the sequence. A dicctionary with the results is returned. The keys are the bases and the values its number |

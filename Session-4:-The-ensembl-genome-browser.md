@@ -182,14 +182,39 @@ Get from the **Ensembl database** the following sequences of the given **Genes**
 
 ### Exercise 2
 
+From now on, we will use the **module Path** from the [Pathlib library](https://docs.python.org/3/library/pathlib.html) for accessing the files. This is a very **simple** and **modern** way of working with files and paths
+
+* **Filename**: Session-04/print_file.py
+* **Description**: This program just opens a text file (for example a dna file) and prints the contents on the console. The goal is to **get familiar** with the **Path module**. This exercise is already solve for your. Just try it and make sure you understand it. No error control is implemented yet
+
+```
+from pathlib import Path
+
+# -- Constant with the new of the file to open
+FILENAME = "RNU6_269P.txt"
+
+# -- Open and read the file
+file_contents = Path(FILENAME).read_text()
+
+# -- Print the contents on the console
+print(file_contents)
+```
+ 
+
+### Exercise 2
+
+Have a look at the **dna files** that you have downloaded in the previous exercise. Notice that they consist of **two parts**: a **head** an a **body**. The **first line** is the head, which starts with the '\>' symbol. The following lines are the body and contains the **sequence of nucleotides**
+
 * **Filename**: Session-04/head.py
-* **Desription**: Write a python program that opens the file **RNU6_269P.txt** and prints only the first line
+* **Desription**: Write a python program that opens the file **RNU6_269P.txt** and prints only its head
 ```
 First line of the RNU6_269P.txt file:
 >16 dna:chromosome chromosome:GRCh38:16:58377452:58378748:-1
 ```
 * **Consideration**: 
   * Do not check for error when opening the file
+  * Open the file using the module **Path**, imported from **pathlib**:
+
 
 ### Exercise 3
 

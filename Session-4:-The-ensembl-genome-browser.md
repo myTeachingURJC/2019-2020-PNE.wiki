@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/Cover/Cover.png)
 
-# Session 4: The ensemble genome browser
+# Session 4: The ensembl genome browser
 
 * **Time**: 2h
 * **Date**: Tuesday, Feb-11th-2020

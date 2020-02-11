@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/Cover/Cover.png)
 
 # Session 5: Practice 0
 

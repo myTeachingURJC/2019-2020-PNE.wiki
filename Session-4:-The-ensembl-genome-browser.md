@@ -211,10 +211,11 @@ Have a look at the **dna files** that you have downloaded in the previous exerci
 First line of the RNU6_269P.txt file:
 >16 dna:chromosome chromosome:GRCh38:16:58377452:58378748:-1
 ```
-* **Consideration**: 
+* **Considerations**: 
   * Do not check for error when opening the file
-  * Open the file using the module **Path**, imported from **pathlib**:
-
+  * Open the file using the module **Path**, imported from **pathlib**
+  * The split method is very very useful. Try it and learn about it
+  * The character used for separating the lines is '\n'
 
 ### Exercise 3
 

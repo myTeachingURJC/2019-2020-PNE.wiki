@@ -34,6 +34,10 @@ These are all the functions that should be **implemented**. They all will be sto
 | **Seq_complement**(Seq) | Seq: String | String | Return the complement sequence |
 
 
+## Main program and functions in separated files
+
+TODO
+
 ## Exercises
 
 count_a(string): Number of As and the percentage of As in the sequence

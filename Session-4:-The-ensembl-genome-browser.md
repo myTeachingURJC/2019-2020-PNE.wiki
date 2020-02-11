@@ -235,7 +235,7 @@ GGAACTTACATCATTAGCATTATCTCAGACCGTAATAAAATTTGAACAGTAATA
 * **Considerations**
   * Do not check for error when opening the file
 
-### Exercise 4
+### Exercise 5
 
 * **Session-04/sequence.py**
 * **Description**: Write a program that opens the ADA.txt file and writes the total number of bases (Have in mind that you should remove the new line ('\n') characters

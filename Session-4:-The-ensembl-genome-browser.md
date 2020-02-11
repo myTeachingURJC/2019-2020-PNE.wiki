@@ -238,9 +238,11 @@ GGAACTTACATCATTAGCATTATCTCAGACCGTAATAAAATTTGAACAGTAATA
 
 ### Exercise 5
 
-* **Session-04/sequence.py**
-* **Description**: Write a program that opens the ADA.txt file and writes the total number of bases (Have in mind that you should remove the new line ('\n') characters
-* **Considerations**: Remove the first line (the header) and all the '\n' characters. Then the total number of bases can be calculated using the len() function
+* **Filename:** Session-04/sequence.py
+* **Description**: Write a program that opens the **ADA.txt** file and writes the **total number of bases** (Have in mind that you should remove the new line ('\n') characters
+* **Considerations**: 
+  * Remove the first line (the header) and all the '\n' characters. Then the total number of bases can be calculated using the len() function
+  * The correct result is: 33912
 
 ## END of the session
 
@@ -253,6 +255,7 @@ The session is finished. Make sure, during this week, that everything in this li
   * [ ] U5.txt
   * [ ] ADA.txt
   * [ ] FXN.txt
+  * [ ] print_file.py
   * [ ] head.py 
   * [ ] body.py
   * [ ] sequence.py

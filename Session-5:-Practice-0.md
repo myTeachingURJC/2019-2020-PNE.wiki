@@ -19,7 +19,7 @@
 
 ## Introduction
 
-The goal of this practice is to create a **library of functions** for working with **DNA sequences**. We will call this initial library as **SEQ0**
+The goal of this practice is to create a **library of functions** for working with **DNA sequences**. We will call this initial library as **Seq0**
 
 These are all the functions that should be **implemented**. They all will be stored in the file **Seq0.py**
 

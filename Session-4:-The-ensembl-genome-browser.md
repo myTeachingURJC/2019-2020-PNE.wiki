@@ -219,7 +219,7 @@ First line of the RNU6_269P.txt file:
 ### Exercise 4
 
 * **Filename**: Session-04/body.py
-* **Description**: Write a program that opens the **U5.txt** file and prints in the console all the lines except the first one
+* **Description**: Write a program that opens the **U5.txt** file and prints on the console all the lines except the first one
 
 ```
 Body of the U5.txt file:

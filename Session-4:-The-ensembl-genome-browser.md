@@ -200,8 +200,7 @@ file_contents = Path(FILENAME).read_text()
 print(file_contents)
 ```
  
-
-### Exercise 2
+### Exercise 3
 
 Have a look at the **dna files** that you have downloaded in the previous exercise. Notice that they consist of **two parts**: a **head** an a **body**. The **first line** is the head, which starts with the '\>' symbol. The following lines are the body and contains the **sequence of nucleotides**
 
@@ -217,7 +216,7 @@ First line of the RNU6_269P.txt file:
   * The split method is very very useful. Try it and learn about it
   * The character used for separating the lines is '\n'
 
-### Exercise 3
+### Exercise 4
 
 * **Filename**: Session-04/body.py
 * **Description**: Write a program that opens the **U5.txt** file and prints in the console all the lines except the first one

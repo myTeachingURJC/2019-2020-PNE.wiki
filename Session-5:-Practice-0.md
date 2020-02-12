@@ -46,6 +46,14 @@ from Seq0 import *
 ```
 In addition, as the **Seq0 module** will be located in the **P0 Folder**, you have to tell it to Pycharm by **right clicking** on the P0 folder and selecting the **Mark directory as/Sources Root** 
 
+* Make sure you have the **P0 folder**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-01.png)
+
+* Right click on it and select **Mark directory as/Sources Root**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-02.png)
+
 
 TODO
 

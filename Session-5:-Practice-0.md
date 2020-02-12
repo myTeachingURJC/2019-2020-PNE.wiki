@@ -296,7 +296,7 @@ Process finished with exit code 0
 ```
 
 * **Considerations**: 
- * The reverse of any string can be easily calculated by using the brackets [] with the correct values inside
+  * The reverse of any string can be easily calculated by using the brackets [] with the correct values inside
 
 
 ### Exercise 7: seq_complement()

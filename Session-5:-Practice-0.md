@@ -10,6 +10,7 @@
 ## Contents
 
 * [Introduction](#introduction)   
+* [Working in separate files](#working-in-separate-files-import)  
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

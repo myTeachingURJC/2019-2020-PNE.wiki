@@ -70,6 +70,9 @@ From **practice 0**, you can use **your own laptop** for working if you want. Wh
 
 All the tools we are using are **Open Source** and **Multiplatform**: You can install them on **Linux**, **Mac** or **Windows**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/install-02.png)
+
+You will need to **install** these three tools: [Python](https://www.python.org/downloads/) (3.6 or higher), [Git](https://git-scm.com/download) and [Pycharm Community Edition](https://www.jetbrains.com/es-es/pycharm/download)
 
 
 ## Exercises

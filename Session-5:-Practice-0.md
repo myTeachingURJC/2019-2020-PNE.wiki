@@ -200,7 +200,6 @@ Gene U5 ---> Length: 1314
 Gene ADA ---> Length: 33912
 Gene FRAT1 ---> Length: 3845
 Gene FXN ---> Length: 25615
-Gene U5 ---> Length: 1314
 
 Process finished with exit code 0
 ```

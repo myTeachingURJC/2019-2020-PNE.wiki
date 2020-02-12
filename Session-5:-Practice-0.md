@@ -117,7 +117,17 @@ git version 2.17.1
 
 ### Installing Pycharm Community Edition
 
-TODO
+You have to download the installer from this page: [Pycharm Community Edition](https://www.jetbrains.com/es-es/pycharm/download). **Execute the installer** and chose the **default options**
+
+**Ubuntu/Linux users**, you install it directly from the **Ubuntu Store**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/install-04.png)
+
+### Testing your tools
+
+Once everything is installed, you can proceed with the instrucctions given in the [Session 2: Working with Pycharm and Github](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-1:-Tools-I#working-with-pycharm-and-github)
+
+I will help you during the Lab sessions (and after the session if you want to stay). Remember: There are many of you, but I am only one, so be patience :-) If I do not have time to help you in this session, wait for the next. In the meanwhile you can work in the lab
 
 ## Exercises
 

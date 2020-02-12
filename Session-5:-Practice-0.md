@@ -184,8 +184,8 @@ Process finished with exit code 0
 Implement the **seq_len(seq)** function, that calculates the **total number of bases** in the sequence. It should be written in the **Seq0.py** file
 
 * **Filename**: P0/Ex3.py
-* **Desription**: Write a python program for
-* **Output**:
+* **Desription**: Write a python program for calculating the total length of the 5 Genes: U5, ADA, FRAT1, FXN and U5. The program should call the seq_len() function
+* **Output**: This is what should be seen on the console after the execution:
 ```
 -----| Exercise 3 |------
 Gene U5 ---> Length: 1314
@@ -198,6 +198,9 @@ Process finished with exit code 0
 ```
 
 * **Considerations**: 
+  * Create a **list** with the names of the Genes
+  * The **filename** can be obtained by adding the ".txt" string to the gene name
+  * Use a **for loop** for iterating over the 5 genes and calculating their lengths
 
 ## END of the session
 

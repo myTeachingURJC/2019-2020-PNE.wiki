@@ -55,7 +55,7 @@
 * [Belén Chérrez Amaya](https://github.com/bcherrez)
 * [Silvia Hernández Díez-Ochoa](https://github.com/Silviahdo)
 * [Nerea Ortín Asensio](https://github.com/nereaortin)
-* [Alvaro Torres de Miguel](https://github.com/elyoya)
+* [Alvaro Torres de Miguel](https://github.com/elyoyas)
 * [](https://github.com/)
 
 

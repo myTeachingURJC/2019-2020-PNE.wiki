@@ -264,9 +264,9 @@ Implement the **seq_count(seq)** function, that calculates the **number** of tim
 ```
 -----| Exercise 5 |------
 Gene U5: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
-Gene ADA: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
-Gene FRAT1: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
-Gene FXN: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+Gene ADA: {'A': 7446, 'T': 8394, 'C': 9011, 'G': 9061}
+Gene FRAT1: {'A': 746, 'T': 823, 'C': 1138, 'G': 1138}
+Gene FXN: {'A': 6246, 'T': 6652, 'C': 6422, 'G': 6295}
 Gene U5: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
 
 Process finished with exit code 0

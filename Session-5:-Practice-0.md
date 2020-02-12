@@ -205,7 +205,16 @@ Process finished with exit code 0
 
 ### Exercise 4: seq_count_base()
 
+### Exercise 5: seq_count()
 
+### Exercise 6: seq_reverse()
+
+### Exercise 7: seq_complement()
+
+### Exercise 8: processing the genes
+
+* Which is the most frequent base in each gene?
+* If a new sequence is created joining all the 5 genes... Which is the most frequent base? and the less frequent base?
 
 ## END of the session
 

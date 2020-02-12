@@ -134,7 +134,20 @@ Once everything is installed, you can proceed with the instrucctions given in th
 
 **Practice 0** will be **guided**. Every exercise will teach you something. The goal is to have a **working Seq0 module** for processing **DNA sequences** and to test it with some example programs. In the final exercises you will have to write some programs for answering the questions 
 
-### Exercise 1
+### Exercise 1: seq_ping()
+
+The **seq_ping()** functions is just for testing. It prints the "OK" string on the console
+* **Filename:** P0/Seq0.py
+* **Description**: This file is the library for the DNA functions. In this first exercise you should write in there the seq_ping() function
+* **Filename:** P0/Ex1.py
+* **Description**: This is the **main program**. It should import the module Seq0. When this program is executed, you should see this on the **console**:
+
+```
+Testing the seq_ping() funcion
+OK
+
+Process finished with exit code 0
+```
 
 
 ### Exercise 2

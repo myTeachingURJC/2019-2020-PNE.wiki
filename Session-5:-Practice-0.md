@@ -55,8 +55,10 @@ In addition, as the **Seq0 module** will be located in the **P0 Folder**, you ha
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-02.png)
 
+* Notice how the P0 folder now have a different color
 
-TODO
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-03.png)
+
 
 ## Exercises
 

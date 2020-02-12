@@ -35,6 +35,18 @@ These are all the functions that should be **implemented**. They all will be sto
 
 ## Working in separate files: import
 
+All the programs we have created so far have been located in their own **python files**: one file per program. In that file we placed both the main code and the functions
+
+When working in more **complex projects**, the python code is divided in **small pieces of code** and placed in **different files**. In this practice we will place all the functions for working with DNA sequences into the **Seq0.py** file, and we will create additional files for the application programs that will use that library
+
+For accessing to the functions defined in the Seq0 module, you should write this line in the beginning of your programs:
+
+```python3
+from Seq0 import *
+```
+In addition, as the **Seq0 module** will be located in the **P0 Folder**, you have to tell it to Pycharm by **right clicking** on the P0 folder and selecting the **Mark directory as/Sources Root** 
+
+
 TODO
 
 ## Exercises

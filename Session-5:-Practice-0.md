@@ -13,7 +13,7 @@
 * [Working in separate files](#working-in-separate-files-import)  
 * [Installing the tools on your Laptop](#installing-the-tools-on-your-laptop)  
   * [Installing python](#installing-python)
-  * []()
+  * [Installing Git](#installing-git)
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

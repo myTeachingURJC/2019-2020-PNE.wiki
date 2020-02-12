@@ -23,6 +23,7 @@
   * [Exercise 4: seq_count_base()](#exercise-4-seq_count_base)
   * [Exercise 5: seq_count()](#exercise-5-seq_count)
   * [Exercise 6: seq_reverse()](#exercise-6-seq_reverse)  
+  * [Exercise 7: seq_complement()](#exercise-7-seq_complement)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

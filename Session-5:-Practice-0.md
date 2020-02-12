@@ -20,6 +20,7 @@
   * [Exercise 1: seq_ping()](#exercise-1-seq_ping)
   * [Exercise 2: seq_read_fasta()](#exercise-2-seq_read_fasta)
   * [Exercise 3: seq_len()](#exercise-3-seq_len)
+  * [Exercise 4: seq_count_base()](#exercise-4-seq_count_base)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

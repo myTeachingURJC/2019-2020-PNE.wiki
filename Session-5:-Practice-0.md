@@ -21,7 +21,7 @@
   * [Exercise 2: seq_read_fasta()](#exercise-2-seq_read_fasta)
   * [Exercise 3: seq_len()](#exercise-3-seq_len)
   * [Exercise 4: seq_count_base()](#exercise-4-seq_count_base)
-  * [Exercise 5: seq_count](#exercise-5-seq_count)
+  * [Exercise 5: seq_count()](#exercise-5-seq_count)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

@@ -281,6 +281,24 @@ Process finished with exit code 0
   ``` 
 ### Exercise 6: seq_reverse()
 
+Implement the **seq_reverse(seq)** function, that calculates the **reverse** of the given sequence. Imaging we have this sequence: "ATTCG". Its reverse is: "GCTTA". It should be written in the **Seq0.py** file
+
+* **Filename**: P0/Ex6.py
+* **Desription**: Write a python program for creating a new fragment composed of the first 20 bases of the U5 gene. This fragment should be printed on the console. Then calculate the reverse of this fragment by calling the seq_reverse() function. Finally print it on the console
+* **Output**: This is what should be seen on the console after the execution:
+```
+------| Exercise 6 |------
+Gene U5:
+Frag: ATAGACCAAACATGAGAGGC
+Rev : CGGAGAGTACAAACCAGATA
+
+Process finished with exit code 0
+```
+
+* **Considerations**: 
+ * The reverse of any string can be easily calculated by using the brackets [] with the correct values inside
+
+
 ### Exercise 7: seq_complement()
 
 ### Exercise 8: processing the genes

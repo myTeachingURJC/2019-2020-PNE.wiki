@@ -40,7 +40,7 @@ All the programs we have created so far have been located in their own **python 
 
 When working in more **complex projects**, the python code is divided in **small pieces of code** and placed in **different files**. In this practice we will place all the functions for working with DNA sequences into the **Seq0.py** file, and we will create additional files for the application programs that will use that library
 
-For accessing to the functions defined in the Seq0 module, you should write this line in the beginning of your programs:
+For **accessing to the functions** defined in the **Seq0 module**, you should **write this line** in the beginning of your programs:
 
 ```python3
 from Seq0 import *

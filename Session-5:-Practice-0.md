@@ -345,7 +345,15 @@ The session is finished. Make sure, during this week, that everything in this li
 
 * [ ] You have all the items of the session 4 checked!
 * [ ] Your working repo contains the **P0 Folder** with the following files:
-  * [ ] TODO
+  * [ ] Ex1.py
+  * [ ] Ex2.py
+  * [ ] Ex3.py
+  * [ ] Ex4.py
+  * [ ] Ex5.py
+  * [ ] Ex6.py
+  * [ ] Ex7.py
+  * [ ] Ex8.py
+  * [ ] Seq0.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

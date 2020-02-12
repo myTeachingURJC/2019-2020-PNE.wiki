@@ -155,7 +155,7 @@ Process finished with exit code 0
 
 ### Exercise 2: seq_read_fasta()
 
-Implement the **seq_read_fasta()** function. It should **open** a file, in FASTA format, and **return** a **String** with the **DNA sequence**. The head is removed, as well as the '\n' characters. This function should be written in the **Seq0.py** file
+Implement the **seq_read_fasta(filename)** function. It should **open** a file, in FASTA format, and **return** a **String** with the **DNA sequence**. The head is removed, as well as the '\n' characters. This function should be written in the **Seq0.py** file
 
 * **Filename**: P0/Ex2.py
 * **Description**: Write a python program for opening the U5.txt file and writing into the console the first 20 bases of the sequence
@@ -181,8 +181,22 @@ Process finished with exit code 0
  
 ### Exercise 3: seq_len()
 
-* **Filename**: 
-* **Desription**: 
+Implement the **seq_len(seq)** function, that calculates the **total number of bases** in the sequence. It should be written in the **Seq0.py** file
+
+* **Filename**: P0/Ex3.py
+* **Desription**: Write a python program for
+* **Output**:
+```
+-----| Exercise 3 |------
+Gene U5 ---> Length: 1314
+Gene ADA ---> Length: 33912
+Gene FRAT1 ---> Length: 3845
+Gene FXN ---> Length: 25615
+Gene U5 ---> Length: 1314
+
+Process finished with exit code 0
+```
+
 * **Considerations**: 
 
 ## END of the session

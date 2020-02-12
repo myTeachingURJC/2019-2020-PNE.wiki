@@ -202,6 +202,10 @@ Process finished with exit code 0
   * The **filename** can be obtained by adding the ".txt" string to the gene name
   * Use a **for loop** for iterating over the 5 genes and calculating their lengths
 
+### Exercise 4: seq_count_base()
+
+
+
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

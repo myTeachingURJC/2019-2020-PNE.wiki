@@ -5,7 +5,10 @@
 * **Time**: 2h
 * **Date**: Wednesday, Feb-12th-2020
 * **Goals**:
-  * Practicing with real dna sequences downloaded from the Ensembl database
+  * Creating our first python Module for working with real DNA sequences
+  * Learn how to import our own modules in our programs
+  * Learn how to write program divided in two or more files
+  * Install the tools on our own laptop for working at home
 
 ## Contents
 

@@ -7,7 +7,7 @@
 
 ### Practice 0
 [S4: Ensembl I](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-4:-The-ensembl-genome-browser)  
-S5: Ensembl II 
+[S5: Ensembl II](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-5:-Practice-0)  
 
 ### pactice 1
 [S6: OOP-1]  

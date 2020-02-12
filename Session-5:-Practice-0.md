@@ -132,11 +132,7 @@ I will help you during the Lab sessions (and after the session if you want to st
 
 ## Exercises
 
-count_a(string): Number of As and the percentage of As in the sequence
-count_b(string): The same
-Generalize: count(base, string)
-
-
+**Practice 0** will be **guided**. Every exercise will teach you something. The goal is to have a **working Seq0 module** for processing **DNA sequences** and to test it with some example programs. In the final exercises you will have to write some programs for answering the questions 
 
 ### Exercise 1
 

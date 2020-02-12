@@ -17,7 +17,7 @@
   * [Installing Pycharm Community Edition](#installing-pycharm-community-edition)
   * [Testing your tools](#testing-your-tools)  
 * [Exercises](#exercises)
-  * [Exercise 1](#exercise-1)
+  * [Exercise 1: seq_ping()](#exercise-1-seq_ping)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

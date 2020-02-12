@@ -15,6 +15,7 @@
   * [Installing python](#installing-python)
   * [Installing Git](#installing-git)
   * [Installing Pycharm Community Edition](#installing-pycharm-community-edition)
+  * [Testing your tools](#testing-your-tools)  
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)

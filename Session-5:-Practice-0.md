@@ -322,8 +322,22 @@ Process finished with exit code 0
 
 ### Exercise 8: processing the genes
 
+Write a python program that automatically calculate the answer to this question:
+
 * Which is the most frequent base in each gene?
-* If a new sequence is created joining all the 5 genes... Which is the most frequent base? and the less frequent base?
+
+* **Filename**: P0/Ex8.py
+* **Output**: This is what should be seen on the console after the execution. The X letter is the answer for that gene (The value is not shown in this output, you should calculate it)
+```
+-----| Exercise 7 |------
+Gene U5: Most frequent Base: X
+Gene ADA: Most frequent Base: X
+Gene FRAT1: Most frequent Base: X
+Gene FXN: Most frequent Base: X
+Gene U5: Most frequent Base: X
+
+Process finished with exit code 0
+```
 
 ## END of the session
 

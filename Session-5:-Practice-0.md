@@ -325,7 +325,7 @@ Process finished with exit code 0
 Write a python program that automatically calculate the answer to this question:
 
 * Which is the most frequent base in each gene?
-
+----
 * **Filename**: P0/Ex8.py
 * **Output**: This is what should be seen on the console after the execution. The X letter is the answer for that gene (The value is not shown in this output, you should calculate it)
 ```

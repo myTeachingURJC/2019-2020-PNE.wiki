@@ -274,7 +274,7 @@ Process finished with exit code 0
   ```python3
   d = {'A':0, 'T':0, 'C':0, 'G':0}
   ```
-  In this example the d dictionary is created, which has the four bases as keys, and they all have been initialized to 0. You can access to any value by writing the key inside the brackets:
+  * In this example the d dictionary is created, which has the four bases as keys, and they all have been initialized to 0. You can access to any value by writing the key inside the brackets:
   ```python3
   d['A']  # -- Accesing the value of the 'A' base
   ``` 

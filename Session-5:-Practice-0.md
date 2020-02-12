@@ -112,6 +112,11 @@ Once installed, check that it is working correctly. Open a Terminal an type **gi
 $ git --version
 git version 2.17.1
 ```
+(Your version may be different. It does not matter)
+
+### Installing Pycharm Community Edition
+
+TODO
 
 ## Exercises
 

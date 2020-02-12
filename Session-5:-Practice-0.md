@@ -18,6 +18,7 @@
   * [Testing your tools](#testing-your-tools)  
 * [Exercises](#exercises)
   * [Exercise 1: seq_ping()](#exercise-1-seq_ping)
+  * [Exercise 2: seq_read_fasta](#exercise-2-seq_read_fasta)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

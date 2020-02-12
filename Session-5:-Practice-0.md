@@ -62,6 +62,12 @@ In addition, as the **Seq0 module** will be located in the **P0 Folder**, you ha
 
 ## Installing the tools on your laptop
 
+From **practice 0**, you can use **your own laptop** for working if you want. What is important is that you **push** all your code into your **remote repository** at **Github**. Remember: the more commits, the better
+
+Some exercises will be mandatory to test them in the lab, because we will communicate with some computers in the lab network. But many others, including the final project, could be done in your own laptop
+
+All the tools we are using are **Open Source** and **Multiplatform**: You can install them on **Linux**, **Mac** or **Windows**
+
 
 
 ## Exercises

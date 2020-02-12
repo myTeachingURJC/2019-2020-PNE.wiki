@@ -178,16 +178,11 @@ Process finished with exit code 0
   ```
   * The full filename passed to the seq_read_fasta() should be the string **FOLDER + FILENAME**
  
-### Exercise 3
+### Exercise 3: seq_len()
 
-
-* **Filename**: Session-04/head.py
-* **Desription**: Write a python program that opens the file **RNU6_269P.txt** and prints only its head
+* **Filename**: 
+* **Desription**: 
 * **Considerations**: 
-  * Do not check for error when opening the file
-  * Open the file using the module **Path**, imported from **pathlib**
-  * The split method is very very useful. Try it and learn about it
-  * The character used for separating the lines is '\n'
 
 ## END of the session
 

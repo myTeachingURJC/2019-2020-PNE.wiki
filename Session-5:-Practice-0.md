@@ -169,10 +169,14 @@ Process finished with exit code 0
 ```
 * **Considerations**:
   * Have in mind that the **DNA files** are stored in the **Session-04** folder and you are working now on the **P0 folder**. Create a constant with the path to the file:
-```
-FOLDER = "../Session-04/"
-```
-  * Then 
+  ```
+  FOLDER = "../Session-04/"
+  ```
+  * Then another for the DNA filename:
+  ```
+  FILENAME = "U5.txt"
+  ```
+  * The full filename passed to the seq_read_fasta() should be the string **FOLDER + FILENAME**
  
 ### Exercise 3
 

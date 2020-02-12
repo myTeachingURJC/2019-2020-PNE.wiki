@@ -74,6 +74,42 @@ All the tools we are using are **Open Source** and **Multiplatform**: You can in
 
 You will need to **install** these three tools: [Python](https://www.python.org/downloads/) (3.6 or higher), [Git](https://git-scm.com/download) and [Pycharm Community Edition](https://www.jetbrains.com/es-es/pycharm/download)
 
+### Installing python
+
+Very likely you will have python (3.6 or higher) already installed. For checking that, **open a terminal** in your computer (in windows it is called "Símbolo del sistema") and **type** python. You should see how the python interpreter is opened. The exact output depends on your operating system and python version. This is what I can see in my laptop with Ubuntu/Linux 18.04:
+
+```
+$ python
+Python 3.6.9 (default, Nov  7 2019, 10:44:02) 
+[GCC 8.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
+
+If you cannot open the python console, install it from here:  [Python installation](https://www.python.org/downloads/). Download the installer and execute them. **WINDOWS users**: It is very important that you **check** the option **Add python 3.x to Path** 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/install-03.png)
+
+### Installing Git
+
+**Git** is the tool to allow us to have a **local repository** in our computer and connect it to our **remote repository** located in **Github**
+
+* **Linux users**: open a terminal and write this command:
+
+```
+sudo apt install git
+```
+
+* **Mac/Windows users**: You have to manually install git from here: [Install Git](https://git-scm.com/download)
+  * Download the Installer
+  * Run the installer and chose the default options (click on next, next, next....)
+
+Once installed, check that it is working correctly. Open a Terminal an type **git --version**. You will see something like this:
+
+```
+$ git --version
+git version 2.17.1
+```
 
 ## Exercises
 

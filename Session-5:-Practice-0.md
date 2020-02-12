@@ -253,6 +253,31 @@ Process finished with exit code 0
 
 ### Exercise 5: seq_count()
 
+Implement the **seq_count(seq)** function, that calculates the **number** of times all the bases appears on the sequence. It returns a dictionary with all the information. The keys of the dictionary are the bases: 'A', 'T', 'C' and 'G'. It should be written in the **Seq0.py** file
+
+* **Filename**: P0/Ex5.py
+* **Desription**: Write a python program for calculating the number of each bases located on each of the five genes. It similar to the exercise 4, but what is printed on the console is the **dictionary** returned by the seq_count() function
+* **Output**: This is what should be seen on the console after the execution:
+```
+-----| Exercise 5 |------
+Gene U5: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+Gene ADA: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+Gene FRAT1: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+Gene FXN: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+Gene U5: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+
+Process finished with exit code 0
+```
+
+* **Considerations**: 
+  * A dictionary in python is created using the curly brackets {} and placing inside the pairs key:value
+  ```python3
+  d = {'A':0, 'T':0, 'C':0, 'G':0}
+  ```
+  In this example the d dictionary is created, which has the four bases as keys, and they all have been initialized to 0. You can access to any value by writing the key inside the brackets:
+  ```python3
+  d['A']  # -- Accesing the value of the 'A' base
+  ``` 
 ### Exercise 6: seq_reverse()
 
 ### Exercise 7: seq_complement()

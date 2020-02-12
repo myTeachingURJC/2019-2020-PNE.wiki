@@ -206,6 +206,51 @@ Process finished with exit code 0
 
 ### Exercise 4: seq_count_base()
 
+Implement the **seq_count_base(seq, base)** function, that calculates the **number** of times the **given base** appears on the sequence. It should be written in the **Seq0.py** file
+
+* **Filename**: P0/Ex4.py
+* **Desription**: Write a python program for calculating the number of each bases located on each of the five genes
+* **Output**: This is what should be seen on the console after the execution:
+```
+-----| Exercise 4 |------
+
+Gene U5:
+  A: 360
+  C: 229
+  T: 491
+  G: 234
+
+Gene ADA:
+  A: 7446
+  C: 9011
+  T: 8394
+  G: 9061
+
+Gene FRAT1:
+  A: 746
+  C: 1138
+  T: 823
+  G: 1138
+
+Gene FXN:
+  A: 6246
+  C: 6422
+  T: 6652
+  G: 6295
+
+Gene U5:
+  A: 360
+  C: 229
+  T: 491
+  G: 234
+
+Process finished with exit code 0
+```
+
+* **Considerations**: 
+  * Create a **list** with the four bases
+  * For every gene, iterate over the bases, printing its number
+
 ### Exercise 5: seq_count()
 
 ### Exercise 6: seq_reverse()

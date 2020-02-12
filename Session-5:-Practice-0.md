@@ -151,10 +151,10 @@ Process finished with exit code 0
 
 **Congrats!** You have created your **first python module**!
 
-### Exercise 2
+### Exercise 2: seq_read_fasta()
 
-* **Filename**: Session-04/print_file.py
-* **Description**: This program just opens a text file (for example a dna file) and prints the contents on the console. The goal is to **get familiar** with the **Path module**. This exercise is already solve for your. Just try it and make sure you understand it. No error control is implemented yet
+* **Filename**: 
+* **Description**: 
 
  
 ### Exercise 3

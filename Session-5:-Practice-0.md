@@ -35,9 +35,9 @@ These are all the functions that should be **implemented**. They all will be sto
 |-----------------|-------------|--------------|--------------|
 | **seq_ping()**     |   none      | none         | Test function. It just prints the "OK" message on the console  |
 |  **seq_read_fasta**(filename) | filename: string |  String | Open a DNA file in FASTA format and return the sequence as a string (It should only contains the characters 'A', 'T', 'G' or 'C |
+| **seq_len**(seq) | seq: String | integer | Calculate the total number of bases in the sequence |
 | **seq_count_base**(seq, base) |  seq:String; base: character | Integer | Calculate the number of the given base in the Sequence |
 | **seq_count**(seq) | seq: String | A dicctionary | Calculate the number of all the bases in the sequence. A dicctionary with the results is returned. The keys are the bases and the values their number |
-| **seq_len**(seq) | seq: String | integer | Calculate the total number of bases in the sequence |
 | **seq_reverse**(seq) | seq: String | String | Return the reverse sequence  |
 | **seq_complement**(seq) | seq: String | String | Return the complement sequence |
 

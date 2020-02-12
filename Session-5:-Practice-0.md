@@ -11,6 +11,7 @@
 
 * [Introduction](#introduction)   
 * [Working in separate files](#working-in-separate-files-import)  
+* [Installing the tools on your Laptop]()
 * TODO
 * [Exercises](#exercises)
 * [End of the session](#end-of-the-session)
@@ -58,6 +59,9 @@ In addition, as the **Seq0 module** will be located in the **P0 Folder**, you ha
 * Notice how the **P0 folder** now have a **different color**
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-03.png)
+
+## Installing the tools on your laptop
+
 
 
 ## Exercises

@@ -149,6 +149,7 @@ OK
 Process finished with exit code 0
 ```
 
+**Congrats!** You have created your **first python module**!
 
 ### Exercise 2
 

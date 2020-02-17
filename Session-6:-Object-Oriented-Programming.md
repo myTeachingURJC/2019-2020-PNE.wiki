@@ -177,6 +177,31 @@ Testing....
 
 * Execute it **step by step** using the **step into** command every time. Check that the debugger **enters** into the **Class** and execute the** \_\_init\_\_** method
 
+### Adding data: attribute strbases
+
+For representing a **sequence** we will use a **string** that is store in every object. We will call this string as **strbases**. The data stored in the objects is referred as **attributes**
+
+We modify the \_\_ini\_\_ method to include a new parameter: the string for creating the object. That parameter will be stored in the object attribute: **self.strbases**
+
+```python
+class Seq:
+    """A class for representing sequences"""
+    def __init__(self, strbases):
+        print("New sequence created!")
+
+        # Initialize the sequence with the value 
+        # passed as argument when creating the object
+        self.strbases = strbases
+
+
+# Main program
+# Create objects of the class Seq
+s1 = Seq("AGTACACTGGT")
+s2 = Seq("CGTAAC")
+```
+
+
+
 ## TODO
 
 

@@ -17,6 +17,7 @@
   * [Adding data: Atribute strbases](#adding-data-attribute-strbases)  
   * [The \_\_str\_\_ method](#the-__str__-method)  
   * [Adding methods: len()](#adding-methods-len)  
+  * [Inheritance](#inheritance)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

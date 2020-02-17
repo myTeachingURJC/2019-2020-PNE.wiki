@@ -117,6 +117,24 @@ We will learn this model by defining **sequence objects** from **scratch**
 
 ### Classes
 
+A [class](https://en.wikipedia.org/wiki/Class_(computer_programming)) is the **template** we use for **creating objects**. Inside the class we define all the **methods** of the objects of that class, and we program their **behaviour**. Let's create a minimum class for working with sequences. We start by defining an **empty class**:
+
+```python
+class Seq:
+    """A class for representing sequences"""
+    pass
+```
+
+When the class is defined, we can **create objects** of this class as shown here:
+
+```python
+# Main program
+# Create an object of the class Seq
+s1 = Seq()
+
+# Create another object of the Class Seq
+s2 = Seq()
+
 ## TODO
 
 

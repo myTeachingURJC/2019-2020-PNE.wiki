@@ -134,6 +134,7 @@ s1 = Seq()
 
 # Create another object of the Class Seq
 s2 = Seq()
+```
 
 ## TODO
 

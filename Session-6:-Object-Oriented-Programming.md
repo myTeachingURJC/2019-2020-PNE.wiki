@@ -61,6 +61,48 @@ Seq:    ATTCCCGGGG
 
 This **paradigm** is based on defining the data (variables) on one hand, and creating s**eparated functions** for working with that data. When calling the function you should pass the **data as parameters**. The data and function are **separated things** 
 
+Imagine that now we define a new sequence, but we make a mistake:
+
+```python3
+from Seq0 import *
+
+# -- This sequence is invalid, as it as characteres
+# -- different than the 4 bases: A,T, C,G
+seq1 = "ATTXMMNXCCCGGGG"
+
+print(f"Seq:    {seq1}")
+print(f"  Length: {seq_len(seq1)}")
+print(f"    A: {seq_count_base(seq1, 'A')}")
+print(f"    T: {seq_count_base(seq1, 'T')}")
+print(f"    C: {seq_count_base(seq1, 'C')}")
+print(f"    G: {seq_count_base(seq1, 'G')}")
+
+# -- But this program works normally. No error es detected
+
+```
+
+* How could you solve that problem? How could you guarantee that the sequence introduced is valid?
+
+One solution is adding a **new function** for checking that a given sequence is ok. Something like this:
+
+
+```python3
+...
+seq1 = ATTXMMNXCCCGGGG"
+
+# -- Check that the sequence is valid
+seq_check(seq1)
+...
+```
+
+It is ok, but what happens if there are programmers that do not call this function for checking? It is **NOT possible** for you to **assure** that it is going to work in all the cases. It depends on the people using it. Some may call the seq_check() function, but other do not.
+
+Is it possible to have a **better model** for organizing the data and the functions?
+
+## Modelling the sequences with object oriented programming
+
+Yes! There are better models. One is the **Object Oriented Programming**
+
 ## TODO
 
 

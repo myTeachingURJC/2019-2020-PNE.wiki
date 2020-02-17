@@ -200,7 +200,11 @@ class Seq:
 s1 = Seq("AGTACACTGGT")
 s2 = Seq("CGTAAC")
 ```
+If you **execute** it, you will see the **same output** than before. But now something has happened. The two objects created have their own **sequence string** stored in the **strbases** attribute. Let's debug it to see it
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/oop-03.png)
+
+Each object has **its own sequence**! If you **debug** it using the **step into** option, you will see that the sequence is stored in the object when the **self.strbases = strbases** line is executed
 
 
 ## TODO

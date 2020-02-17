@@ -106,6 +106,12 @@ Yes! There are better models. One is the **Object Oriented Programming**
 
 In this model, the **data** and the **functions** are grouped together into what is called and **object**. They are no longer separated. You work with **objects.** Every object has a **well defined actions** that you can **perform** on then. These actions are called **methods**
 
+In order to learn about this new paradigm, let's model the DNA sequences with it
+
+We will think about the **sequences** as **objects**. This objects can have some **properties**, like their name, the chromosome to which they belog or any other information. We also refer to this properties as the object **attributes**
+
+These object also have come **methods**: different actions that can be performed on them, such as calculating their length, the number of a certain bases, their complement, and so on
+
 ## TODO
 
 

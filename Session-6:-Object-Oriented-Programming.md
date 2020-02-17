@@ -14,6 +14,7 @@
 * [Modelling the sequences with object oriented programming](#modelling-the-sequences-with-object-oriented-programming)  
   * [Classes](#classes)  
   * [The \_\_Init\_\_ method](#the-__init__-method)  
+  * [Adding data: Atribute strbases](#adding-data-attribute-strbases)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

@@ -445,6 +445,11 @@ On the other hand, if you have a look at the \_\_str\_\_ method in the **Seq Cla
 
 This means that there is a **sub-clas**s that is overriding this methods, as we already know. And that the Seq \_\_str\_\_ method is also overriding another one from its **super class** 
 
+
+## Installing libraries: termcolor
+
+There are many **python libraries** available for you to use. You only have to **install** them. As an example of how to do it, let's install the **termcolor library**. It will allow us to **print messages in color** on the **console** 
+
 ## TODO
 
 

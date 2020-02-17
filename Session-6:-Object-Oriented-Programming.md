@@ -28,7 +28,7 @@ On the contrary, the [object oriented paradigm](https://en.wikipedia.org/wiki/Ob
 
 ## Working with sequences and functions
 
-In the previous session we developed our own **library of functions** (Seq0) for working with sequences. As an example let's use that library for performing some simple calculations on the sequence "ATTCCCGGGG". Save this example in the folder **Session-06** and call it **test-01.py**
+In the previous session we developed our own **library of functions** (Seq0) for working with sequences. As an example let's use that library for performing some **simple calculations** on the sequence "ATTCCCGGGG". Save this example in the folder **Session-06** and call it **test-01.py**
 
 ```python3
 from Seq0 import *

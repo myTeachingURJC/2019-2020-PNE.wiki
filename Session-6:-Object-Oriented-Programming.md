@@ -15,6 +15,7 @@
   * [Classes](#classes)  
   * [The \_\_Init\_\_ method](#the-__init__-method)  
   * [Adding data: Atribute strbases](#adding-data-attribute-strbases)  
+  * [The \_\_str\_\_ method](#the-__str__-method)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

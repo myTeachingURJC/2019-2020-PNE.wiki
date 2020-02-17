@@ -331,14 +331,15 @@ print(f"Gene: {g}")
 print(f"  Length: {g.len()}")
 ```
 
-If we run the program this is what is shown in the console:
+If we **run** the program this is what is shown in the **console**:
 
-`New sequence created!
+```
+New sequence created!
 New sequence created!
 Sequence 1: AGTACACTGGT
   Length: 11
 Gene: CGTAAC
-  Length: 6``
+  Length: 6
 ```
 
 ## TODO

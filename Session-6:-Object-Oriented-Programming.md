@@ -136,6 +136,16 @@ s1 = Seq()
 s2 = Seq()
 ```
 
+Let's place a **breakpoint** in the line 7
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/oop-01.png) 
+
+Press the **step over** option twice. On the variable panel we will see the **two new objects** created: **s1** and **s2**. Notice that they are of **type Seq**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/oop-02.png)
+
+Contrats! You have created your first two **empty object**!
+
 ## TODO
 
 

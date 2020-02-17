@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s4-ensemble/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/Cover/Cover.png)
 
 # Session 6: Object Oriented Programming
 

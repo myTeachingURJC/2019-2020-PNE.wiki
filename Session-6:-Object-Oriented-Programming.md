@@ -435,9 +435,15 @@ New gene created
 Sequence 1: AGTACACTGGT
 Gene: FRAT1-CGTAAC
 ```
+If you have a look to the right side of the \_\_str\_\_ method in the **Gene Class**, you will notice a new icon: a **circle with an arrow** pointing upwards. This means that this methods is **overriding** another implemented in the super class (Seq)
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/oop-04.png)
 
+On the other hand, if you have a look at the \_\_str\_\_ method in the **Seq Class**, you will see the previous icon and a **new one** with another circle and **arrow pointing downwards**  
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/oop-05.png)
+
+This means that there is a **sub-clas**s that is overriding this methods, as we already know. And that the Seq \_\_str\_\_ method is also overriding another one from its **super class** 
 
 ## TODO
 
@@ -481,6 +487,8 @@ file_contents = Path(FILENAME).read_text()
 # -- Print the contents on the console
 print(file_contents)
 ```
+
+
 
 ## END of the session
 

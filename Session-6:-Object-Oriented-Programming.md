@@ -13,7 +13,7 @@
 * [Working with sequences and functions](#working-with-sequences-and-functions)
 * [Modelling the sequences with object oriented programming](#modelling-the-sequences-with-object-oriented-programming)  
   * [Classes](#classes)  
-  * [The __Init__ method](#the-__init__-method)  
+  * [The \_\_Init\_\_ method](#the-__init__-method)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

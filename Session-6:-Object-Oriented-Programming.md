@@ -188,11 +188,11 @@ We modify the \_\_ini\_\_ method to include a new parameter: the string for crea
 class Seq:
     """A class for representing sequences"""
     def __init__(self, strbases):
-        print("New sequence created!")
 
         # Initialize the sequence with the value 
         # passed as argument when creating the object
         self.strbases = strbases
+        print("New sequence created!")
 
 
 # Main program

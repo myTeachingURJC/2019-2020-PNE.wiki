@@ -209,7 +209,7 @@ Each object has **its own sequence**! If you **debug** it using the **step into*
 
 ### The \_\_str\_\_ method
 
-There is another special method, called \_\_str\_\_ that is invoked whenever the object is **printed**. Printing our objects means that we want to see the **sequence** on the **console**
+There is another special method, called **\_\_str\_\_** that is invoked whenever the object is **printed**. Printing our objects means that we want to see the **sequence** on the **console**
 
 ```python3
 class Seq:
@@ -239,6 +239,16 @@ print(f"Sequence 1: {s1}")
 print(f"Sequence 2: {s2}")
 print("Testing....")
 ```
+After **running** it, we will see the following **messages** on the **console**:
+
+```
+New sequence created!
+New sequence created!
+Sequence 1: AGTACACTGGT
+Sequence 2: CGTAAC
+Testing....
+```
+
 
 ## TODO
 

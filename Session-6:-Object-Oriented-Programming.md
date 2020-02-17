@@ -104,6 +104,8 @@ Is it possible to have a **better model** for organizing the data and the functi
 
 Yes! There are better models. One is the **Object Oriented Programming**
 
+In this model, the **data** and the **functions** are grouped together into what is called and **object**. They are no longer separated. You work with **objects.** Every object has a **well defined actions** that you can **perform** on then. These actions are called **methods**
+
 ## TODO
 
 

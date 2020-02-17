@@ -474,13 +474,9 @@ Now **run** the program. You will see a green message on the console
 
 You now have the power of printing in colors in the console. Use it wisely...
 
-## TODO
-
-
-
 ## Exercises
 
-Let's practice with the ensembl database. Create the **Session-04 folder** in your working repository. Store all the files create during this session (exercises and sequences)
+Let's practice with the objects!. Create the **Session-06 folder** if you already has not done it yet. Store there all the files create during this session (exercises and sequences)
 
 ### Exercise 1
 

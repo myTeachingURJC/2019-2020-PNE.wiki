@@ -20,6 +20,7 @@
   * [Inheritance](#inheritance)  
     * [Expanding the Gene class](#expanding-the-gene-class)  
     * [Overriding the Seq methods](#overriding-the-seq-methods)  
+  * [Installing libraries: Termcolor](#installing-libraries-termcolor)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

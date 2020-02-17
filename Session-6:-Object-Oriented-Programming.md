@@ -12,6 +12,7 @@
 * [Introduction](#introduction)  
 * [Working with sequences and functions](#working-with-sequences-and-functions)
 * [Modelling the sequences with object oriented programming](#modelling-the-sequences-with-object-oriented-programming)  
+  * [Classes](#classes)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

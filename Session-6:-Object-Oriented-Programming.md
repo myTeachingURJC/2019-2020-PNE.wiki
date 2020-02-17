@@ -290,7 +290,7 @@ print(f"Sequence 2: {s2}")
 print(f"  Length: {s2.len()}")
 ```
 
-Once the objects have been created, their lengths can be calculated just by calling the **len() method**. For doing so, we have to write a point and the the name of the method:  **s1.len()**. The meaning of this is: "Execute the action for calculating the length on the s1 object"
+Once the objects have been created, their lengths can be calculated just by calling the **len() method**. For doing so, we have to write a **point** and the the **name** of the method:  **s1.len()**. The meaning of this is: "Execute the action for calculating the length on the s1 object"
 
 **Run** the program. This is what you should see on the **console**:
 

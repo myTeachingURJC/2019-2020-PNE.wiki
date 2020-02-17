@@ -448,7 +448,7 @@ This means that there is a **sub-clas**s that is overriding this methods, as we 
 
 ## Installing libraries: termcolor
 
-There are many **python libraries** available for you to use. You only have to **install** them. As an example of how to do it, let's install the **termcolor library**. It will allow us to **print messages in color** on the **console** 
+There are many **python libraries** available for you to use. You only have to **install** them. As an example of how to do it, let's install the [termcolor](https://pypi.org/project/termcolor/) library. It will allow us to **print messages in color** on the **console** 
 
 ## TODO
 

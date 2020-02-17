@@ -342,6 +342,44 @@ Gene: CGTAAC
   Length: 6
 ```
 
+#### Expanding the Gene Class
+
+The **Gene** is a kind of **specialized sequence**. Not all the sequences are Genes, but all the genes are sequences. We can **expand** the **Gene class** by adding more information that is not present in the general sequences. For example the **name**: usually the genes have a special name
+
+Let's create a new \_\_init\_\_ file method that includes a new optional parameter: the name of the Gene
+
+```python3
+class Gene(Seq):
+    """This class is derived from the Seq Class
+       All the objects of class Gene will inheritate
+       the methods from the Seq class
+    """
+    def __init__(self, strbases, name=""):
+
+        # -- Call first the Seq initilizer and then the
+        # -- Gene init method
+        super().__init__(strbases)
+        self.name = name
+        print("New gene created")
+```
+
+As the Gene is also a Seq, for creating a Gene first we should call the **init** function from the **Seq class**. We do it by calling the **super().__init__(strbases)** method. And then we add the properties of the Gene. In this case its name
+
+When the program is executed, we can see this on the Console:
+
+```
+New sequence created!
+New sequence created!
+New gene created
+Sequence 1: AGTACACTGGT
+Gene: CGTAAC
+```
+
+Notice how the **init function** from the **Seq** has been **called twice**. The init function from the Gene only **once**
+
+
+
+
 ## TODO
 
 

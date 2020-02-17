@@ -480,56 +480,21 @@ Let's practice with the objects!. Create the **Session-06 folder** if you alread
 
 ### Exercise 1
 
-Get from the **Ensembl database** the following sequences of the given **Genes**:
-
-* **RNU6_269P** gene, from Chromose 16 of the Human gnome
-  * **Filename**: Session-04/RNU6_269P.txt 
-* **FRAT1**. Chromosome 10. Human Gnome
-  * **Filename**: Session-04/FRAT1.txt
-* **U5**. Clown anemonefish
-  * **Filename**: Session-04/U5.txt
-* **ADA**. Human Gnome. In which Chromosome is found?
-  * **Filename**: Session-04/ADA.txt
-* **FXN**. Cat Gnome. In which Chromosome is found?
-  * **Filename**: Session-04/FXN.txt
 
 ### Exercise 2
 
-From now on, we will use the **module Path** from the [Pathlib library](https://docs.python.org/3/library/pathlib.html) for accessing the files. This is a very **simple** and **modern** way of working with files and paths
 
-* **Filename**: Session-04/print_file.py
-* **Description**: This program just opens a text file (for example a dna file) and prints the contents on the console. The goal is to **get familiar** with the **Path module**. This exercise is already solve for your. Just try it and make sure you understand it. No error control is implemented yet
-
-```python3
-from pathlib import Path
-
-# -- Constant with the new of the file to open
-FILENAME = "RNU6_269P.txt"
-
-# -- Open and read the file
-file_contents = Path(FILENAME).read_text()
-
-# -- Print the contents on the console
-print(file_contents)
-```
-
+* **Filename**: Session-06/xxx
+* **Description**: 
 
 
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 3 checked!
-* [ ] Your working repo contains the **Session-04 Folder** with the following files:
-  * [ ] RNU6_269P.txt
-  * [ ] FRAT1.txt
-  * [ ] U5.txt
-  * [ ] ADA.txt
-  * [ ] FXN.txt
-  * [ ] print_file.py
-  * [ ] head.py 
-  * [ ] body.py
-  * [ ] sequence.py
+* [ ] You have all the items of the session 5 checked!
+* [ ] Your working repo contains the **Session-06 Folder** with the following files:
+  * [ ] TODO
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

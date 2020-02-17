@@ -112,6 +112,10 @@ We will think about the **sequences** as **objects**. This objects can have some
 
 These object also have come **methods**: different actions that can be performed on them, such as calculating their length, the number of a certain bases, their complement, and so on
 
+We will learn this model by defining **sequence objects** from **scratch**
+
+### Classes
+
 ## TODO
 
 

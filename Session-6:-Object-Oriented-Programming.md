@@ -451,6 +451,30 @@ This means that there is a **sub-clas**s that is overriding this methods, as we 
 
 There are many **python libraries** available for you to use. You only have to **install** them. As an example of how to do it, let's install the [termcolor](https://pypi.org/project/termcolor/) library. It will allow us to **print messages in color** on the **console** 
 
+Create a **new python file** in the **Session-06** folder and call it **test-color-py**. Write this code:
+
+```python
+import termcolor
+
+termcolor.cprint("Hey! this is printed in green!", 'green')
+```
+
+ You will see that the word **termcolor** is underlined in **red**. This is because Pycharm does not know anything about the termcolor module. 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/libraries-02.png)
+
+Place the **mouse pointer** on termcolor and a **new window** will pop up:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/libraries-01.png)
+
+Click on the **install package termcolor** option. The package start the installation. After some seconds it is ready and the termcolor is no longer in red
+
+Now **run** the program. You will see a green message on the console
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/libraries-03.png)
+
+You now have the power of printing in colors in the console. Use it wisely...
+
 ## TODO
 
 

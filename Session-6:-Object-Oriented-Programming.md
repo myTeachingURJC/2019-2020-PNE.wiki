@@ -163,8 +163,19 @@ class Seq:
 s1 = Seq()
 s2 = Seq()
 print("Testing...")
+```
+
+Run the program. When the s1 object is created, the string "New sequence created!" is printed. The same happens when the s2 object is also created. The **output** of the program is:
 
 ```
+New sequence created!
+New sequence created!
+Testing....
+```
+
+* Execute it **step by step**, using the **step over** command
+
+* Execute it **step by step** using the **step into** command every time. Check that the debugger **enters** into the **Class** and execute the** \_\_init\_\_** method
 
 ## TODO
 

@@ -249,6 +249,8 @@ Sequence 2: CGTAAC
 Testing....
 ```
 
+In **debug mode**, if the **step into** option is pressed when the next instruction to be executed is the first print, you will see how the execution pointer moved into the **\_\_str\_\_ method**
+
 
 ## TODO
 

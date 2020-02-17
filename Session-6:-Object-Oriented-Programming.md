@@ -19,6 +19,7 @@
   * [Adding methods: len()](#adding-methods-len)  
   * [Inheritance](#inheritance)  
     * [Expanding the Gene class](#expanding-the-gene-class)  
+    * [Overriding the Seq methods](#overriding-the-seq-methods)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

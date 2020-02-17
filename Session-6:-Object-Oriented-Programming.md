@@ -146,6 +146,25 @@ Press the **step over** option twice. On the variable panel we will see the **tw
 
 Contrats! You have created your first two **empty objects**!
 
+### The __init__ method
+
+The **methods** are the **actions** that the objects can perform. The first method we are implementing is the **initialization method**. It is a **special method** that is called every time a new object is created. All the methods have the **special parameter self** as the first parameter
+
+```python
+class Seq:
+    """A class for representing sequences"""
+    def __init__(self):
+        print("New sequence created!")
+
+
+# Main program
+# Create an object of the class Seq
+s1 = Seq()
+s2 = Seq()
+print("Testing...")
+
+```
+
 ## TODO
 
 

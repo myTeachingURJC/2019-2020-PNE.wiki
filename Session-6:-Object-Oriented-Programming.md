@@ -303,6 +303,42 @@ Sequence 2: CGTAAC
   Length: 6
 ```
 
+### Inheritance
+
+New classes can be **derived** from others, reusing their methods and adding new ones. This is called **inheritance**. Just to present the concepts, Let's create the **Gene class** derived from the Sequence. It will not add anything
+
+```python3
+class Gene(Seq):
+    """This class is derived from the Seq Class
+       All the objects of class Gene will inherite
+       the methods from the Seq class
+    """
+    pass
+```
+
+Now we can create objects from the **Gene class**. This objects will have the same methods than the **Seq objects**. We say that these methods have been inherited from the Seq class
+
+```python3
+# --- Main program
+s1 = Seq("AGTACACTGGT")
+g = Gene("CGTAAC")
+
+# -- Printing the objects
+print(f"Sequence 1: {s1}")
+print(f"  Length: {s1.len()}")
+print(f"Gene: {g}")
+print(f"  Length: {g.len()}")
+```
+
+If we run the program this is what is shown in the console:
+
+`New sequence created!
+New sequence created!
+Sequence 1: AGTACACTGGT
+  Length: 11
+Gene: CGTAAC
+  Length: 6``
+```
 
 ## TODO
 

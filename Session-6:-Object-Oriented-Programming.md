@@ -26,6 +26,40 @@ The problem you have to solve is divided into smaller parts, implemented  using 
 
 On the contrary, the [object oriented paradigm](https://en.wikipedia.org/wiki/Object-oriented_programming) tries to model the problems by means of defining **objects** that interact between them. Each object has **attributes** and **methods**. The main advantages are the **encapsulation** and the **reusability** of the code
 
+## Working with sequences and functions
+
+In the previous session we developed our own **library of functions** (Seq0) for working with sequences. As an example let's use that library for performing some simple calculations on the sequence "ATTCCCGGGG". Save this example in the folder **Session-06** and call it **test-01.py**
+
+```python3
+from Seq0 import *
+
+seq1 = "ATTCCCGGGG"
+
+print(f"Seq:    {seq1}")
+print(f"  Rev : {seq_reverse(seq1)}")
+print(f"  Comp: {seq_complement(seq1)}")
+print(f"  Length: {seq_len(seq1)}")
+print(f"    A: {seq_count_base(seq1, 'A')}")
+print(f"    T: {seq_count_base(seq1, 'T')}")
+print(f"    C: {seq_count_base(seq1, 'C')}")
+print(f"    G: {seq_count_base(seq1, 'G')}")
+``` 
+
+This is what you get in the **console** when the program is **executed**:
+
+```
+Seq:    ATTCCCGGGG
+  Rev : GGGGCCCTTA
+  Comp: TAAGGGCCCC
+  Length: 10
+    A: 1
+    T: 2
+    C: 3
+    G: 4
+```
+
+
+
 ## TODO
 
 

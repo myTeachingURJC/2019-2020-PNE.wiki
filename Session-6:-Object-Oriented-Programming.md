@@ -146,7 +146,7 @@ Press the **step over** option twice. On the variable panel we will see the **tw
 
 Contrats! You have created your first two **empty objects**!
 
-### The __init__ method
+### The \_\_init\_\_ method
 
 The **methods** are the **actions** that the objects can perform. The first method we are implementing is the **initialization method**. It is a **special method** that is called every time a new object is created. All the methods have the **special parameter self** as the first parameter
 

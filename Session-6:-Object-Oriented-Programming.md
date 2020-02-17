@@ -10,6 +10,7 @@
 ## Contents
 
 * [Introduction](#introduction)  
+* [Working with sequences and functions](#working-with-sequences-and-functions)
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

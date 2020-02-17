@@ -58,7 +58,7 @@ Seq:    ATTCCCGGGG
     G: 4
 ```
 
-
+This **paradigm** is based on defining the data (variables) on one hand, and creating s**eparated functions** for working with that data. When calling the function you should pass the **data as parameters**. The data and function are **separated things** 
 
 ## TODO
 

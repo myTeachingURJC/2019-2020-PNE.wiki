@@ -366,7 +366,19 @@ class Gene(Seq):
 
 As the Gene is also a Seq, for creating a Gene first we should call the **init** function from the **Seq class**. We do it by calling the **super().__init__(strbases)** method. And then we add the properties of the Gene. In this case its name
 
-When the program is executed, we can see this on the Console:
+When creating the Gene in the main program, we specify its **name** as a parameter, for example FRAT1:
+
+```python3
+# --- Main program
+s1 = Seq("AGTACACTGGT")
+g = Gene("CGTAAC", "FRAT1")
+
+# -- Printing the objects
+print(f"Sequence 1: {s1}")
+print(f"Gene: {g}")
+```
+
+When the program is **executed**, we can see this on the **Console**:
 
 ```
 New sequence created!
@@ -377,6 +389,51 @@ Gene: CGTAAC
 ```
 
 Notice how the **init function** from the **Seq** has been **called twice**. The init function from the Gene only **once**
+
+#### Overriding the Seq methods
+
+In the new **Gene class**, we can create **new methods**, or we can **re-implement** method that were already implemeted in the Seq class. This operation of re-implementation is called overriding. For example, let's change the \_\_str\_\_ method for **printing** the **Gene name** along with the sequence
+
+```python3
+class Gene(Seq):
+    """This class is derived from the Seq Class
+       All the objects of class Gene will inheritate
+       the methods from the Seq class
+    """
+    def __init__(self, strbases, name=""):
+
+        # -- Call first the Seq initilizer and then the
+        # -- Gene init method
+        super().__init__(strbases)
+        self.name = name
+        print("New gene created")
+
+    def __str__(self):
+        """Print the Gene name along with the sequence"""
+        return self.name + "-" + self.strbases
+```
+
+The **main program** remains the same:
+
+```python3
+# --- Main program
+s1 = Seq("AGTACACTGGT")
+g = Gene("CGTAAC", "FRAT1")
+
+# -- Printing the objects
+print(f"Sequence 1: {s1}")
+print(f"Gene: {g}")
+```
+
+This is the result of the **execution**. We can see how the Gene object is printed diferently:
+
+```
+New sequence created!
+New sequence created!
+New gene created
+Sequence 1: AGTACACTGGT
+Gene: FRAT1-CGTAAC
+```
 
 
 

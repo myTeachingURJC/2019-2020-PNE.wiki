@@ -23,6 +23,7 @@
 * [Installing libraries: Termcolor](#installing-libraries-termcolor)  
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
+  * [Exercise 2](#exercise-2)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

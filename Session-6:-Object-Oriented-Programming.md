@@ -586,7 +586,13 @@ The session is finished. Make sure, during this week, that everything in this li
 
 * [ ] You have all the items of the session 5 checked!
 * [ ] Your working repo contains the **Session-06 Folder** with the following files:
-  * [ ] TODO
+  * [ ] test-01.py
+  * [ ] test-02.py
+  * [ ] seq-01.py
+  * [ ] test-color.py
+  * [ ] Ex1.py
+  * [ ] Ex2.py
+  * [ ] Ex3.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

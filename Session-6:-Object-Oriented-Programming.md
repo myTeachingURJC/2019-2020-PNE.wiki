@@ -537,7 +537,48 @@ Sequence 2: (Length: 6) CAGATA
 
 ### Exercise 3
 
+We need to develop some **functions** for creating different sequences for **testing** the Seq objects. The function **generate_seqs(pattern, number)** has two parameters. It will create a **list** with the given *number* of sequences. All the sequences are created from the given **pattern**. This pattern is a string of one or more bases. The first sequence of the list will have only the pattern. In the second, the pattern is repeated twice. In the third, the patter is repeated three times, and so on
 
+Therefore, if we call the function generate_seqs() with the parameters ("A", 3), a list of 3 sequences is returned. The bases in every sequence will be: "A", "AA" and "AAA"
+
+* **Filename**: Session-06/Ex3.py
+* **Description**: Implement the generate_seqs() function. Test the function with this main program:
+
+```python3
+seq_list1 = generate_seqs("A", 3)
+seq_list2 = generate_seqs("AC", 5)
+
+print("List 1:")
+print_seqs(seq_list1)
+
+print()
+print("List 2:")
+print_seqs(seq_list2)
+```
+
+When **executed**, the output in the console should be like this:
+
+```
+New sequence created!
+New sequence created!
+New sequence created!
+New sequence created!
+New sequence created!
+New sequence created!
+New sequence created!
+New sequence created!
+List 1:
+Sequence 0: (Length: 1) A
+Sequence 1: (Length: 2) AA
+Sequence 2: (Length: 3) AAA
+
+List 2:
+Sequence 0: (Length: 2) AC
+Sequence 1: (Length: 4) ACAC
+Sequence 2: (Length: 6) ACACAC
+Sequence 3: (Length: 8) ACACACAC
+Sequence 4: (Length: 10) ACACACACAC
+```
 
 ## END of the session
 

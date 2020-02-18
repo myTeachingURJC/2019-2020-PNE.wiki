@@ -608,6 +608,7 @@ The session is finished. Make sure, during this week, that everything in this li
   * [ ] Ex1.py
   * [ ] Ex2.py
   * [ ] Ex3.py
+  * [ ] Ex4.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

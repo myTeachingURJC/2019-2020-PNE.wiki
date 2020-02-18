@@ -10,21 +10,8 @@
 ## Contents
 
 * [Introduction](#introduction)   
-* [Working in separate files](#working-in-separate-files-import)  
-* [Installing the tools on your Laptop](#installing-the-tools-on-your-laptop)  
-  * [Installing python](#installing-python)
-  * [Installing Git](#installing-git)
-  * [Installing Pycharm Community Edition](#installing-pycharm-community-edition)
-  * [Testing your tools](#testing-your-tools)  
 * [Exercises](#exercises)
-  * [Exercise 1: seq_ping()](#exercise-1-seq_ping)
-  * [Exercise 2: seq_read_fasta()](#exercise-2-seq_read_fasta)
-  * [Exercise 3: seq_len()](#exercise-3-seq_len)
-  * [Exercise 4: seq_count_base()](#exercise-4-seq_count_base)
-  * [Exercise 5: seq_count()](#exercise-5-seq_count)
-  * [Exercise 6: seq_reverse()](#exercise-6-seq_reverse)  
-  * [Exercise 7: seq_complement()](#exercise-7-seq_complement)  
-  * [Exercise 8: Processing the genes](#exercise-8-processing-the-genes)  
+ *TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

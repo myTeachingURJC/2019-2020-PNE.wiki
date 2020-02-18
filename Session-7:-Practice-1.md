@@ -10,8 +10,8 @@
 ## Contents
 
 * [Introduction](#introduction)   
-* [Exercises](#exercises)
- *TODO
+* [Exercises](#exercises)  
+* TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

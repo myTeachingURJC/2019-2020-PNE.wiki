@@ -20,6 +20,7 @@
 * Final Project
 
 # Students 
+* [Enrique Feito Casares](https://github.com/by3nrique) (P0: 🥇)
 * [Martina López González](https://github.com/MartinaLopez27)
 * [Ferran García Torres](https://github.com/ferran-garcia)  
 * [Lorena Aznaran Alcantara](https://github.com/lcaznaran)
@@ -44,7 +45,6 @@
 * [Carolina Manso de Zúñiga Ajuria](https://github.com/Carol-mza)
 * [María Jiangxin Lozano Bazo](https://github.com/mjlozanob)
 * [Gregorio Caballero Rodriguez](https://github.com/gcaballeror2019)
-* [Enrique Feito Casares](https://github.com/by3nrique)
 * [Pilar Aguilar de la Fuente](https://github.com/pilaraguilar)
 * [Alvaro Espinosa Ferreras](https://github.com/alvaroef)
 * [Alba Centeno Lopez](https://github.com/acenlop)

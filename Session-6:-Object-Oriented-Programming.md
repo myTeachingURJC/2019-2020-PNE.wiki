@@ -478,10 +478,44 @@ You now have the power of printing in colors in the console. Use it wisely...
 
 Let's practice with the objects!. Create the **Session-06 folder** if you already has not done it yet. Store there all the files create during this session (exercises and sequences)
 
+**NOTE**: Theses exercises are independent one to each other. They do NOT import components from other modules. For modifying the Seq Class just copy & paste the older version into the new file
+
 ### Exercise 1
 
+The current Seq class created as a example in this session does not check if the given string of bases is correct. Therefore, if we execute the following code in the the main program:
+
+```python3
+s1 = Seq("ACCTGC")
+s2 = Seq("Hello? Am I a valid sequence?")
+print(f"Sequence 1: {s1}")
+print(f"Sequence 2: {s2}")
+```
+
+We see in the console that the two object have been created:
+
+```
+New sequence created!
+New sequence created!
+```
+
+The goal of this exercise is to detect the incorrect sequences
+
+* **Filename**: Session-06/Ex1.py
+* **Description**: Modify the \_\_ini\_\_ methond of the Seq class so that it detects that the given string only have these four valid bases: 'A', 'C', 'G' and 'T'. If a different character is found, the sequence should be initilalized with the **"ERROR" string**, and the message **"INCORRECT Sequence detected"** printed on the console
+
+When the previous main program is executed, this is what should be printed on the console:
+
+```
+New sequence created!
+ERROR!!
+Sequence 1: ACCTGC
+Sequence 2: ERROR
+
+Process finished with exit code 0
+```
 
 ### Exercise 2
+
 
 
 * **Filename**: Session-06/xxx

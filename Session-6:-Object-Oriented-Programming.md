@@ -587,7 +587,6 @@ The session is finished. Make sure, during this week, that everything in this li
 * [ ] You have all the items of the session 5 checked!
 * [ ] Your working repo contains the **Session-06 Folder** with the following files:
   * [ ] test-01.py
-  * [ ] test-02.py
   * [ ] seq-01.py
   * [ ] test-color.py
   * [ ] Ex1.py

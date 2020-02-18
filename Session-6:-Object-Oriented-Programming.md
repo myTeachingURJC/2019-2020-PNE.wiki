@@ -482,7 +482,7 @@ Let's practice with the objects!. Create the **Session-06 folder** if you alread
 
 ### Exercise 1
 
-The current Seq class created as a example in this session does not check if the given string of bases is correct. Therefore, if we execute the following code in the the main program:
+The current **Seq class** created as a example in this session does not check if the given string of bases is **valid*. Therefore, if we execute the following code in the the main program:
 
 ```python3
 s1 = Seq("ACCTGC")
@@ -491,19 +491,19 @@ print(f"Sequence 1: {s1}")
 print(f"Sequence 2: {s2}")
 ```
 
-We see in the console that the two object have been created:
+We see in the console that the two object have been created normally:
 
 ```
 New sequence created!
 New sequence created!
 ```
 
-The goal of this exercise is to detect the incorrect sequences
+The goal of this exercise is to detect the **incorrect sequences**
 
 * **Filename**: Session-06/Ex1.py
 * **Description**: Modify the \_\_ini\_\_ methond of the Seq class so that it detects that the given string only have these four valid bases: 'A', 'C', 'G' and 'T'. If a different character is found, the sequence should be initilalized with the **"ERROR" string**, and the message **"INCORRECT Sequence detected"** printed on the console
 
-When the previous main program is executed, this is what should be printed on the console:
+When the previous **main program** is executed, this is what should be printed on the console:
 
 ```
 New sequence created!

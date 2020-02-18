@@ -585,8 +585,14 @@ Sequence 4: (Length: 10) ACACACACAC
 
 ### Exercise 4
 
-Let's play with the termcolor modules. Modify the previous exercise for printing both lists in different color: print list 1 in blue, and list 2 in green
+Let's play with the **termcolor** module. Modify the previous exercise for printing both lists in different color: print list 1 in **blue**, and list 2 in **green**
 
+You should modify the **print_seqs()** function for including an additional parameter: the color
+
+* **Filename**: Session-06/Ex4.py
+* **Description**: The same output than Ex3.py, but in colors. This is how it should looks like:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s6-OOP/ex4-01.png)
 
 
 ## END of the session

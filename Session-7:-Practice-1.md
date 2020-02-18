@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s7-Practice-1/Cover/Cover.png)
 
 # Session 7: Practice 1
 
@@ -32,7 +32,7 @@
 
 ## Introduction
 
-The goal of this practice is to create a **library of functions** for working with **DNA sequences**. We will call this initial library as **Seq0**
+The goal of this practice is to developt the **Seq Class** for working with **DNA sequences**. This library will be in a module called **Seq1**
 
 These are all the functions that should be **implemented**. They all will be stored in the file **Seq0.py**
 
@@ -46,100 +46,8 @@ These are all the functions that should be **implemented**. They all will be sto
 | **seq_reverse**(seq) | seq: String | String | Return the reverse sequence  |
 | **seq_complement**(seq) | seq: String | String | Return the complement sequence |
 
-## Working in separate files: import
-
-All the programs we have created so far have been located in their own **python files**: one file per program. In that file we placed both the main code and the functions
-
-When working in more **complex projects**, the python code is divided in **small pieces of code** and placed in **different files**. In this practice we will place all the functions for working with DNA sequences into the **Seq0.py** file, and we will create additional files for the application programs that will use that library
-
-For **accessing to the functions** defined in the **Seq0 module**, you should **write this line** in the beginning of your programs:
-
-```python3
-from Seq0 import *
-```
-In addition, as the **Seq0 module** will be located in the **P0 Folder**, you have to tell it to Pycharm by **right clicking** on the P0 folder and selecting the **Mark directory as/Sources Root** 
-
-* Make sure you have the **P0 folder**
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-01.png)
-
-* Right click on it and select **Mark directory as/Sources Root**
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-02.png)
-
-* Notice how the **P0 folder** now have a **different color**
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/import-03.png)
-
-## Installing the tools on your laptop
-
-From **practice 0**, you can use **your own laptop** for working if you want. What is important is that you **push** all your code into your **remote repository** at **Github**. Remember: the more commits, the better
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/install-01.jpg)
-
-**Some exercises** will be **mandatory** to test them **in the lab**, because we will communicate with some computers in the **lab network**. But many others, including the **final project**, could be done in your **own laptop**
-
-All the tools we are using are **Open Source** and **Multiplatform**: You can install them on **Linux**, **Mac** or **Windows**
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/install-02.png)
-
-You will need to **install** these three tools: [Python](https://www.python.org/downloads/) (3.6 or higher), [Git](https://git-scm.com/download) and [Pycharm Community Edition](https://www.jetbrains.com/es-es/pycharm/download)
-
-### Installing python
-
-Very likely you will have python (3.6 or higher) already installed. For checking that, **open a terminal** in your computer (in windows it is called "Símbolo del sistema") and **type** python. You should see how the python interpreter is opened. The exact output depends on your operating system and python version. This is what I can see in my laptop with Ubuntu/Linux 18.04:
-
-```
-$ python
-Python 3.6.9 (default, Nov  7 2019, 10:44:02) 
-[GCC 8.3.0] on linux
-Type "help", "copyright", "credits" or "license" for more information.
->>> 
-```
-
-If you cannot open the python console, install it from here:  [Python installation](https://www.python.org/downloads/). Download the installer and execute them. **WINDOWS users**: It is very important that you **check** the option **Add python 3.x to Path** 
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/install-03.png)
-
-### Installing Git
-
-**Git** is the tool to allow us to have a **local repository** in our computer and connect it to our **remote repository** located in **Github**
-
-* **Linux users**: open a terminal and write this command:
-
-```
-sudo apt install git
-```
-
-* **Mac/Windows users**: You have to manually install git from here: [Install Git](https://git-scm.com/download)
-  * Download the Installer
-  * Run the installer and chose the default options (click on next, next, next....)
-
-Once installed, check that it is working correctly. Open a Terminal an type **git --version**. You will see something like this:
-
-```
-$ git --version
-git version 2.17.1
-```
-(Your version may be different. It does not matter)
-
-### Installing Pycharm Community Edition
-
-You have to download the installer from this page: [Pycharm Community Edition](https://www.jetbrains.com/es-es/pycharm/download). **Execute the installer** and chose the **default options**
-
-**Ubuntu/Linux users**, you install it directly from the **Ubuntu Store**
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s5-Practice-0/install-04.png)
-
-### Testing your tools
-
-Once everything is installed, you can proceed with the instrucctions given in the [Session 2: Working with Pycharm and Github](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-1:-Tools-I#working-with-pycharm-and-github)
-
-**I will help you** during the **Lab sessions** (and after the session if you want to stay). **Remember**: There are many of you, but I am only one, so be patience :-) If I do not have time to help you in this session, wait for the next (or after the class). In the meanwhile you can work in the lab
 
 ## Exercises
-
-**Practice 0** will be **guided**. Every exercise will teach you something. The goal is to have a **working Seq0 module** for processing **DNA sequences** and to test it with some example programs. In the final exercises you will have to write some programs for answering the questions 
 
 ### Exercise 1: seq_ping()
 
@@ -342,8 +250,8 @@ Process finished with exit code 0
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 4 checked!
-* [ ] Your working repo contains the **P0 Folder** with the following files:
+* [ ] You have all the items of the session 6 checked!
+* [ ] Your working repo contains the **P1 Folder** with the following files:
   * [ ] Ex1.py
   * [ ] Ex2.py
   * [ ] Ex3.py

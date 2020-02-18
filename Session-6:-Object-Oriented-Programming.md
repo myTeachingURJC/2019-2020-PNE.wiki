@@ -534,6 +534,10 @@ Sequence 2: (Length: 6) CAGATA
 * **Filename**: Session-06/Ex2.py
 * **Description**: Implement the print_seqs() function
 
+### Exercise 3
+
+
+
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

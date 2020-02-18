@@ -517,11 +517,22 @@ Process finished with exit code 0
 
 ### Exercise 2
 
+We can create **lists of sequences** very easily. For example, in this list there are three sequences:
 
+```
+seq_list = [Seq("ACT"), Seq("GATA"), Seq("CAGATA")]
+```
 
-* **Filename**: Session-06/xxx
-* **Description**: 
+We need to develop the function **print_seqs(seq_list)** that receives a **list of sequence**s and prints their **number** in the list, their **length** and the **sequence** itself. For ejemple, if we call the function with the previous list, the output in the console should be:
 
+```
+Sequence 0: (Length: 3) ACT
+Sequence 1: (Length: 4) GATA
+Sequence 2: (Length: 6) CAGATA
+```
+
+* **Filename**: Session-06/Ex2.py
+* **Description**: Implement the print_seqs() function
 
 ## END of the session
 

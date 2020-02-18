@@ -5,7 +5,10 @@
 * **Time**: 2h
 * **Date**: Tuesday, Feb-18th-2020
 * **Goals**:
-  * 
+  * Understand how the Classes work
+  * Create our first Class
+  * Working with objects
+  * Learn to install libraries
 
 ## Contents
 
@@ -579,6 +582,12 @@ Sequence 2: (Length: 6) ACACAC
 Sequence 3: (Length: 8) ACACACAC
 Sequence 4: (Length: 10) ACACACACAC
 ```
+
+### Exercise 4
+
+Let's play with the termcolor modules. Modify the previous exercise for printing both lists in different color: print list 1 in blue, and list 2 in green
+
+
 
 ## END of the session
 

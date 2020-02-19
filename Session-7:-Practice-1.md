@@ -9,7 +9,8 @@
 
 ## Contents
 
-* [Introduction](#introduction)   
+* [Introduction](#introduction)  
+* [Finish your previous practices](#finish-your-previous-practices) 
 * [Exercises](#exercises)  
 * TODO
 * [End of the session](#end-of-the-session)

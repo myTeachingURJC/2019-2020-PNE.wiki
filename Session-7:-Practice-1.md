@@ -73,10 +73,26 @@ The first thing you have to do is to **import** the **Seq Class** from the **Seq
 from Seq1 import Seq
 ```
 
-### Exercise 2: Invalid and Null sequences
+### Exercise 2: Null sequences
 
-
+We will manage **three types** of sequences: **Valid**, **Invalid** and **Null**:
+* **Null**: Empty sequence "".It has no bases
+* **Valid**: A sequence compose of the union of only the four valid bases: 'A', 'T', 'C', 'G'. Example: "ATTACG"
+* **Invalid**: A sequence that has one or more characters that are not valid bases. Example: "ATTXXG"
  
+In this exercise we will implement the **Null sequences**
+
+The **null sequences** are created by calling the **Seq() class** with **no** arguments:
+
+```pyton3
+# -- Creating a Null sequence
+s = Seq()
+# -- Creating a valid sequence
+s = Seq("TATAC")
+```
+
+
+
 ### Exercise 3: 
 
 

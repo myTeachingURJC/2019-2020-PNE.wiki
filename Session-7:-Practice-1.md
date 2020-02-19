@@ -280,7 +280,7 @@ After that, you can use the sequence s exactly in the same way than the other se
 * **Filename**: P0/Ex9.py
 * **Desription**: Write a python program that reads a sequence from the U5.txt file. Then it should print its lengths, the sequence, the dictionary with the bases, the reverse sequence and the complement. This is what we should see on the **console:**
 
-```python3
+```
 -----| Practice 1, Exercise 9 |------
 NULL Seq created
 Sequence : (Length: 1314) ATAGACCAAACATGAGAGGCTGTGAATGGTATAATCTTCGCCGT...(not shown)...

@@ -90,8 +90,29 @@ s = Seq()
 # -- Creating a valid sequence
 s = Seq("TATAC")
 ```
+The difference between the creation of the previous two object is that the first one has no arguments when calling Seq, and the second one has one. This means that the **argument** passed to the **\_\_init()\_\_** method  is **optional**
 
+For creating Null sequences the definition of the **\_\_init()\_\_** method should be like this:
 
+```python3
+def __init__(self, strbases="NULL"):
+```
+
+It is used in python for creating **optional arguments**. If no argument is given, python automatically will create one with the default value to "NULL". This is the value we will use to identify the **null sequences**
+
+When a Null sequence is created, the **\_\_init()\_\_** method will print the message: "NULL Seq Created"
+
+* **Filename:** P1/Ex2.py
+* **Description**: Write a python program that creates first a null sequence and then a valid sequence. It should prints the objects. The output of the program should be:
+
+```
+-----| Practice 1, Exercise 2 |------
+NULL Seq created
+New sequence created!
+Sequence 1: NULL
+Sequence 2: ACTGA
+```
+* **Considerations**: The first  you should do in the **\_\_init()\_\_** method is checking if it is a null sequence. If so, print the message on the console,  assign the value to the **self.strbases** attribute and return. If it is not null, continue with the other checks 
 
 ### Exercise 3: 
 

@@ -300,9 +300,10 @@ Write a python program that automatically calculate the answer to this question:
 * Which is the most frequent base in each gene?
 
 This exercise is the same than the exercise 8 of practice 0, but we are using the **Seq Class** instead of the functions developed in the Seq0 module
-----
+
 * **Filename**: P0/Ex10.py
 * **Output**: This is what should be seen on the console after the execution
+
 ```
 -----| Practice 1, Exercise 10 |------
 NULL Seq created

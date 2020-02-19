@@ -22,7 +22,6 @@
   * [Exercise 8: complement()](#exercise-8-complement-method) 
   * [Exercise 9: read_fasta method()](#exercise-9-read_fasta-method)
   * [Exercise 10: Processing the genes](#exercise-10-processing-the-genes)  
-* TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

@@ -208,46 +208,16 @@ Sequence 2: (Length: 0) ERROR
 Process finished with exit code 0
 ```
 
-### Exercise x: seq_reverse()
-
-Implement the **seq_reverse(seq)** function, that calculates the **reverse** of the given sequence. Imaging we have this sequence: "ATTCG". Its reverse is: "GCTTA". It should be written in the **Seq0.py** file
-
-* **Filename**: P0/Ex6.py
-* **Desription**: Write a python program for creating a new fragment composed of the first 20 bases of the U5 gene. This fragment should be printed on the console. Then calculate the reverse of this fragment by calling the seq_reverse() function. Finally print it on the console
-* **Output**: This is what should be seen on the console after the execution:
-```
-------| Exercise 6 |------
-Gene U5:
-Frag: ATAGACCAAACATGAGAGGC
-Rev : CGGAGAGTACAAACCAGATA
-
-Process finished with exit code 0
-```
-
-* **Considerations**: 
-  * The reverse of any string can be easily calculated by using the brackets [] with the correct values inside
+### Exercise 7: reverse() method
 
 
-### Exercise 7: seq_complement()
+### Exercise 8: complement() method
 
-Implement the **seq_complement(seq)** function, that calculates a new sequence composed of the **complement** base of each of the original bases. The bases work in pairs. A and T are complement, as well as C and G. Therefore, the complement sequence of "ATTCG" is "TAAGC". It should be written in the **Seq0.py** file
 
-* **Filename**: P0/Ex7.py
-* **Desription**: Write a python program for creating a new fragment composed of the first 20 bases of the U5 gene. This fragment should be printed on the console. Then calculate the complement of this fragment by calling the seq_complement() function. Finally print it on the console
-* **Output**: This is what should be seen on the console after the execution:
-```
------| Exercise 7 |------
-Gene U5:
-Frag: ATAGACCAAACATGAGAGGC
-Comp: TATCTGGTTTGTACTCTCCG
+### Exercise 9: read_fasta() method
 
-Process finished with exit code 0
-```
 
-* **Considerations**: 
-  * It is very easy to calculate the complement of the bases by defining a dictionary which store the complement of any base
-
-### Exercise 8: processing the genes
+### Exercise 10: processing the genes
 
 Write a python program that automatically calculate the answer to this question:
 

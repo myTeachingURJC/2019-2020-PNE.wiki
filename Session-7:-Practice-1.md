@@ -162,7 +162,11 @@ Sequence 3: (Length: 0) ERROR
 Process finished with exit code 0
 ```
 
-### Exercise 5: seq_count()
+### Exercise 6: count_base() method
+
+TODO
+
+### Exercise x: seq_count()
 
 Implement the **seq_count(seq)** function, that calculates the **number** of times all the bases appears on the sequence. It returns a dictionary with all the information. The keys of the dictionary are the bases: 'A', 'T', 'C' and 'G'. It should be written in the **Seq0.py** file
 

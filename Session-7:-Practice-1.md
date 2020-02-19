@@ -46,20 +46,31 @@ We will develop the **Seq class** **incrementally**, starting from your work on 
 
 ### Exercise 1: Creating the Seq1 module
 
-The **seq_ping()** functions is just for testing. It prints the "OK" string on the console
-* **Filename:** P0/Seq0.py
-* **Description**: This file is the library for the DNA functions. In this first exercise you should write in there the seq_ping() function
-* **Filename:** P0/Ex1.py
-* **Description**: This is the **main program**. It should import the module Seq0. When this program is executed, you should see this on the **console**:
+Create a new python file, called **Seq1.py** in the **P1 folder**. This file is our **module**, that we will import from our exercises. Remember that for doing so, you have first to **mark** the P1 folder as **Sources Root**
+
+Copy the **Seq Class** that you have already developed in the exercises of **Session 6** in the **Seq1.py** file
+
+* **Filename:** P1/Seq1.py
+* **Description**: This file where the Seq Class for working with DNA sequences is stored. It is our Seq1 module
+
+The goal of this first exercise is making sure that you can access to the Seq class from **external files**
+ 
+* **Filename:** P1/Ex1.py
+* **Description**: Write a python program that creates an object with the sequence "ACTGA" and prints its length and the sequence itself. The output should be like this:
 
 ```
-Testing the seq_ping() funcion
-OK
+-----| Exercise 1 |------
+New sequence created!
+Sequence 1: (Length: 5) ACTGA
 
 Process finished with exit code 0
 ```
 
-**Congrats!** You have created your **first python module**!
+The first you have to do is to **import** the **Seq Class** from the **Seq1 module**
+
+```python3
+from Seq1 import Seq
+```
 
 ### Exercise 2: seq_read_fasta()
 

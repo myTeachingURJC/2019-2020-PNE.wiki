@@ -298,16 +298,23 @@ As the U5 is very long, only the first characters are shown in this figure (but 
 Write a python program that automatically calculate the answer to this question:
 
 * Which is the most frequent base in each gene?
+
+This exercise is the same than the exercise 8 of practice 0, but we are using the **Seq Class** instead of the functions developed in the Seq0 module
 ----
-* **Filename**: P0/Ex8.py
-* **Output**: This is what should be seen on the console after the execution. The X letter is the answer for that gene (The value is not shown in this output, you should calculate it)
+* **Filename**: P0/Ex10.py
+* **Output**: This is what should be seen on the console after the execution
 ```
------| Exercise 7 |------
-Gene U5: Most frequent Base: X
-Gene ADA: Most frequent Base: X
-Gene FRAT1: Most frequent Base: X
-Gene FXN: Most frequent Base: X
-Gene U5: Most frequent Base: X
+-----| Practice 1, Exercise 10 |------
+NULL Seq created
+Gene U5: Most frequent Base: T
+NULL Seq created
+Gene ADA: Most frequent Base: G
+NULL Seq created
+Gene FRAT1: Most frequent Base: C
+NULL Seq created
+Gene FXN: Most frequent Base: T
+NULL Seq created
+Gene RNU6_269P: Most frequent Base: A
 
 Process finished with exit code 0
 ```
@@ -326,6 +333,8 @@ The session is finished. Make sure, during this week, that everything in this li
   * [ ] Ex6.py
   * [ ] Ex7.py
   * [ ] Ex8.py
+  * [ ] Ex9.py
+  * [ ] Ex10.py
   * [ ] Seq0.py
 * [ ] All the previous files have been pushed to your remote Github repo
 

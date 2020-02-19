@@ -19,6 +19,7 @@
   * [Exercise 5: count_base() method](#exercise-5-count_base-method)
   * [Exercise 6: count() method](#exercise-6-count-method)
   * [Exercise 7: reverse() method](#exercise-7-reverse-method) 
+  * [Exercise 8: complement()](#exercise-8-complement-method) 
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

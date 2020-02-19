@@ -32,9 +32,17 @@ These are all the normal **methods** that should be implemented in the **Seq Cla
 | **complement** | None | String | Return the complement sequence |
 | **read_fasta**(filename) | filename: string |  String | Open a DNA file in FASTA format and return the sequence as a string (It should only contains the characters 'A', 'T', 'G' or 'C |
 
+In addition, the **Class Seq** will have the **special method**s that we already know: **\_\_init\_\_()** for initializing the object and \_\_str\_\_() for printing the object as a sequence
+
+##  Finish your previous practices
+
+**Before** starting Practice 1, spend time **finishing** the **previous practices**. This practice is based on this previous work
+
 ## Exercises
 
-### Exercise 1: seq_ping()
+We will develop the **Seq class** **incrementally**, starting from your work on the Session 6
+
+### Exercise 1: Creating the Seq1 module
 
 The **seq_ping()** functions is just for testing. It prints the "OK" string on the console
 * **Filename:** P0/Seq0.py

@@ -162,7 +162,7 @@ Sequence 3: (Length: 0) ERROR
 Process finished with exit code 0
 ```
 
-### Exercise 6: count_base() method
+### Exercise 5: count_base() method
 
 TODO
 

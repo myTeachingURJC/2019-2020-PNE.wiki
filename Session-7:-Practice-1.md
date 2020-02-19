@@ -34,7 +34,7 @@ These are all the normal **methods** that should be implemented in the **Seq Cla
 | **complement** | None | String | Return the complement sequence |
 | **read_fasta**(filename) | filename: string |  String | Open a DNA file in FASTA format and return the sequence as a string (It should only contains the characters 'A', 'T', 'G' or 'C |
 
-In addition, the **Class Seq** will have the **special method**s that we already know: **\_\_init\_\_()** for initializing the object and \_\_str\_\_() for printing the object as a sequence
+In addition, the **Class Seq** will have the **special method**s that we already know: **\_\_init\_\_()** for initializing the object and **\_\_str\_\_()** for printing the object as a sequence
 
 ##  Finish your previous practices
 

@@ -184,34 +184,29 @@ Sequence 2: (Length: 0) ERROR
 Process finished with exit code 0
 ```
 
-### Exercise x: seq_count()
+### Exercise 6: count() method
 
-Implement the **seq_count(seq)** function, that calculates the **number** of times all the bases appears on the sequence. It returns a dictionary with all the information. The keys of the dictionary are the bases: 'A', 'T', 'C' and 'G'. It should be written in the **Seq0.py** file
+Implement the **count()** method. If the sequence is Null or invalid, the returned dictionary should have all its values to 0
 
-* **Filename**: P0/Ex5.py
-* **Desription**: Write a python program for calculating the number of each bases located on each of the five genes. It similar to the exercise 4, but what is printed on the console is the **dictionary** returned by the seq_count() function
-* **Output**: This is what should be seen on the console after the execution:
+* **Filename**: P0/Ex6.py
+* **Desription**: Write a python program that creates three sequences: null, valid and invalid. Then it prints their lengths, sequences and dictionary returned by the count() method. This is what we should see on the **console:**
+
 ```
------| Exercise 5 |------
-Gene U5: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
-Gene ADA: {'A': 7446, 'T': 8394, 'C': 9011, 'G': 9061}
-Gene FRAT1: {'A': 746, 'T': 823, 'C': 1138, 'G': 1138}
-Gene FXN: {'A': 6246, 'T': 6652, 'C': 6422, 'G': 6295}
-Gene U5: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+-----| Practice 1, Exercise 6 |------
+NULL Seq created
+New sequence created!
+INVALID Seq!
+Sequence 0: (Length: 0) NULL
+  Bases: {'A': 0, 'T': 0, 'C': 0, 'G': 0}
+Sequence 1: (Length: 5) ACTGA
+  Bases: {'A': 2, 'T': 1, 'C': 1, 'G': 1}
+Sequence 2: (Length: 0) ERROR
+  Bases: {'A': 0, 'T': 0, 'C': 0, 'G': 0}
 
 Process finished with exit code 0
 ```
 
-* **Considerations**: 
-  * A dictionary in python is created using the curly brackets {} and placing inside the pairs key:value
-  ```python3
-  d = {'A':0, 'T':0, 'C':0, 'G':0}
-  ```
-  * In this example the d dictionary is created, which has the four bases as keys, and they all have been initialized to 0. You can access to any value by writing the key inside the brackets:
-  ```python3
-  d['A']  # -- Accesing the value of the 'A' base
-  ``` 
-### Exercise 6: seq_reverse()
+### Exercise x: seq_reverse()
 
 Implement the **seq_reverse(seq)** function, that calculates the **reverse** of the given sequence. Imaging we have this sequence: "ATTCG". Its reverse is: "GCTTA". It should be written in the **Seq0.py** file
 

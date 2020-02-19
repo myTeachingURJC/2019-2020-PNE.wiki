@@ -84,7 +84,7 @@ In this exercise we will implement the **Null sequences**
 
 The **null sequences** are created by calling the **Seq() class** with **no** arguments:
 
-```pyton3
+```python3
 # -- Creating a Null sequence
 s = Seq()
 # -- Creating a valid sequence

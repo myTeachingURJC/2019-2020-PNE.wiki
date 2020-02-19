@@ -19,20 +19,18 @@
 
 ## Introduction
 
-The goal of this practice is to developt the **Seq Class** for working with **DNA sequences**. This library will be in a module called **Seq1**
+The goal of this practice is to developt the **Seq Class** for working with **DNA sequences**. This library will be in a module called **Seq1** (The python file should be called Seq1.py). It is quite similar to **Seq0**, developed in the previous practice, but using an **Object Oriented approach**. We will also include several improvements
 
-These are all the functions that should be **implemented**. They all will be stored in the file **Seq0.py**
+These are all the normal **methods** that should be implemented in the **Seq Class**
 
-|  Function name  | Parameters  | Return value | Description |
+|  Method  | Parameters  | Return value | Description |
 |-----------------|-------------|--------------|--------------|
-| **seq_ping()**     |   none      | none         | Test function. It just prints the "OK" message on the console  |
-|  **seq_read_fasta**(filename) | filename: string |  String | Open a DNA file in FASTA format and return the sequence as a string (It should only contains the characters 'A', 'T', 'G' or 'C |
-| **seq_len**(seq) | seq: String | integer | Calculate the total number of bases in the sequence |
-| **seq_count_base**(seq, base) |  seq:String; base: character | Integer | Calculate the number of the given base in the Sequence |
-| **seq_count**(seq) | seq: String | A dicctionary | Calculate the number of all the bases in the sequence. A dicctionary with the results is returned. The keys are the bases and the values their number |
-| **seq_reverse**(seq) | seq: String | String | Return the reverse sequence  |
-| **seq_complement**(seq) | seq: String | String | Return the complement sequence |
-
+| **len**  | None | integer | Calculate the total number of bases in the sequence |
+| **count_base**(base) |  base: character | Integer | Calculate the number of the given base in the Sequence |
+| **count**   | None | A dicctionary | Calculate the number of all the bases in the sequence. A dicctionary with the results is returned. The keys are the bases and the values their number |
+| **reverse** | None | String | Return the reverse sequence  |
+| **complement** | None | String | Return the complement sequence |
+| **read_fasta**(filename) | filename: string |  String | Open a DNA file in FASTA format and return the sequence as a string (It should only contains the characters 'A', 'T', 'G' or 'C |
 
 ## Exercises
 

@@ -17,6 +17,7 @@
   * [Exercise 3: Null, valid and invalid sequences](#exercise-3-null-valid-and-invalid-sequences)  
   * [Exercise 4: Len() method](#exercise-4-len-method)
   * [Exercise 5: count_base() method](#exercise-5-count_base-method)
+  * [Exercise 6: count() method](#exercise-6-count-method)
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

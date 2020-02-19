@@ -263,6 +263,33 @@ Process finished with exit code 0
 
 ### Exercise 9: read_fasta() method
 
+We have been creating sequences by passing a string with the bases to the object. We also want to create sequence from **files** in **fasta format**. That is the purpose of the read_fasta() method
+
+For using the read_fasta() method we need first to create a **Null sequenc**e. And then we call the read_fasta() method
+
+```python3
+# -- Create a Null sequence
+s = Seq()
+
+# -- Initialize the null seq with the given file in fasta format
+s.read_fasta(FILENAME)
+```
+After that, you can use the sequence s exactly in the same way than the other sequences initialized manually
+
+* **Filename**: P0/Ex9.py
+* **Desription**: Write a python program that reads a sequence from the U5.txt file. Then it should print its lengths, the sequence, the dictionary with the bases, the reverse sequence and the complement. This is what we should see on the **console:**
+
+```python3
+-----| Practice 1, Exercise 9 |------
+NULL Seq created
+Sequence : (Length: 1314) ATAGACCAAACATGAGAGGCTGTGAATGGTATAATCTTCGCCGT...(not shown)...
+  Bases: {'A': 360, 'T': 491, 'C': 229, 'G': 234}
+  Rev:   ATAATGACAAGTTTAAAATAATGCCAGACTCTATTACGATTACTACATTCAAGGTAAATAC...(not shown)...
+  Comp:  TATCTGGTTTGTACTCTCCGACACTTACCATATTAGAAGCGGCAAGCTGTCCATTCCAATA...(not shown)...
+
+Process finished with exit code 0
+```
+As the U5 is very long, only the first characters are shown in this figure (but the exercise will show all the bases)
 
 ### Exercise 10: processing the genes
 

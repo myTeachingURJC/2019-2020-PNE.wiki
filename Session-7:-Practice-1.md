@@ -164,7 +164,25 @@ Process finished with exit code 0
 
 ### Exercise 5: count_base() method
 
-TODO
+Implement the **count_base(base)** method. If the sequence is Null or invalid, the return value should be 0
+
+* **Filename**: P0/Ex5.py
+* **Desription**: Write a python program that creates three sequences: null, valid and invalid. Then it prints their lengths, sequences and the number of bases on the console. This is what we should see on the **console:**
+
+```
+-----| Practice 1, Exercise 5 |------
+NULL Seq created
+New sequence created!
+INVALID Seq!
+Sequence 0: (Length: 0) NULL
+  A: 0,   C: 0,   T: 0,   G: 0, 
+Sequence 1: (Length: 5) ACTGA
+  A: 2,   C: 1,   T: 1,   G: 1, 
+Sequence 2: (Length: 0) ERROR
+  A: 0,   C: 0,   T: 0,   G: 0, 
+
+Process finished with exit code 0
+```
 
 ### Exercise x: seq_count()
 

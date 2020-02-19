@@ -114,23 +114,33 @@ Sequence 2: ACTGA
 ```
 * **Considerations**: The first  you should do in the **\_\_init()\_\_** method is checking if it is a null sequence. If so, print the message on the console,  assign the value to the **self.strbases** attribute and return. If it is not null, continue with the other checks 
 
-### Exercise 3: 
+### Exercise 3: Null, valid and invalid sequences
 
+In this exercise we will make sure that our Seq class works ok with the **three types** of sequences. We will create this **three sequences**:
+
+```python3
+# -- Create a Null sequence
+s1 = Seq()
+
+# -- Create a valid sequence
+s2 = Seq("ACTGA")
+
+# -- Create an invalid sequence
+s3 = Seq("Invalid sequence")
+```
+
+* **Filename:** P1/E3.py
+* **Description**: Write a python program that creates three sequences: null, valid and invalid. Then it prints the objects in the console. This is what we should see on the **console:**
 
 ```
------| Exercise 3 |------
-Gene U5 ---> Length: 1314
-Gene ADA ---> Length: 33912
-Gene FRAT1 ---> Length: 3845
-Gene FXN ---> Length: 25615
-
-Process finished with exit code 0
+-----| Practice 1, Exercise 3 |------
+NULL Seq created
+New sequence created!
+INVALID Seq!
+Sequence 1: NULL
+Sequence 2: ACTGA
+Sequence 3: ERROR
 ```
-
-* **Considerations**: 
-  * Create a **list** with the names of the Genes
-  * The **filename** can be obtained by adding the ".txt" string to the gene name
-  * Use a **for loop** for iterating over the 5 genes and calculating their lengths
 
 ### Exercise 4: seq_count_base()
 

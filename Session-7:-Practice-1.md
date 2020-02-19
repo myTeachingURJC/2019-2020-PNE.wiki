@@ -65,46 +65,20 @@ Sequence 1: (Length: 5) ACTGA
 
 Process finished with exit code 0
 ```
-
+* **Considerations**: 
 The first thing you have to do is to **import** the **Seq Class** from the **Seq1 module**
 
 ```python3
 from Seq1 import Seq
 ```
 
-### Exercise 2: seq_read_fasta()
+### Exercise 2: Invalid and Null sequences
 
-Implement the **seq_read_fasta(filename)** function. It should **open** a file, in FASTA format, and **return** a **String** with the **DNA sequence**. The head is removed, as well as the '\n' characters. This function should be written in the **Seq0.py** file
 
-* **Filename**: P0/Ex2.py
-* **Description**: Write a python program for opening the U5.txt file and writing into the console the first 20 bases of the sequence
-* **Output**: This is what should be printed on the **Console**:
-
-```
-DNA file: U5.txt
-The first 20 bases are:
-ATAGACCAAACATGAGAGGC
-
-Process finished with exit code 0
-```
-* **Considerations**:
-  * Have in mind that the **DNA files** are stored in the **Session-04** folder and you are working now on the **P0 folder**. Create a constant with the path to the file:
-  ```
-  FOLDER = "../Session-04/"
-  ```
-  * Then another for the DNA filename:
-  ```
-  FILENAME = "U5.txt"
-  ```
-  * The full filename passed to the seq_read_fasta() should be the string **FOLDER + FILENAME**
  
-### Exercise 3: seq_len()
+### Exercise 3: 
 
-Implement the **seq_len(seq)** function, that calculates the **total number of bases** in the sequence. It should be written in the **Seq0.py** file
 
-* **Filename**: P0/Ex3.py
-* **Desription**: Write a python program for calculating the total length of the 5 Genes: U5, ADA, FRAT1, FXN and U5. The program should call the seq_len() function
-* **Output**: This is what should be seen on the console after the execution:
 ```
 -----| Exercise 3 |------
 Gene U5 ---> Length: 1314

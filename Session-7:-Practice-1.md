@@ -211,7 +211,7 @@ Process finished with exit code 0
 
 ### Exercise 7: reverse() method
 
-Implement the **reverse()** method. If the sequence is Null or invalid, it should return the string "NULL" or "ERROR" respectively (and not its reverses!)
+Implement the **reverse()** method. If the sequence is Null or invalid, it should return the string "NULL" or "ERROR" respectively (and not its reverse!)
 
 * **Filename**: P0/Ex7.py
 * **Desription**: Write a python program that creates three sequences: null, valid and invalid. Then it prints their lengths, sequences, the dictionary with the bases and the reverse sequence. This is what we should see on the **console:**
@@ -234,6 +234,31 @@ Sequence 2: (Length: 0) ERROR
 
 ### Exercise 8: complement() method
 
+Implement the **complement()** method. If the sequence is Null or invalid, it should return the string "NULL" or "ERROR" respectively (and not its complement!)
+
+* **Filename**: P0/Ex8.py
+* **Desription**: Write a python program that creates three sequences: null, valid and invalid. Then it prints their lengths, sequences, the dictionary with the bases, the reverse sequence and the complement. This is what we should see on the **console:**
+
+```
+-----| Practice 1, Exercise 8 |------
+NULL Seq created
+New sequence created!
+INVALID Seq!
+Sequence 0: (Length: 0) NULL
+  Bases: {'A': 0, 'T': 0, 'C': 0, 'G': 0}
+  Rev:   NULL
+  Comp:  NULL
+Sequence 1: (Length: 5) ACTGA
+  Bases: {'A': 2, 'T': 1, 'C': 1, 'G': 1}
+  Rev:   AGTCA
+  Comp:  TGACT
+Sequence 2: (Length: 0) ERROR
+  Bases: {'A': 0, 'T': 0, 'C': 0, 'G': 0}
+  Rev:   ERROR
+  Comp:  ERROR
+
+Process finished with exit code 0
+```
 
 ### Exercise 9: read_fasta() method
 

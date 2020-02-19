@@ -146,7 +146,7 @@ Sequence 3: ERROR
 
 ### Exercise 4: len() method
 
-The **len()** method should work with the three type of sequences. In case the sequence is Null or invalid, the length should be always 0. Implement this behaviour in the Seq Class
+The **len()** method should works with the **three types** of sequences. In case the sequence is **Null** or **invalid**, the length should be always **0**. Implement this behaviour in the Seq Class
 
 * **Filename**: P0/Ex4.py
 * **Desription**: Write a python program that creates three sequences: null, valid and invalid. Then it prints their lengths and sequences on the console. This is what we should see on the **console:**

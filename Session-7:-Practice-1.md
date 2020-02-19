@@ -14,6 +14,7 @@
 * [Exercises](#exercises)  
   * [Exercise 1: Creating the Seq1 module](#exercise-1-creating-the-seq1-module)  
   * [Exercise 2: Null sequences](#exercise-2-null-sequences)
+  * [Exercise 3: Null, valid and invalid sequences](#exercise-3-null-valid-and-invalid-sequences)  
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

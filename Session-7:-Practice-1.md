@@ -66,7 +66,7 @@ Sequence 1: (Length: 5) ACTGA
 Process finished with exit code 0
 ```
 
-The first you have to do is to **import** the **Seq Class** from the **Seq1 module**
+The first thing you have to do is to **import** the **Seq Class** from the **Seq1 module**
 
 ```python3
 from Seq1 import Seq

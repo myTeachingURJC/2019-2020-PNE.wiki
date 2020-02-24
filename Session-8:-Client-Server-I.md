@@ -279,6 +279,8 @@ All the exercises and experiments performed during this session should be stored
 
 ### Exercise 1
 
+* **Filename**: Session-08/IPs.py
+
 Let's play a little bit with the **IP address**. Try to find the IP address of your **mobile phone**. If you are connected to the URJC wifi you should have an IP
 
 How to find this information depends on your mobile phone. Usually on **Android phones** you will find it in **Settings/system/About the phone/state/IP address**
@@ -299,7 +301,9 @@ You should get the IP of your phone when you reach **home**. And also, take note
 
 ### Exercise 2
 
-Create a new text file: **EX-2.txt**. Fill in the time given by the **ping** command when executed from your LAB computer to different machines:
+* **Filename**: Session-08/Ex2.txt
+
+Create a new text file: **EX2.txt**. Fill in the time given by the **ping** command when executed from your LAB computer to different machines:
 
 | Destination IP |  Name (if known) | Time  |
 |----------------|------------------|-------|
@@ -316,6 +320,8 @@ Create a new text file: **EX-2.txt**. Fill in the time given by the **ping** com
 The first should be your own computer (ping to your IP address). The second is an IP address of a machine located in Fuenlabrada. The third is the google dns machine and the forth you mobile IP address. Complete the table for the other UTLS
 
 ### Exercise 3
+
+* **Filename**: Session-08/Ex3.py
 
 Write a python program for implementing a **chat application**. Your client will ask the user to **enter a message**. Then, it will create a socket, connect to the **Teacher's server**, send the message, close the socket and repeat the operation:
 
@@ -340,24 +346,28 @@ while True:
 
 ### Exercise 4
 
-In this exercise you should learn to launch the teacher's server from your computer. Write the server in the file server.py. Configure the IP address: it should the IP address of your computer. Run the server
+* **Filename**: Session-08/server.py
+
+In this exercise you should learn to launch the teacher's server from your computer. Write the server in the file server.py. **Configure** the **IP address**: it should be the IP address of your computer. **Run** the server
 
 Ask any of your mates to **connect** to the server, using the client developed in exercise 3. Once it is working, close the server, and connect your client to your mate's server, so that both of you have tested the server
 
+### Exercise 5
+
+Now run the server again. Configure your client of exercise 3 to connect to the your server, so that you are running both the client and the server. Check that it is working. Get familiar with it, because we will use it a lot :-)
+
+Congrats! Your are now ready to develop your own clients and server in your own computer!
 
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 5 checked!
-* [ ] Your working repo contains the **Session-06 Folder** with the following files:
-  * [ ] test-01.py
-  * [ ] seq-01.py
-  * [ ] test-color.py
-  * [ ] Ex1.py
-  * [ ] Ex2.py
+* [ ] You have all the items of the session 7 checked!
+* [ ] Your working repo contains the **Session-08 Folder** with the following files:
+  * [ ] IPs.txt
+  * [ ] Ex2.txt
   * [ ] Ex3.py
-  * [ ] Ex4.py
+  * [ ] server.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

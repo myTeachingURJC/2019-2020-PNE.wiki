@@ -11,7 +11,8 @@
 
 * [Introduction](#introduction)  
 * [Introduction to the client-server model](#introduction-to-client-server-model)  
-  * [IP address](#ip-address)  
+* [IP address](#ip-address)  
+  * [Ping: Testing the connectivity of a computer](#ping-testing-the-connectivity-of-a-computer)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

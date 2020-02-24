@@ -30,6 +30,8 @@ The goal of this practice is to **gain experience** running **servers** and **cl
 * TODO
 * Modulo client: funcion send. Make the module work with simple strings
 
+Change the server so that only the receive message is shown... (in a different color)
+
 ### Exercise 2
 
 * Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....

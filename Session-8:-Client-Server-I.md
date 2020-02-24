@@ -20,7 +20,6 @@
   * [Teacher's server](#teachers-server)  
   * [Sending mesages to the server from the command line](#sending-messages-to-the-server-from-the-command-line)
   * [Client 1: Creating the socket and sending a message to the sever](#client-1-creating-the-socket-and-sending-a-message-to-the-server)  
-* TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

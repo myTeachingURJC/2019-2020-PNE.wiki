@@ -338,7 +338,11 @@ while True:
   # -- Close the socket
 ```
 
+### Exercise 4
 
+In this exercise you should learn to launch the teacher's server from your computer. Write the server in the file server.py. Configure the IP address: it should the IP address of your computer. Run the server
+
+Ask any of your mates to **connect** to the server, using the client developed in exercise 3. Once it is working, close the server, and connect your client to your mate's server, so that both of you have tested the server
 
 
 ## END of the session

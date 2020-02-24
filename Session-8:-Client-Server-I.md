@@ -191,7 +191,7 @@ It will wait for the **clients to connect**. Once a client is connected, It will
 
 ### Sending messages to the server from the command line
 
-Once the Teacher's server is running, we will use the **commands printf** and **nc** for sending messages to it. Execute the following command from your LAB computer. Change the IP and Port according to the Teacher's specification:
+Once the **Teacher's server is running**, we will use the **commands printf** and **nc** for sending messages to it. Execute the following command from your LAB computer. Change the IP and Port according to the Teacher's specification:
 
 ```
 printf "Testing!!! :-)" | nc 192.168.124.179 8080

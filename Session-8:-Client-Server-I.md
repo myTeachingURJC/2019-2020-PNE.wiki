@@ -101,6 +101,13 @@ PING 212.128.240.50 (212.128.240.50) 56(84) bytes of data.
 64 bytes from 212.128.240.50: icmp_seq=4 ttl=253 time=2.62 ms
 ```
 
+## Ports
+
+As said before, there are **many apps** running inside a **computer**. We use the **IP** for identifying the **machine**, and the **Port** for the **application**
+
+In order to communicate with a remote app, we need the pair of values (IP, port). And the remote app also need that information from our local app: (IP, port)
+* There are some **standard ports** for some services. For example the **80 port** is reserved for **web servers**
+
 ## Exercises
 
 All the exercises and experiments performed during this session should be stored in the Session-08 folder

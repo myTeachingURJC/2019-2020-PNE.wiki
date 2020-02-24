@@ -25,7 +25,14 @@
 
 Now that we **master** the tools (pycharm, github) and we have recalled how to **program in python**, it is time to learn how to create our own applications capable of **communicating** between them. There are many concepts that we should learn in order to **fully understand** how the communications work
 
-In this session we will introduce all these concepts. *DON'T PANIC!** We will use them during all the course. Therefore, you will have time to learn them. What is important is that you practice. And do the exercises many times. The more you repeat the exercises, the more you will learn
+In this session we will **introduce** all these concepts. **DON'T PANIC!** We will use them during all the course. Therefore, you will have time to learn them. What is important is that you **practice**. And do the exercises many times. The more you repeat the exercises, the more you will learn
+
+## Introduction to client-server model
+
+* Introduction to the **client-server model**: request, response
+* Client and servers are applications inside a computer (and there are more apps in the same computer)
+* Client and servers can be in the same computer (we will do it for developing our clients and server from our computer, without having to use two different computers. Which is good, because you will be able to test your projects from your home)
+* Internet. How it works
 
 ## Exercises
 

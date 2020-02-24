@@ -17,6 +17,7 @@
 * [Ports](#ports)
 * [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)  
   * [Sockets](#sockets)  
+  * [Teacher's server](#teachers-server)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

@@ -10,6 +10,7 @@
 ## Contents
 
 * [Introduction](#introduction)  
+* [Introduction to the client-server model](#introduction-to-client-server-model)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

@@ -206,6 +206,42 @@ In the **Server's console**, you will see **your message**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/client-server-05.png)
 
+### Client-1: Creating the socket and sending a message to the server
+
+Let's write **our first client** for sending a message to the server. For creating a socket we will use the **system module socket**
+
+Create the **client.py** file with this code (inside the Session-08 folder)
+
+```python3
+import socket
+
+# SERVER IP, PORT
+# Write here the correct parameter for connecting to the
+# Teacher's server
+PORT = 8080
+IP = "192.168.124.179"
+
+
+# First, create the socket
+# We will always use this parameters: AF_INET y SOCK_STREAM
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# establish the connection to the Server (IP, PORT)
+s.connect((IP, PORT))
+
+# Send data. No strings can be send, only bytes
+# It necesary to encode the string into bytes
+s.send(str.encode("HELLO FROM THE CLIENT!!!"))
+
+# Closing the socket
+s.close()
+```
+
+When the **socket() constructor** is executed, a **new object** is stored in the **s variable**. It is our socket (it is an object)
+
+
+
+
 ## Exercises
 
 All the exercises and experiments performed during this session should be stored in the Session-08 folder

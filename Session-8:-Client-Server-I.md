@@ -74,11 +74,6 @@ ping 8.8.8.8
 
 You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes (Exercise 2)
 
-* **Activity 4**: Ping your own IP address. And write down the time
-* **Activity 5**: Ask one of your mates for their computer's IP address (in the lab). Ping the machine and write down the time
-* **Activity 6**: Ping your mobile phone!. Write down the time
-* Domain name: For getting the IP address of a machine we use its domain name
-
 ## Exercises
 
 All the exercises and experiments performed during this session should be stored in the Session-08 folder

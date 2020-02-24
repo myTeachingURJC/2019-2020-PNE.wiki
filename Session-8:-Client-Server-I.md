@@ -32,7 +32,7 @@ In this session we will **introduce** all these concepts. **DON'T PANIC!** We wi
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/client-server-01.png)
 
-The **model** we are using for communicating our apps is called **client-server**. In this model, there is one application, called the **server**, which purpose is to attend the **requests** of the** clients**. Usually there are many clients
+The **model** we are using for communicating our apps is called **client-server**. In this model, there is one application, called the **server**, which purpose is to attend the **requests** of the **clients**. Usually there are many clients
 
 The **client** is the app that **initiates the conversation**. It sends a messages **requesting** something to the server and the server response with another message, known as the **response message**
 

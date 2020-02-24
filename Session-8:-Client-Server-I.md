@@ -30,10 +30,19 @@ In this session we will **introduce** all these concepts. **DON'T PANIC!** We wi
 
 ## Introduction to client-server model
 
-* Introduction to the **client-server model**: request, response
-* Client and servers are applications inside a computer (and there are more apps in the same computer)
-* Client and servers can be in the same computer (we will do it for developing our clients and server from our computer, without having to use two different computers. Which is good, because you will be able to test your projects from your home)
-* Internet. How it works
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/client-server-01.png)
+
+The **model** we are using for communicating our apps is called **client-server**. In this model, there is one application, called the **server**, which purpose is to attend the **requests** of the** clients**. Usually there are many clients
+
+The **client** is the app that **initiates the conversation**. It sends a messages **requesting** something to the server and the server response with another message, known as the **response message**
+
+Let's identify a**ll the parts** that are needed for this communication to happen:
+
+* The client need to identify the computer where the server is running. It needs its **"address"** (IP Address)
+* This address is **not unique**. It depends on the network interface. You may have one, or two, and they may change. 
+* Inside the computer there are **many apps running** at the same time. You have to specify to which app you want to access. It is called the **port**
+* How can we send information to another app from our apps? We need and object to send the information. It is called a **socket**
+* The **client** and the **server** can be in the **same computer** (we sill do it for developing our clients and server from our computer, without having to use two different computers. This is good, because you will be able to test your projects from your home)
 
 ## Exercises
 

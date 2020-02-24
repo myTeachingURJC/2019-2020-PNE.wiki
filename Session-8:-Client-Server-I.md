@@ -11,6 +11,7 @@
 
 * [Introduction](#introduction)  
 * [Introduction to the client-server model](#introduction-to-client-server-model)  
+  * [IP address](#ip-address)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

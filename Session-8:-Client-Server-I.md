@@ -116,12 +116,19 @@ We will learn the **basic ideas** used for communicating a **client an a server*
 
 ### Sockets
 
-For communicating with a program that is running in another computer we used the **socket concept**. The mechanism is quite similar to the one used for managing **files**. When we open a **file** we get a **file descriptor**. This is an **object** that allows us to read and write information from/to the file. Once we are finished, we **close** the file descriptor.
+For communicating with a program that is running in another computer we used the **socket concept**. The mechanism is quite similar to the one used for managing **files**. When we open a **file** we get a **file descriptor**. This is an **object** that allows us to read and write information from/to the file. Once we are finished, we **close** the file descriptor
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/client-server-03.png)
 
 The idea behind the **sockets** is similar, but instead of opening a local file, it opens a "channel" for communicating with the remote program. The **socket is an object**, and as such, it has **properties** and **methods** for managing that channel
 
-(drawing)
+Each application that wants to communicate should do the following:
 
+* Create the socket 
+* Connect to an (IP, Port) remote pair
+* Write data to the socket for sending to the remote app
+* Read data from the socket for receiving the incoming messages
+* Close the socket when finished
 
 
 * Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to understand it yet

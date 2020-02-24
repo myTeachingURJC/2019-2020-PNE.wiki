@@ -23,7 +23,9 @@
 
 ## Introduction
 
-TODO
+Now that we **master** the tools (pycharm, github) and we have recalled how to **program in python**, it is time to learn how to create our own applications capable of **communicating** between them. There are many concepts that we should learn in order to **fully understand** how the communications work
+
+In this session we will introduce all these concepts. *DON'T PANIC!** We will use them during all the course. Therefore, you will have time to learn them. What is important is that you practice. And do the exercises many times. The more you repeat the exercises, the more you will learn
 
 ## Exercises
 

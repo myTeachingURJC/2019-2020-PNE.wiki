@@ -19,7 +19,7 @@
 
 ## Introduction
 
-The goal of this practice is to gain experience running servers and clients in the same computer. We will develop python programs that send messages and sequences to other servers
+The goal of this practice is to **gain experience** running **servers** and **clients** in the same computer. We will develop python programs that send messages and sequences to other servers
 
 ## Exercises
 
@@ -27,6 +27,20 @@ The goal of this practice is to gain experience running servers and clients in t
 
 * **Filename:** 
 * **Description**: 
+* TODO
+* Modulo client: funcion send. Make the module work with simple strings
+
+### Exercise 2
+
+* Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....
+
+### Exercise 3
+
+* Open all the genes and send them to the server
+
+### Exercise 4
+
+* Launch two servers. Open a gene. Read 20 bases. If the initial base is 'A' or 'T' is sent to the server 1, if the base is 'C' or 'G' it is sent to the other server
 
 ## END of the session
 

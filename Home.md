@@ -56,6 +56,8 @@
 * [Silvia Hernández Díez-Ochoa](https://github.com/Silviahdo)
 * [Nerea Ortín Asensio](https://github.com/nereaortin)
 * [Alvaro Torres de Miguel](https://github.com/elyoyas)
+* [Marta Rey](https://github.com/mreyp)
+* [Daniel Real Sánchez](https://github.com/DaniRS)
 * [](https://github.com/)
 
 

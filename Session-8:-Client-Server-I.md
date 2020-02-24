@@ -14,6 +14,7 @@
 * [IP address](#ip-address)  
   * [Ping: Testing the connectivity of a computer](#ping-testing-the-connectivity-of-a-computer)  
 * [URLS](#urls)  
+* [Ports](#ports)
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

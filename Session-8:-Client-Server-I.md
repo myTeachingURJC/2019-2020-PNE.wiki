@@ -16,6 +16,7 @@
 * [URLS](#urls)  
 * [Ports](#ports)
 * [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)  
+  * [Sockets](h#sockets)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

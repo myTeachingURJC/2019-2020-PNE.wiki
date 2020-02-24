@@ -8,7 +8,7 @@
   * Learn basic network concepts
   * Understand the IP addresses
   * Check the connectivity of Internet machines
-  * Understand how a simple client work
+  * Understand how a simple client works
 
 ## Contents
 

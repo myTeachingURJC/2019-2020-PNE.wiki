@@ -44,11 +44,62 @@ Let's identify a**ll the parts** that are needed for this communication to happe
 * How can we send information to another app from our apps? We need and object to send the information. It is called a **socket**
 * The **client** and the **server** can be in the **same computer** (we sill do it for developing our clients and server from our computer, without having to use two different computers. This is good, because you will be able to test your projects from your home)
 
+## IP Address
+
+* **IP address**: Numbers for identifying the network interfaces of a computer. IP examples: 216.58.201.174, 8.8.8.8
+
+All the **computers** connected to internet has a special number that **identify** that interface. It is know as the **IP address**. Your mobile phone have an IP address. Your computer at the LAB has an **IP address**
+
+
+
+* **Activity 1**: Find the **IP address** of your **mobile phone**. write it down in your mynotes.txt file
+* **Exercise 1**: Find the IP address of your mobile phone at home, or in other place different than the URJC university. Compare the two IPs. ¿Are they the same?
+* **Activity 2**: Let's find the IP of your computer in the lab. Open the **Terminal** and **execute** this command:
+
+```
+ifconfig
+```
+Along with many other information, you will find your **IP Address**. Write it down in your notes (we will need it later)
+
+## Hi! Are you alive?
+
+* **Ping!**: Explain the ping command
+* **Activity 3**: Let's ping the computer at this IP address: 8.8.8.8
+
+```ping 8.8.8.8```
+
+You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes
+
+* **Activity 4**: Ping your own IP address. And write down the time
+* **Activity 5**: Ask one of your mates for their computer's IP address (in the lab). Ping the machine and write down the time
+* **Activity 6**: Ping your mobile phone!. Write down the time
+* Domain name: For getting the IP address of a machine we use its domain name
+
 ## Exercises
+
+All the exercises and experiments performed during this session should be stored in the Session-08 folder
 
 TODO
 
 ### Exercise 1
+
+Let's play a little bit with the **IP address**. Try to find the IP address of your **mobile phone**. If you are connected to the URJC wifi, so you should haven an IP
+
+How to find this information depends on your mobile phone. Usually on **Android phones** you will find it in **Settings/system/About the phone/state/IP address**
+
+Get the **IP address** of your **computer** at the LAB
+
+Open a new file (IPs.txt) and complete the following information:
+
+|Machine | Interface   | Date        |  Place             |   IP            |
+|--------|-------------|-------------|--------------------|-----------------|
+|mobile  | Wifi        | 2020-Feb-24 | Fuenlabrada office | 10.1.128.39     |
+|laptop  | Wire        |2020-Feb-24  | Fuenlabrada office | 192.168.124.179 |
+|.....   | .....       | .....       | ..........         | ..............  |
+
+The first column is for your computer in the lab and/or your mobile. The second is the type of interface. Wifi or wire. The third is the date. The fourth is the place: home/Alcorcon Lab and the last one is the IP address.
+
+You should get the IP of your phone when you reach **home**. And also, take note of your mobile IP when you reach the LAB tomorrow. Write down all the IPs in the table
 
 
 ### Exercise 2

@@ -274,13 +274,11 @@ s.close()
 
 ## Exercises
 
-All the exercises and experiments performed during this session should be stored in the Session-08 folder
-
-TODO
+All the exercises and experiments performed during this session should be stored in the **Session-08 folder**
 
 ### Exercise 1
 
-Let's play a little bit with the **IP address**. Try to find the IP address of your **mobile phone**. If you are connected to the URJC wifi, so you should haven an IP
+Let's play a little bit with the **IP address**. Try to find the IP address of your **mobile phone**. If you are connected to the URJC wifi you should have an IP
 
 How to find this information depends on your mobile phone. Usually on **Android phones** you will find it in **Settings/system/About the phone/state/IP address**
 
@@ -288,16 +286,15 @@ Get the **IP address** of your **computer** at the LAB
 
 Open a new file (IPs.txt) and complete the following information:
 
-|Machine | Interface   | Date        |  Place             |   IP            |
-|--------|-------------|-------------|--------------------|-----------------|
-|mobile  | Wifi        | 2020-Feb-24 | Fuenlabrada office | 10.1.128.39     |
-|laptop  | Wire        |2020-Feb-24  | Fuenlabrada office | 192.168.124.179 |
-|.....   | .....       | .....       | ..........         | ..............  |
+|Machine      | Interface   | Date        |  Place             |   IP            |
+|-------------|-------------|-------------|--------------------|-----------------|
+|mobile       | Wifi        |             |                    |                 |
+|Lab computer | Wire        |             |                    |                 |
+|.....        | .....       | .....       | ..........         | ..............  |
 
 The first column is for your computer in the lab and/or your mobile. The second is the type of interface. Wifi or wire. The third is the date. The fourth is the place: home/Alcorcon Lab and the last one is the IP address.
 
 You should get the IP of your phone when you reach **home**. And also, take note of your mobile IP when you reach the LAB tomorrow. Write down all the IPs in the table
-
 
 ### Exercise 2
 
@@ -316,6 +313,10 @@ Create a new text file: **EX-2.txt**. Fill in the time given by the **ping** com
 
 
 The first should be your own computer (ping to your IP address). The second is an IP address of a machine located in Fuenlabrada. The third is the google dns machine and the forth you mobile IP address. Complete the table for the other UTLS
+
+### Exercise 3
+
+Write a python program for implementing a chat application. Your client will ask the user to enter a message. Then, it will create a socket, connect to the server, send the message, close the socket and repeat the operation
 
 
 ## END of the session

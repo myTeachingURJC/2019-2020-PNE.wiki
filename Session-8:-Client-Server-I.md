@@ -11,10 +11,10 @@
 
 * [Introduction](#introduction)  
 * [Introduction to the client-server model](#introduction-to-client-server-model)  
-* [IP address](#ip-address)  
+  * [IP address](#ip-address)  
   * [Ping: Testing the connectivity of a computer](#ping-testing-the-connectivity-of-a-computer)  
-* [URLS](#urls)  
-* [Ports](#ports)
+  * [URLS](#urls)  
+  * [Ports](#ports)
 * [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)  
   * [Sockets](#sockets)  
   * [Teacher's server](#teachers-server)  
@@ -51,7 +51,7 @@ Let's identify a**ll the parts** that are needed for this communication to happe
 * How can we send information to another app from our apps? We need and object to send the information. It is called a **socket**
 * The **client** and the **server** can be in the **same computer** (we sill do it for developing our clients and server from our computer, without having to use two different computers. This is good, because you will be able to test your projects from your home)
 
-## IP Address
+### IP Address
 
 * **IP address**: Numbers for identifying the network interfaces of a computer. IP examples: 216.58.201.174, 8.8.8.8
 
@@ -79,7 +79,7 @@ ping 8.8.8.8
 
 You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes (Exercise 2)
 
-## URLS
+### URLS
 
 IP address are difficult to remember for humans. We prefer to use characters and names. That's why we use the URLs. There are special servers in the internet, called **DNS** servers (Domain Name system). They give you the IP address of the machines associated to its name.
 
@@ -105,7 +105,7 @@ PING 212.128.240.50 (212.128.240.50) 56(84) bytes of data.
 64 bytes from 212.128.240.50: icmp_seq=4 ttl=253 time=2.62 ms
 ```
 
-## Ports
+### Ports
 
 As said before, there are **many apps** running inside a **computer**. We use the **IP** for identifying the **machine**, and the **Port** for the **application**
 

@@ -40,7 +40,7 @@ These are all the normal **methods** that should be implemented in the **Seq Cla
 | **count**   | None | A dicctionary | Calculate the number of all the bases in the sequence. A dicctionary with the results is returned. The keys are the bases and the values their number |
 | **reverse** | None | String | Return the reverse sequence  |
 | **complement** | None | String | Return the complement sequence |
-| **read_fasta**(filename) | filename: string |  String | Open a DNA file in FASTA format and return the sequence as a string (It should only contains the characters 'A', 'T', 'G' or 'C |
+| **read_fasta**(filename) | filename: string |  String | Open a DNA file in FASTA format and stored it inside the object |
 
 In addition, the **Class Seq** will have the **special method**s that we already know: **\_\_init\_\_()** for initializing the object and **\_\_str\_\_()** for printing the object as a sequence
 

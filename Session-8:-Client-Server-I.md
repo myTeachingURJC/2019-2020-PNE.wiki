@@ -50,16 +50,15 @@ Let's identify a**ll the parts** that are needed for this communication to happe
 
 All the **computers** connected to internet has a special number that **identify** that interface. It is know as the **IP address**. Your mobile phone have an IP address. Your computer at the LAB has an **IP address**
 
+For getting the **IP address** of your **Linux machine** in the **LAB** follow the next steps:
 
+1. Open a terminal
+2. Write the following command:
+```ifconfig```
+3. Locate your IP address
+4. Write it down (You will need it for Exercise 1)
 
-* **Activity 1**: Find the **IP address** of your **mobile phone**. write it down in your mynotes.txt file
-* **Exercise 1**: Find the IP address of your mobile phone at home, or in other place different than the URJC university. Compare the two IPs. ¿Are they the same?
-* **Activity 2**: Let's find the IP of your computer in the lab. Open the **Terminal** and **execute** this command:
-
-```
-ifconfig
-```
-Along with many other information, you will find your **IP Address**. Write it down in your notes (we will need it later)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/client-server-02.png)
 
 ## Hi! Are you alive?
 

@@ -74,6 +74,18 @@ ping 8.8.8.8
 
 You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes (Exercise 2)
 
+## URLS
+
+IP address are difficult to remember for humans. We prefer to use characters and names. That's why we use the URLs. There are special servers in the internet, called **DNS** servers (Domain Name system)
+
+* **Activity 7**: Ping the the www.google.com (URL)
+
+```ping www.google.com```
+
+Notice that it returns also its IP address. Try to ping directly to that IP
+
+* **Activity 8**: Repeat the activity with another domain name (for example github.com, www.urjc.es....)
+
 ## Exercises
 
 All the exercises and experiments performed during this session should be stored in the Session-08 folder

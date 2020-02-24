@@ -18,6 +18,7 @@
 * [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)  
   * [Sockets](#sockets)  
   * [Teacher's server](#teachers-server)  
+  * [Sending mesages to the server from the command line](#sending-messages-to-the-server-from-the-command-line)
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

@@ -108,6 +108,17 @@ You should get the IP of your phone when you reach **home**. And also, take note
 
 ### Exercise 2
 
+Create a new text file: EX-2.txt. Fill in the time given by the ping command when executed from your LAB computer to different machines:
+
+| Destination IP |  Name (if known) | Time  |
+|----------------|------------------|-------|
+| 192.168.124.179  | Self            | 0.020 ms, 0.017 ms |
+|  212.128.255.129 | f-l3208-pc01    | 0.210 ms, 0.173 ms, 0.366 ms |
+| 8.8.8.8          | Google          | 3.73 ms, 3.68 ms, 3.92 ms    |
+| 10.1.128.39      | Mobile          | 3.10, 2.66, 4.14... |
+
+The first should be your own computer (ping to your IP address). The second is an IP address of a machine located in Fuenlabrada. The third is the google dns machine and the forth you mobile IP address
+
 
 ## END of the session
 

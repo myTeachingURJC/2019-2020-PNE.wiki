@@ -5,7 +5,10 @@
 * **Time**: 2h
 * **Date**: Tuesday, Feb-25th-2020
 * **Goals**:
-  * TODO
+  * Learn basic network concepts
+  * Understand the IP addresses
+  * Check the connectivity of Internet machines
+  * Understand how a simple client work
 
 ## Contents
 

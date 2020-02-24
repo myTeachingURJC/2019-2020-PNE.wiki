@@ -108,7 +108,7 @@ You should get the IP of your phone when you reach **home**. And also, take note
 
 ### Exercise 2
 
-Create a new text file: EX-2.txt. Fill in the time given by the ping command when executed from your LAB computer to different machines:
+Create a new text file: **EX-2.txt**. Fill in the time given by the **ping** command when executed from your LAB computer to different machines:
 
 | Destination IP |  Name (if known) | Time  |
 |----------------|------------------|-------|

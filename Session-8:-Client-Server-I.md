@@ -77,15 +77,29 @@ You **stop** it by pressing **ctr-C**. The ping command also informs you about t
 
 ## URLS
 
-IP address are difficult to remember for humans. We prefer to use characters and names. That's why we use the URLs. There are special servers in the internet, called **DNS** servers (Domain Name system)
+IP address are difficult to remember for humans. We prefer to use characters and names. That's why we use the URLs. There are special servers in the internet, called **DNS** servers (Domain Name system). They give you the IP address of the machines associated to its name.
 
-* **Activity 7**: Ping the the www.google.com (URL)
+For example, when we connect to the www.urjc.es, that service is running in a machine which have an IP address. The DNS server give it to use. We can obtain the IPs with the ping command:
 
-```ping www.google.com```
+```
+ping www.urjc.es
+PING www.urjc.es (212.128.240.50) 56(84) bytes of data.
+64 bytes from www.urjc.es (212.128.240.50): icmp_seq=1 ttl=253 time=2.14 ms
+64 bytes from www.urjc.es (212.128.240.50): icmp_seq=2 ttl=253 time=2.15 ms
+64 bytes from www.urjc.es (212.128.240.50): icmp_seq=3 ttl=253 time=2.12 ms
+...
+```
 
-Notice that it returns also its IP address. Try to ping directly to that IP
+The ping command returns its IP address: 212.128.240.50. We can ping it directly:
 
-* **Activity 8**: Repeat the activity with another domain name (for example github.com, www.urjc.es....)
+```
+$ ping 212.128.240.50
+PING 212.128.240.50 (212.128.240.50) 56(84) bytes of data.
+64 bytes from 212.128.240.50: icmp_seq=1 ttl=253 time=2.71 ms
+64 bytes from 212.128.240.50: icmp_seq=2 ttl=253 time=2.16 ms
+64 bytes from 212.128.240.50: icmp_seq=3 ttl=253 time=2.17 ms
+64 bytes from 212.128.240.50: icmp_seq=4 ttl=253 time=2.62 ms
+```
 
 ## Exercises
 
@@ -120,12 +134,17 @@ Create a new text file: **EX-2.txt**. Fill in the time given by the **ping** com
 
 | Destination IP |  Name (if known) | Time  |
 |----------------|------------------|-------|
-| 192.168.124.179  | Self            | 0.020 ms, 0.017 ms |
-|  212.128.255.129 | f-l3208-pc01    | 0.210 ms, 0.173 ms, 0.366 ms |
-| 8.8.8.8          | Google          | 3.73 ms, 3.68 ms, 3.92 ms    |
-| 10.1.128.39      | Mobile          | 3.10, 2.66, 4.14... |
+| 192.168.124.179  | Self            | 0.020 ms, 0.017 ms... |
+|  212.128.255.129 | f-l3208-pc01    |  |
+| 8.8.8.8          | Google          |   |
+| 10.1.128.39      | Mobile          | |
+|                  | www.urjc.es     |  |
+|                  | github.com      |  |
+|                  | wikipedia.org   |  |
+|                  | newdomain.com.au |  |
 
-The first should be your own computer (ping to your IP address). The second is an IP address of a machine located in Fuenlabrada. The third is the google dns machine and the forth you mobile IP address
+
+The first should be your own computer (ping to your IP address). The second is an IP address of a machine located in Fuenlabrada. The third is the google dns machine and the forth you mobile IP address. Complete the table for the other UTLS
 
 
 ## END of the session

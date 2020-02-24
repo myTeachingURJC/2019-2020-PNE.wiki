@@ -125,11 +125,11 @@ The idea behind the **sockets** is similar, but instead of opening a local file,
 
 Each application that wants to communicate should do the following:
 
-* Create the socket 
-* Connect to an (IP, Port) remote pair
-* Write data to the socket for sending to the remote app
-* Read data from the socket for receiving the incoming messages
-* Close the socket when finished
+* **Create** the socket 
+* **Connect** to an (IP, Port) remote pair
+* **Write** data to the socket for sending to the remote app
+* **Read** data from the socket for receiving the incoming messages
+* **Close** the socket when finished
 
 
 * Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to understand it yet

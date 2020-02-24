@@ -61,14 +61,17 @@ For getting the **IP address** of your **Linux machine** in the **LAB** follow t
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/client-server-02.png)
 
-## Hi! Are you alive?
+### Ping: testing the connectivity of a computer
 
-* **Ping!**: Explain the ping command
-* **Activity 3**: Let's ping the computer at this IP address: 8.8.8.8
+Once you know the **IP address** of one device, you can test if it is **connected to internet or not** using the **ping command**. This command sends a **small message** to that computer and tells you if an answer has been detected
 
-```ping 8.8.8.8```
+Open a terminal and try to detect if the machine with the IP Address 8.8.8.8 is connected:
 
-You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes
+```
+ping 8.8.8.8
+```
+
+You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes (Exercise 2)
 
 * **Activity 4**: Ping your own IP address. And write down the time
 * **Activity 5**: Ask one of your mates for their computer's IP address (in the lab). Ping the machine and write down the time

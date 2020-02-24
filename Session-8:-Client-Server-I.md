@@ -114,6 +114,69 @@ In order to communicate with a remote app, we need the pair of values (IP, port)
 
 We will learn the **basic ideas** used for communicating a **client an a server** thought internet
 
+### Sockets
+
+For communicating with a program that is running in another computer we used the **socket concept**. The mechanism is quite similar to the one used for managing **files**. When we open a **file** we get a **file descriptor**. This is an **object** that allows us to read and write information from/to the file. Once we are finished, we **close** the file descriptor.
+
+The idea behind the **sockets** is similar, but instead of opening a local file, it opens a "channel" for communicating with the remote program. The **socket is an object**, and as such, it has **properties** and **methods** for managing that channel
+
+(drawing)
+
+
+
+* Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to understand it yet
+
+```python
+import socket
+
+# Configure the Server's IP and PORT
+PORT = 8081
+IP = "192.168.1.36"
+MAX_OPEN_REQUESTS = 5
+
+# Counting the number of connections
+number_con = 0
+
+# create an INET, STREAMing socket
+serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+try:
+    serversocket.bind((IP, PORT))
+    # become a server socket
+    # MAX_OPEN_REQUESTS connect requests before refusing outside connections
+    serversocket.listen(MAX_OPEN_REQUESTS)
+
+    while True:
+        # accept connections from outside
+        print("Waiting for connections at {}, {} ".format(IP, PORT))
+        (clientsocket, address) = serversocket.accept()
+
+        # Another connection!e
+        number_con += 1
+
+        # Print the conection number
+        print("CONNECTION: {}. From the IP: {}".format(number_con, address))
+
+        # Read the message from the client, if any
+        msg = clientsocket.recv(2048).decode("utf-8")
+        print("Message from client: {}".format(msg))
+
+        # Send the messag
+        message = "Hello from the teacher's server"
+        send_bytes = str.encode(message)
+        # We must write bytes, not a string
+        clientsocket.send(send_bytes)
+        clientsocket.close()
+
+except socket.error:
+    print("Problems using port {}. Do you have permission?".format(PORT))
+
+except KeyboardInterrupt:
+    print("Server stopped by the user")
+    serversocket.close()
+```
+
+It will wait for the **clients to connect**. Once a client is connected, It will print the message given by the client (if any) and response with a greeting message
+
 ## Exercises
 
 All the exercises and experiments performed during this session should be stored in the Session-08 folder

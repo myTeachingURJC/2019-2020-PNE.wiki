@@ -316,7 +316,22 @@ The first should be your own computer (ping to your IP address). The second is a
 
 ### Exercise 3
 
-Write a python program for implementing a chat application. Your client will ask the user to enter a message. Then, it will create a socket, connect to the server, send the message, close the socket and repeat the operation
+Write a python program for implementing a **chat application**. Your client will ask the user to **enter a message**. Then, it will create a socket, connect to the server, send the message, close the socket and repeat the operation:
+
+```python3
+while True:
+  # -- Ask the user for the message
+
+  # -- Create the socket 
+
+  # -- Establish the connection to the Server
+
+  # -- Send the user message
+
+  # -- Close the socket
+```
+
+
 
 
 ## END of the session

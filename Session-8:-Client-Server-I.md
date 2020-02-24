@@ -238,9 +238,9 @@ s.send(str.encode("HELLO FROM THE CLIENT!!!"))
 s.close()
 ```
 
-When the **socket() constructor** is executed, a **new object** is stored in the **s variable**. It is our socket (it is an object)
+When the **socket() constructor** is executed, a **new object** is stored in the **s variable**. It is our socket (it is an object). As this is an object, it has certain method that we will use. The **connect()** method is used for configuring the **IP** and **PORT** of the **remote application**. The method **send()** is used for **sending messages** to the remote app. And finally, the close() method is for closing the connection
 
-
+**Notice** that the what is send to the app are **raw bytes**. That is the reason why we should **encode** our **text messages:** we need to convert the strings into raw bytes
 
 
 ## Exercises

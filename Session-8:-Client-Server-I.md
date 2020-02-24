@@ -109,6 +109,10 @@ As said before, there are **many apps** running inside a **computer**. We use th
 In order to communicate with a remote app, we need the pair of values (IP, port). And the remote app also need that information from our local app: (IP, port)
 * There are some **standard ports** for some services. For example the **80 port** is reserved for **web servers**
 
+## Introduction to the programming of clients
+
+We will learn the **basic ideas** used for communicating a **client an a server** thought internet
+
 ## Exercises
 
 All the exercises and experiments performed during this session should be stored in the Session-08 folder

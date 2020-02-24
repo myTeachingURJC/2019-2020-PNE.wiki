@@ -131,8 +131,11 @@ Each application that wants to communicate should do the following:
 * **Read** data from the socket for receiving the incoming messages
 * **Close** the socket when finished
 
+### Teacher's server
 
-* Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to understand it yet
+For programming our **first client** we need a server for connecting to. This is the purpose of the **Teacher's server**. It will be running on the *Teacher's computers** for letting you test your clients. Once you learn, you can launch the Teacher's server in your own computer
+
+* This is the **code** of the **Teacher's server**. Do not worry about this code. You do not have to understand it yet
 
 ```python
 import socket

@@ -137,6 +137,28 @@ Each application that wants to communicate should do the following:
 * **Read** data from the socket for receiving the incoming messages
 * **Close** the socket when finished
 
+### The nc tool
+
+For testing the communication between computers in Linux we have the **nc command** (netcat). It allow us to test our clients and servers. Let's do some experiments:
+
+* In the Teacher's computer the following command is ran:
+
+```
+nc -l p 8000
+```
+It means that nc is working as a server, "listening" to the connection from other computers. It is located on port 8000
+
+From any other machine in the lab you can **connect to server** with the command:
+
+```
+nc "Teacher's IP" 8000
+```
+You should substitute the "Teacher's IP" by the real teacher's IP
+
+The nc command only allows the connection of 1 client to the server. So that once a connection has been established with a client, other clients cannot connect (they should wait until the former connection is finished)
+
+* **Experiment**: Work in pairs. Establish connection between server and clients
+
 ### Teacher's server
 
 For programming our **first client** we need a server for connecting to. This is the purpose of the **Teacher's server**. It will be running on the *Teacher's computers** for letting you test your clients. Once you learn, you can launch the Teacher's server in your own computer

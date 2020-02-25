@@ -234,7 +234,9 @@ In the **Server's console**, you will see **your message**:
 
 ### Client-1: Creating the socket and sending a message to the server
 
-Let's write **our first client** for sending a message to the server. For creating a socket we will use the **system module socket**
+Let's learn how to **send messages** from our **python programs**. We will **assume** that there is already a **server running** and we will connect to it and send them messages
+
+For doing that, we need **sockets**. For creating a socket we will use the **system module socket**
 
 Create the **client.py** file with this code (inside the Session-08 folder)
 

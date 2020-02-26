@@ -21,7 +21,6 @@
   * [Exercise 5: Sending a gene to the server](#exercise-5-sending-a-gene-to-the-server)  
   * [Exercise 6: Sending fragments of a gene to the server](#exercise-6-sending-fragments-of-a-gene-to-the-server)  
   * [Exercise 7: Sending fragments to two different servers](#exercise-7-sending-fragments-to-two-different-servers)  
-* TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

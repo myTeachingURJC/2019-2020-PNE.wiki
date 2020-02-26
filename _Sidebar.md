@@ -13,9 +13,9 @@
 [S6: OOP-1](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-6:-Object-Oriented-Programming)  
 [S7: OOP-2](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-7:-Practice-1)  
 
-### Practice 2
+### P2: Client0 Module
 [S8: Client-Server-1](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-8:-Client-Server-I)  
-[S9: Client-Server-2]  
+[S9: Client-Server-2](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-9:-Practice-2)  
 
 ### Practice 3
 [S10: Client-server-3]  

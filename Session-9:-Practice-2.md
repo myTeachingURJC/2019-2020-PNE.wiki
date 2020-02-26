@@ -119,9 +119,71 @@ Process finished with exit code 0
 ```
 No real connection has been established yet. It just prints the IP and port of the Client object
 
-### Exercise 3
+### Exercise 3: talk()
+
+Implement the **talk()*** method in the **Client Class**. It should **send** a message to the server and return the **response**
+
+This is the implementation. Make sure you understand the details
+
+```python3
+# -- Create the socket
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# establish the connection to the Server (IP, PORT)
+s.connect((self.ip, self.port))
+
+# Send data.
+s.send(str.encode(msg))
+
+# Receive data
+response = s.recv(2048).decode("utf-8")
+
+# Close the socket
+s.close()
+
+# Return the response
+return response
+```
+
+* **Filename:** P2/EX3.py
+* **Description**: Testing the talk() method. The client should send a message to the server and print the response from the server
+
+After the client object is created, this example will send a message a print the response message:
+
+```python
+...
+# -- Send a message to the server
+print("Sending a message to the server...")
+response = c.talk("Testing!!!")
+print(f"Response: {response}")
+...
+```
+
+First you should **launch the Teacher's server** of **Session-08** (server.py). Then execute the EX3.py program. This is what you see on the **client console**:
+
+```
+-----| Practice 2, Exercise 3 |------
+Connection to SERVER at 192.168.1.45, PORT: 8080
+Sending a message to the server...
+Response: 
+
+Hello from the teacher's server
 
 
+
+Process finished with exit code 0
+```
+
+And if you have a look a the Server's console, this is what you should see:
+
+```
+Waiting for connections at 192.168.1.45, 8080 
+CONNECTION: 1. From the IP: ('192.168.1.45', 40652)
+Message from client: Testing!!!
+Waiting for connections at 192.168.1.45, 8080 
+```
+
+Make sure you **configure** the **server** with YOUR **IP** and that the client uses **the same IP and PORT** than the server
 
 ### Exercise x
 

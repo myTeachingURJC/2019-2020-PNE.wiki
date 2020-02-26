@@ -259,7 +259,43 @@ Check on the **Server's console** that all the fragments has been received:
 
 ### Exercise 7: Sending fragments to two different servers
 
-* Launch two servers. Open a gene. Read 20 bases. If the initial base is 'A' or 'T' is sent to the server 1, if the base is 'C' or 'G' it is sent to the other server
+Copy the **server.py** program from folder Session-08 to the the** P2 folder** as files **server1.py** and **server2.py**. Change the Server's port so that **server1** is on port **8080** and **server2** on port **8081**
+
+Execute the two servers
+
+* **Filename:** P2/EX7.py
+* **Description**: Write a python program that takes **10 fragments** of **10 bases** each from the **FRAT1 gene** and sends them to two servers. The odd segments (1,3,5,7 and 9) should be sent to server 1, and the even segments (2,4,6,8 and 10) to server 2. The client should print on the console all the fragments
+
+This is what you should see on the **Client's console**:
+
+```
+-----| Practice 2, Exercise 7 |------
+Connection to SERVER at 192.168.1.45, PORT: 8080
+Connection to SERVER at 192.168.1.45, PORT: 8081
+NULL Seq created
+Gene FRAT1: ACCTCCTCTCCAGCAATGCCAACCCCAGTCCAGGCCCCCATCCGCCCAGGATCTCGATCAAAAAACATTAATCTGT...
+Fragment 1: ACCTCCTCTC
+Fragment 2: CAGCAATGCC
+Fragment 3: AACCCCAGTC
+Fragment 4: CAGGCCCCCA
+Fragment 5: TCCGCCCAGG
+Fragment 6: ATCTCGATCA
+Fragment 7: AAAAACATTA
+Fragment 8: ATCTGTGGCC
+Fragment 9: TTTCTTTGCC
+Fragment 10: ATTTCCAACT
+
+Process finished with exit code 0
+```
+
+**Server1's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-07.png)
+
+**Server2's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-8.png)
+
 
 ## END of the session
 

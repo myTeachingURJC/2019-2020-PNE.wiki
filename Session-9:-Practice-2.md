@@ -29,8 +29,11 @@ For making it easier to send the messages, we will develop the **class Client** 
 | **talk(msg)**   | msg: String to send to the server | The response message from the server | It creates a new socket, connects to the server, sends the message, receive the response message from the server and closes the socket |
 | **debug_talk(msg)** | msg: String to send to the server | The response message from the server | It works the same than the talk method, but it prints on the console both the message sent to the server and the response received, in different colors |
 
+As always, this class will be created step by step in the exercises. The process is guided
 
 ## Exercises
+
+We will implement the **Client Class** and develop some example programs to test it against the server
 
 ### Exercise 1
 

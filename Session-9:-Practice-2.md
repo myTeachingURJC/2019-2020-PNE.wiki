@@ -218,6 +218,7 @@ The **Client Class** is now ready. Let's use it for sending gene sequences to th
 
 * **Filename:** P2/EX5.py
 * **Description**: Write a python program that sends the U5 gene from the file to the Teacher's server. It should initially send the message: "Sending the U5 Gene to the server..." and then the Gene itself
+* **Considerations**: Given an object of type Seq, s, you can obtain its sequence as a string just by calling str(s)
 
 This is what you should see on the **Client's console**:
 
@@ -229,12 +230,30 @@ These are the **messages** received on the **server**:
 
 Congrats! You've been able to transfer your first gene from one computer to another over the internet!
 
-### Exercise y
+### Exercise 6: Sending fragments of a gene to the server
 
-* Open all the genes and send them to the server
-* Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....
+* **Filename:** P2/EX6.py
+* **Description**: Write a python program that takes **5 fragments** of **10 bases** each from the **FRAT1 gene** and sends them to the server. Use the talk method. Print the fragments on the Client console for checking 
 
-### Exercise z
+This is what you should see on the **client's console**:
+
+```
+-----| Practice 2, Exercise 6 |------
+Connection to SERVER at 192.168.1.45, PORT: 8080
+NULL Seq created
+Gene FRAT1: ACCTCCTCTCCAGCAATGCCAACCCCAGTCCAGGCCCCCATCCGCCCAGGATCTCGATCAAAAAACA...
+Fragment 1: ACCTCCTCTC
+Fragment 2: CAGCAATGCC
+Fragment 3: AACCCCAGTC
+Fragment 4: CAGGCCCCCA
+Fragment 5: TCCGCCCAGG
+
+Process finished with exit code 0
+```
+
+Check on the Server's console that all the fragments has been received:
+
+### Exercise 7: Sendings fragments to two different servers
 
 * Launch two servers. Open a gene. Read 20 bases. If the initial base is 'A' or 'T' is sent to the server 1, if the base is 'C' or 'G' it is sent to the other server
 

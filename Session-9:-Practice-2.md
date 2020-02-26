@@ -43,12 +43,44 @@ We will implement the **Client Class** and develop some example programs to test
 
 ### Exercise 1
 
-* **Filename:** 
-* **Description**: 
-* TODO
-* Modulo client: funcion send. Make the module work with simple strings
+Let's start writing the **Client Class**. Create the file **P2/Client0.py**. Implement the \_\_init\_\_() and the **ping()** methods. Do not forget to **mark** the **P2 folder** as **Sources Root**
 
-Change the server so that only the receive message is shown... (in a different color)
+* **Filename:** P2/Client0.py
+* **Description**: Class for sending messages easily to the server
+
+Create the **EX1.py** File for testing the Client Class. It just creates a client object, calls the ping() method and prints the configured IP and PORT. It should be like this:
+
+```python
+from Client0 import Client
+
+PRACTICE = 2
+EXERCISE = 1
+
+print(f"-----| Practice {PRACTICE}, Exercise {EXERCISE} |------")
+
+# -- Parameters of the server to talk to
+IP = "192.168.1.45"
+PORT = 8080
+
+# -- Create a client object
+c = Client(IP, PORT)
+
+# -- Test the ping method
+c.ping()
+
+# -- Print the IP and PORTs
+print(f"IP: {c.ip}, {c.port}")
+```
+
+When **executed**, this is what you should see (but with different values of the IP and PORT):
+
+```
+-----| Practice 2, Exercise 1 |------
+OK!
+IP: 192.168.1.45, 8080
+
+Process finished with exit code 0
+```
 
 ### Exercise 2
 

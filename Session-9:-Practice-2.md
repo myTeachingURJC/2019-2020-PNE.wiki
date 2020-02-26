@@ -17,6 +17,7 @@
   * [Exercise 1: ping()](#exercise-1-ping)
   * [Exercise 2: \_\_str\_\_()](#exercise-2-__str__)  
   * [Exercise 3: talk()](#exercise-3-talk)  
+  * [Exercise 4: debug_talk()]()
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
@@ -185,6 +186,8 @@ Waiting for connections at 192.168.1.45, 8080
 ```
 
 Make sure you **configure** the **server** with YOUR **IP** and that the client uses **the same IP and PORT** than the server
+
+### Exercise 4: debug_talk()
 
 ### Exercise x
 

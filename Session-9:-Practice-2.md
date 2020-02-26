@@ -227,7 +227,7 @@ These are the **messages** received on the **server**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-05.png)
 
-
+Congrats! You've been able to transfer your first gene from one computer to another over the internet!
 
 ### Exercise y
 

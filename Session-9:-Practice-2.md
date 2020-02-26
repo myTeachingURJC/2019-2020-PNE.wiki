@@ -252,7 +252,7 @@ Fragment 5: TCCGCCCAGG
 Process finished with exit code 0
 ```
 
-Check on the Server's console that all the fragments has been received:
+Check on the **Server's console** that all the fragments has been received:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-06.png)
 

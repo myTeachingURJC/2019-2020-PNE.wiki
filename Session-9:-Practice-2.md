@@ -256,7 +256,7 @@ Check on the **Server's console** that all the fragments has been received:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-06.png)
 
-### Exercise 7: Sendings fragments to two different servers
+### Exercise 7: Sending fragments to two different servers
 
 * Launch two servers. Open a gene. Read 20 bases. If the initial base is 'A' or 'T' is sent to the server 1, if the base is 'C' or 'G' it is sent to the other server
 

@@ -209,6 +209,7 @@ You should also see the messages on the **Server's console**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-03.png)
 
+Notice that the Teacher's server always response with the same message
 
 ### Exercise x
 

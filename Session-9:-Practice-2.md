@@ -119,16 +119,19 @@ Process finished with exit code 0
 ```
 No real connection has been established yet. It just prints the IP and port of the Client object
 
+### Exercise 3
 
-### Exercise 2
+
+
+### Exercise x
 
 * Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....
 
-### Exercise 3
+### Exercise y
 
 * Open all the genes and send them to the server
 
-### Exercise 4
+### Exercise z
 
 * Launch two servers. Open a gene. Read 20 bases. If the initial base is 'A' or 'T' is sent to the server 1, if the base is 'C' or 'G' it is sent to the other server
 

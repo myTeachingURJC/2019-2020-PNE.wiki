@@ -54,9 +54,9 @@ Let's start writing the **Client Class**. Create the file **P2/Client0.py**. Imp
 * **Filename:** P2/Client0.py
 * **Description**: Class for sending messages easily to the server
 
-Create the **EX1.py** File for testing the Client Class. It just creates a client object, calls the ping() method and prints the configured IP and PORT.
+Create the **Ex1.py** File for testing the Client Class. It just creates a client object, calls the ping() method and prints the configured IP and PORT.
 
-* **Filename:** P2/EX1.py
+* **Filename:** P2/Ex1.py
 * **Description**: Preliminary test of the Client Class
 
 The code should looks like this:
@@ -102,7 +102,7 @@ Implement the **\_\_str\_\_()** method. It should return the string:
 ```
 Where the {ip} and {port} are the server's ip and port respectivelly
 
-* **Filename:** P2/EX2.py
+* **Filename:** P2/Ex2.py
 * **Description**: Testing the Printing of a Client object
 
 After the **client object** is created, you should print it:
@@ -150,7 +150,7 @@ s.close()
 return response
 ```
 
-* **Filename:** P2/EX3.py
+* **Filename:** P2/Ex3.py
 * **Description**: Testing the talk() method. The client should send a message to the server and print the response from the server
 
 After the client object is created, this example will send a message a print the response message:
@@ -196,7 +196,7 @@ Implement the **debug_talk()** method. It just call the talk() method and prints
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-01.png)
 
-* **Filename:** P2/EX4.py
+* **Filename:** P2/Ex4.py
 * **Description**: Testing the debug_talk() method. The client should send two messages to the server
 
 ```python3
@@ -218,7 +218,7 @@ Notice that the Teacher's server always response with the same message
 
 The **Client Class** is now ready. Let's use it for sending gene sequences to the server
 
-* **Filename:** P2/EX5.py
+* **Filename:** P2/Ex5.py
 * **Description**: Write a python program that sends the U5 gene from the file to the Teacher's server. It should initially send the message: "Sending the U5 Gene to the server..." and then the Gene itself
 * **Considerations**: Given an object of type Seq, s, you can obtain its sequence as a string just by calling str(s)
 
@@ -234,7 +234,7 @@ Congrats! You've been able to transfer your first gene from one computer to anot
 
 ### Exercise 6: Sending fragments of a gene to the server
 
-* **Filename:** P2/EX6.py
+* **Filename:** P2/Ex6.py
 * **Description**: Write a python program that takes **5 fragments** of **10 bases** each from the **FRAT1 gene** and sends them to the server. Use the talk method. Print the fragments on the Client console for checking 
 
 This is what you should see on the **client's console**:
@@ -263,7 +263,7 @@ Copy the **server.py** program from folder Session-08 to the the** P2 folder** a
 
 Execute the two servers
 
-* **Filename:** P2/EX7.py
+* **Filename:** P2/Ex7.py
 * **Description**: Write a python program that takes **10 fragments** of **10 bases** each from the **FRAT1 gene** and sends them to two servers. The odd segments (1,3,5,7 and 9) should be sent to server 1, and the even segments (2,4,6,8 and 10) to server 2. The client should print on the console all the fragments
 
 This is what you should see on the **Client's console**:
@@ -310,10 +310,9 @@ The session is finished. Make sure, during this week, that everything in this li
   * [ ] Ex5.py
   * [ ] Ex6.py
   * [ ] Ex7.py
-  * [ ] Ex8.py
-  * [ ] Ex9.py
-  * [ ] Ex10.py
-  * [ ] Seq0.py
+  * [ ] server1.py
+  * [ ] server2.py
+  * [ ] Client0.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

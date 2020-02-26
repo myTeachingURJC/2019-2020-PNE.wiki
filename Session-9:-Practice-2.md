@@ -211,13 +211,27 @@ You should also see the messages on the **Server's console**:
 
 Notice that the Teacher's server always response with the same message
 
-### Exercise x
+### Exercise 5: Sending a gene to the server
 
-* Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....
+The **Client Class** is now ready. Let's use it for sending gene sequences to the server
+
+* **Filename:** P2/EX5.py
+* **Description**: Write a python program that sends the U5 gene from the file to the Teacher's server. It should initially send the message: "Sending the U5 Gene to the server..." and then the Gene itself
+
+This is what you should see on the **Client's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-04.png)
+
+These are the **messages** received on the **server**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-05.png)
+
+
 
 ### Exercise y
 
 * Open all the genes and send them to the server
+* Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....
 
 ### Exercise z
 

@@ -25,7 +25,9 @@ For making it easier to send the messages, we will develop the **class Client** 
 
 | Method           | Parameters                | Return | Description        |
 |------------------|---------------------------|--------|--------------------|
-| Client(ip, port) | IP: String, Port: Integer | None   | Object Constructor (\_\_init\_\_()). Store the IP and Port values inside the object |
+| **Client(ip, port)** | IP: String, Port: Integer | None   | Object Constructor (\_\_init\_\_()). Store the IP and Port values inside the object |
+| **talk(msg)**   | msg: String to send to the server | The response message from the server | It creates a new socket, connects to the server, sends the message, receive the response message from the server and closes the socket |
+| **debug_talk(msg)** | msg: String to send to the server | The response message from the server | It works the same than the talk method, but it prints on the console both the message sent to the server and the response received, in different colors |
 
 
 ## Exercises

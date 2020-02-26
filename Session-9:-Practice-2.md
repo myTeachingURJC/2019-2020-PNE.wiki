@@ -19,7 +19,14 @@
 
 ## Introduction
 
-The goal of this practice is to **gain experience** running **servers** and **clients** in the same computer. We will develop python programs that send messages and sequences to other servers
+The goal of this practice is to **gain experience** running **servers** and **clients** in the same computer. We will develop python programs (clients) that **send messages** and **sequences** to other servers
+
+For making it easier to send the messages, we will develop the **class Client** located in the **Client0 module** (File Client0.py)
+
+| Method           | Parameters                | Return | Description        |
+|------------------|---------------------------|--------|--------------------|
+| Client(ip, port) | IP: String, Port: Integer | None   | Object Constructor (\_\_init\_\_()). Store the IP and Port values inside the object |
+
 
 ## Exercises
 

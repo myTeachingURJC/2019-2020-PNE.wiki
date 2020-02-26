@@ -48,7 +48,12 @@ Let's start writing the **Client Class**. Create the file **P2/Client0.py**. Imp
 * **Filename:** P2/Client0.py
 * **Description**: Class for sending messages easily to the server
 
-Create the **EX1.py** File for testing the Client Class. It just creates a client object, calls the ping() method and prints the configured IP and PORT. It should be like this:
+Create the **EX1.py** File for testing the Client Class. It just creates a client object, calls the ping() method and prints the configured IP and PORT.
+
+* **Filename:** P2/EX1.py
+* **Description**: Preliminary test of the Client Class
+
+The code should looks like this:
 
 ```python
 from Client0 import Client

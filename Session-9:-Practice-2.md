@@ -122,7 +122,7 @@ No real connection has been established yet. It just prints the IP and port of t
 
 ### Exercise 3: talk()
 
-Implement the **talk()*** method in the **Client Class**. It should **send** a message to the server and return the **response**
+Implement the **talk()** method in the **Client Class**. It should **send** a message to the server and return the **response**
 
 This is the implementation. Make sure you understand the details
 

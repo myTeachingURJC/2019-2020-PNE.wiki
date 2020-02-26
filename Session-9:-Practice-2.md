@@ -87,6 +87,38 @@ IP: 192.168.1.45, 8080
 Process finished with exit code 0
 ```
 
+### Exercise 2: \_\_str\_\_()
+
+Implement the **\_\_str\_\_()** method. It should return the string:
+
+```
+"Connection to SERVER at {ip}, PORT: {port}"
+```
+Where the {ip} and {port} are the server's ip and port respectivelly
+
+* **Filename:** P2/EX2.py
+* **Description**: Testing the Printing of a Client object
+
+After the **client object** is created, you should print it:
+
+```python3
+#...
+c = Client(IP, PORT)
+print(c)
+#...
+```
+
+This is what you should see on the **console**:
+
+```
+-----| Practice 2, Exercise 2 |------
+Connection to SERVER at 192.168.1.45, PORT: 8080
+
+Process finished with exit code 0
+```
+No real connection has been established yet. It just prints the IP and port of the Client object
+
+
 ### Exercise 2
 
 * Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....

@@ -5,7 +5,10 @@
 * **Time**: 2h
 * **Date**: Wednesday, Feb-26th-2020
 * **Goals**:
-  * 
+  * Practicing with the creation of clients
+  * More Practicing on creating classes and objects
+  * Learn how to run servers and clients on the same machine
+  * Get familiar with the typical socket and network errors that will occur 
 
 ## Contents
 

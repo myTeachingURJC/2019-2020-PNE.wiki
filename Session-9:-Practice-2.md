@@ -15,6 +15,7 @@
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
   * [Exercise 1: ping()](#exercise-1-ping)
+  * [Exercise 2: \_\_str\_\_()](#exercise-2-__str__)  
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

@@ -189,6 +189,27 @@ Make sure you **configure** the **server** with YOUR **IP** and that the client 
 
 ### Exercise 4: debug_talk()
 
+Implement the **debug_talk()** method. It just call the talk() method and prints both messages on the console, in different colors:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-01.png)
+
+* **Filename:** P2/EX4.py
+* **Description**: Testing the debug_talk() method. The client should send two messages to the server
+
+```python3
+c.debug_talk("Message 1---")
+c.debug_talk("Message 2: Testing !!!")
+```
+
+This is what you should see on the **Client's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-02.png)
+
+You should also see the messages on the **Server's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s9-Practice-2/exercise-03.png)
+
+
 ### Exercise x
 
 * Open a sequence from a file (ADA or whatever), calculate its complement, divide it into pieces of 20 bases and send to the server....

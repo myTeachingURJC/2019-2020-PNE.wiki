@@ -14,7 +14,7 @@
 
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
-  * [Exercise 1](#exercise-1)
+  * [Exercise 1](#exercise-1-ping)
 * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

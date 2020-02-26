@@ -41,7 +41,7 @@ As always, this class will be created step by step in the exercises. The process
 
 We will implement the **Client Class** and develop some example programs to test it against the server
 
-### Exercise 1
+### Exercise 1: ping()
 
 Let's start writing the **Client Class**. Create the file **P2/Client0.py**. Implement the \_\_init\_\_() and the **ping()** methods. Do not forget to **mark** the **P2 folder** as **Sources Root**
 

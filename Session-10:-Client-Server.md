@@ -27,6 +27,11 @@ We already known the **basic communication mechanism** between two applications 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/intro-01.png)
 
+The way the twos apps behaves in the communication depends on the **model used**. In the **client-model**, the **initiative** of the communications relies on the **client**, while the **server** is just **waiting** for clients to connect
+
+We saw in the previous sessions that the **client** uses only **one socket** to connect to a server. But the server needs **two sockets**: One for **listening** to the connections from the clients, and the other for **transffering** the data from/to the client, once the **connection** has been **established**
+
+
 ## Introduction to the programming of servers
 
 We will learn the **basic ideas** used for programming a simple server. communicating a **client an a server** thought internet

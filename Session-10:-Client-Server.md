@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Cover/Cover.png)
 
 # Session 10: Client-Server
 

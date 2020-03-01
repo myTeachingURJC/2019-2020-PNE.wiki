@@ -45,6 +45,8 @@ The **communication process** between the **client** and server is as follows:
 
 * **Step 3**: The server creates **another socket** for communicating with the **client**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/intro-03.png)
+
 
 ## Introduction to the programming of servers
 

@@ -47,6 +47,7 @@ The **communication process** between the **client** and server is as follows:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/intro-03.png)
 
+* **Step 4**: The client and the server communicates normally, using the "blue" sockets. The "red" socket continues listening for new connection from other clients
 
 ## Introduction to the programming of servers
 

@@ -33,6 +33,18 @@ We saw in the previous sessions that the **client** uses only **one socket** to 
 
 In the case of Servers they need **two sockets**: One for **listening** to the connections from the clients, and the other for **transferring** the data from/to the client, once the **connection** has been **established**
 
+The **communication process** between the **client** and server is as follows:
+
+* **Step 1**: Initial state
+  * The client has created a socket
+  * The sever has created a socket and configured it in **listening mode**
+
+* **Step 2**: The client start the connection (calling the *connect()* method in the socket)
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/intro-02.png)
+
+* **Step 3**: The server creates **another socket** for communicating with the **client**
+
 
 ## Introduction to the programming of servers
 

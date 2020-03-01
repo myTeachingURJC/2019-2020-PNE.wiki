@@ -1,0 +1,88 @@
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s8-client-server-1/Cover/Cover.png)
+
+# Session 10: Client-Server
+
+* **Time**: 2h
+* **Date**: Tuesday, March-03th-2020
+* **Goals**:
+  * 
+
+## Contents
+
+* [Introduction](#introduction)  
+* TODO
+* [Exercises](#exercises)
+  * [Exercise 1](#exercise-1)  
+  * [Exercise 2](#exercise-2)
+  * [Exercise 3](#exercise-3)  
+  * [Exercise 4](#exercise-4)  
+* [End of the session](#end-of-the-session)
+* [Author](#author)
+* [Credits](#credits)
+* [License](#license) 
+
+## Introduction
+
+TODO
+
+## Exercises
+
+All the exercises and experiments performed during this session should be stored in the **Session-10 folder**
+
+### Exercise 1
+
+* **Filename**: Session-08/IPs.py
+
+Let's play a little bit with the **IP address**. Try to find the IP address of your **mobile phone**. If you are connected to the URJC wifi you should have an IP
+
+How to find this information depends on your mobile phone. Usually on **Android phones** you will find it in **Settings/system/About the phone/state/IP address**
+
+Get the **IP address** of your **computer** at the LAB
+
+Open a new file (IPs.txt) and complete the following information:
+
+|Machine      | Interface   | Date        |  Place             |   IP            |
+|-------------|-------------|-------------|--------------------|-----------------|
+|mobile       | Wifi        |             |                    |                 |
+|Lab computer | Wire        |             |                    |                 |
+|.....        | .....       | .....       | ..........         | ..............  |
+
+The first column is for your computer in the lab and/or your mobile. The second is the type of interface. Wifi or wire. The third is the date. The fourth is the place: home/Alcorcon Lab and the last one is the IP address.
+
+You should get the IP of your phone when you reach **home**. And also, take note of your mobile IP when you reach the LAB tomorrow. Write down all the IPs in the table
+
+### Exercise 2
+
+* **Filename**: Session-08/Ex2.txt
+
+## END of the session
+
+The session is finished. Make sure, during this week, that everything in this list is checked!
+
+* [ ] You have all the items of the session 7 checked!
+* [ ] Your working repo contains the **Session-08 Folder** with the following files:
+  * [ ] IPs.txt
+  * [ ] Ex2.txt
+  * [ ] Ex3.py
+  * [ ] server.py
+* [ ] All the previous files have been pushed to your remote Github repo
+
+
+# Author
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Credits
+
+* [Alvaro del Castillo](https://github.com/acs). He designed and created the original content of this subject. Thanks a lot :-)
+
+# License
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Links
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

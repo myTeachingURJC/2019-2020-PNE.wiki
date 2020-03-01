@@ -23,9 +23,13 @@
 
 ## Introduction
 
-TODO
+We already known the **basic communication mechanism** between two applications located in different computers. Each of them has its own **IP** + **PORT**. We use the **abstraction of sockets*. There are **objects** that has some **methods** for allowing the communication. The bytes **written** to one socket are received on the other side, and vice-versa
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/intro-01.png)
 
 ## Introduction to the programming of servers
+
+We will learn the **basic ideas** used for programming a simple server. communicating a **client an a server** thought internet
 
 TODO
 

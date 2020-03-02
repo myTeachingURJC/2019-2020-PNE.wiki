@@ -66,7 +66,9 @@ In the **servers** we are developing in **this subject**, we will only **attend 
 
 ## Introduction to the programming of servers
 
-We will learn the **basic ideas** used for programming a simple server. communicating a **client an a server** thought internet
+We will learn the **basic ideas** used for programming a simple server
+
+
 
 TODO
 

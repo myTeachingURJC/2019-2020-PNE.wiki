@@ -278,7 +278,147 @@ Process finished with exit code 0
 
 ### Sending the response message
 
-TODO
+For **sending information** from the server to the client we use the **send() method**. As this is a happy server, we will send always the same **constant message**:
+
+```python3
+# ....
+# ....
+# -- Send a response message to the client
+response = "HELLO. I am the Happy Server :-)\n"
+
+# -- The message has to be encoded into bytes
+cs.send(response.encode())
+```
+if we **run the server** and send a message with the **nc command**, we will see the **server's response**:
+
+```
+$ printf "Test" | nc 192.168.124.179 8080
+HELLO. I am the Happy Server :-)
+$
+```
+
+### Server's main loop
+
+Usually the servers run in a **never-ending loop**. After sending the response message, we **close the cs socket** and **repeat again**, from the accept() method, for attending the next client
+
+The whole server program is:
+
+```python3
+import socket
+
+# -- Step 1: create the socket
+ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# -- Optional: This is for avoiding the problem of Port already in use
+ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+
+# Configure the Server's IP and PORT
+PORT = 8080
+IP = "192.168.124.179"
+
+# -- Step 1: create the socket
+ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# -- Optional: This is for avoiding the problem of Port already in use
+ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+
+# -- Step 2: Bind the socket to server's IP and PORT
+ls.bind((IP, PORT))
+
+# -- Step 3: Configure the socket for listening
+ls.listen()
+
+print("The server is configured!")
+
+while True:
+    # -- Waits for a client to connect
+    print("Waiting for Clients to connect")
+    (cs, client_ip_port) = ls.accept()
+
+    print("A client has connected to the server!")
+
+    # -- Read the message from the client
+    # -- The received message is in raw bytes
+    msg_raw = cs.recv(2048)
+
+    # -- We decode it for converting it
+    # -- into a human-redeable string
+    msg = msg_raw.decode()
+
+    # -- Print the received message
+    print(f"Message received: {msg}")
+
+    # -- Send a response message to the client
+    response = "HELLO. I am the Happy Server :-)\n"
+
+    # -- The message has to be encoded into bytes
+    cs.send(response.encode())
+
+    # -- Close the data socket
+    cs.close()
+```
+
+### Manually stopping the server
+
+When we **stop the server** by pressing on the **red stop button**, there appear the following **error message**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-06.png)
+
+For making it finished better, we will add a **try-except-else** block in the main **server's loop**:
+
+```python3
+while True:
+    # -- Waits for a client to connect
+    print("Waiting for Clients to connect")
+
+    try:
+        (cs, client_ip_port) = ls.accept()
+
+    # -- Server stopped manually
+    except KeyboardInterrupt:
+        print("Server stopped by the user")
+
+        # -- Close the listenning socket
+        ls.close()
+
+        # -- Exit!
+        exit()
+
+    # -- Execute this part if there are no errors
+    else:
+
+        print("A client has connected to the server!")
+
+        # -- Read the message from the client
+        # -- The received message is in raw bytes
+        msg_raw = cs.recv(2048)
+
+        # -- We decode it for converting it
+        # -- into a human-redeable string
+        msg = msg_raw.decode()
+
+        # -- Print the received message
+        print(f"Message received: {msg}")
+
+        # -- Send a response message to the client
+        response = "HELLO. I am the Happy Server :-)\n"
+
+        # -- The message has to be encoded into bytes
+        cs.send(response.encode())
+
+        # -- Close the data socket
+        cs.close()
+```
+
+Now, when the **server is stopped** we will see this message in white:
+
+```
+Waiting for Clients to connect
+Server stopped by the user
+
+Process finished with exit code 0
+```
+OK! Now we understand how the servers work! **It is time for some practicing!!!**
 
 ## Exercises
 

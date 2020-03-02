@@ -13,6 +13,7 @@
 * [Introduction to the programming of servers](#introduction-to-the-programming-of-servers)  
   * [Connection of many clients to the server](#connection-of-many-clients-to-the-server)
 * [Introduction to the programming of servers](#introduction-to-the-programming-of-servers)  
+  * [Setting up a server](#setting-up-a-server)  
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

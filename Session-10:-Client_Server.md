@@ -188,6 +188,21 @@ A client has connected to the server!
 Process finished with exit code 0
 ```
 
+Let's **debug** it. We place a **breakpoint** after calling the **accept()** method and then we click on the little green bug
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-02.png)
+
+The server starts **running** 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-03.png)
+
+Only when a **client is connected**, the program reaches the breakpoint and **stops**
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-04.png)
+
+From there, we can execute the program **step by step** until it is finished. In this **animation** you can see this process
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-01.gif)
 
 ## Exercises
 

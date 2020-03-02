@@ -204,6 +204,32 @@ From there, we can execute the program **step by step** until it is finished. In
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-01.gif)
 
+### Error: Address already in use
+
+Sometimes, after executing the server and running it again you will see a **red error message** on the console that says:
+
+```
+OSError: [Errno 98] Address already in use
+```
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-05.png)
+
+This is because the port has not still been freed by the operating system. Soemetimes it takes one minute or two to free it. One solution is just to change the server port to another. For example 8081. Then running it again
+
+Another solution is to configure the socket so that the addresses can be reused. You have to add this line below the socket creations:
+
+```python3
+# -- Step 1: create the socket
+ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# -- Optional: This is for avoiding the problem of Port already in use
+ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+``` 
+
+
+
+
+
+
 ## Exercises
 
 All the exercises and experiments performed during this session should be stored in the **Session-10 folder**

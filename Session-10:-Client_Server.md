@@ -474,12 +474,13 @@ And this is what is shown in the **server's console**:
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 7 checked!
-* [ ] Your working repo contains the **Session-08 Folder** with the following files:
-  * [ ] IPs.txt
-  * [ ] Ex2.txt
-  * [ ] Ex3.py
-  * [ ] server.py
+* [ ] You have all the items of the session 9 checked!
+* [ ] Your working repo contains the **Session-10 Folder** with the following files:
+  * [ ] happy-server.py
+  * [ ] echo-server1.py
+  * [ ] echo-server2.py
+  * [ ] echo-server3.py
+  * [ ] client-test.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

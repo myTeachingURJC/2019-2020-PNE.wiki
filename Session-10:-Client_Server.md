@@ -227,7 +227,7 @@ ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
 ``` 
 
-### Reading data form the client
+### Reading data from the client
 
 The **accept() method** returns a pair of values: the **new socket** used for **communicating with the client** and the **client's ip** and **port** values
 

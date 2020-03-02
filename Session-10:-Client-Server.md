@@ -69,7 +69,9 @@ In the **servers** we are developing in **this subject**, we will only **attend 
 
 We will learn the **basic ideas** used for programming a simple server
 
-The **steps** that should be follow to setup a **working server** are:
+### Setting up a server
+
+The **steps** that should be followed to setup a **working server** are:
 
 * **Step 1**: Create the socket (Method socket())
 * **Step 2**: Configure the socket: bind it to the remote IP and PORT (Method bind() 

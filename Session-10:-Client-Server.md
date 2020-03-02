@@ -49,6 +49,10 @@ The **communication process** between the **client** and server is as follows:
 
 * **Step 4**: The client and the server communicates normally, using the "blue" sockets. The "red" socket continues listening for new connection from other clients
 
+### Connection of many clients to the server
+
+What happens if **another client** tries to **connect** to the server when it is already connected to the previous client?
+
 ## Introduction to the programming of servers
 
 We will learn the **basic ideas** used for programming a simple server. communicating a **client an a server** thought internet

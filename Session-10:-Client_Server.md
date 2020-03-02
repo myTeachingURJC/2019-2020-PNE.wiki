@@ -19,6 +19,7 @@
   * [Waiting for connections](#waiting-for-connections)  
   * [Error: Address already in use](#error-address-already-in-use)  
   * [Reading data from the client](#reading-data-from-the-client)  
+  * [Sending the response message](#sending-the-response-message)  
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

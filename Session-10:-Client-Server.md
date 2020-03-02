@@ -16,6 +16,7 @@
   * [Setting up a server](#setting-up-a-server)  
   * [Happy server :-)](#happy-server--)  
   * [Initial configuration](#initial-configuration)  
+  * [Waiting for connections](#waiting-for-connections)  
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

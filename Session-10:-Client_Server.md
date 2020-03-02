@@ -446,7 +446,7 @@ Modify the server from exercise 1 so that **it counts the number of connections*
 * **Filename**: Session-10/echo-server2.py
 * **Description**: This is an example of the output that you should see on the Server's console. In this example 4 clients have been connected to the server
 
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-01-2.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-02-1.png)
 
 ## END of the session
 

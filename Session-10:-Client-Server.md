@@ -121,7 +121,7 @@ ls.close()
 
 This server will be **running in your computer**. Makes sure that your **IP address is correct**. 
 
-* **Run it**. You will see the message we have printed and nothing more. It just finished ok
+**Run it**. You will see the message we have printed and nothing more. It just finished ok
 
 ```
 The server is configured!
@@ -131,6 +131,62 @@ Process finished with exit code 0
 If you have not configure the right IP you will see a message in red like this:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/error-01.png)
+
+### Waiting for connections
+
+Once the server is correctly configured, we** wait for connections** from the client. It is done by calling the **accept() method** on the **listening socket** (ls)
+
+```python3
+import socket
+
+# Configure the Server's IP and PORT
+PORT = 8080
+IP = "192.168.124.179"
+
+# -- Step 1: create the socket
+ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# -- Step 2: Bind the socket to server's IP and PORT
+ls.bind((IP, PORT))
+
+# -- Step 3: Configure the socket for listening
+ls.listen()
+
+print("The server is configured!")
+
+# -- Waits for a client to connect
+print("Waiting for Clients to connect")
+ls.accept()
+
+print("A client has connected to the server!")
+
+# -- Close the socket
+ls.close()
+```
+
+**Run it**. You will see this message on the console:
+
+```
+The server is configured!
+Waiting for Clients to connect
+```
+
+The program no longer finish (like before). Now it **waits** for the clients to connect. You can **test** it with some of the clients you did in **Practice 2**, or you can directly use the **nc command** form the **linux console**:
+
+```
+$ print "Test" | nc 192.168.124.179 8080
+```
+
+In the **server's console** you will see **new messages** and then the **server is done**:
+
+```
+The server is configured!
+Waiting for Clients to connect
+A client has connected to the server!
+
+Process finished with exit code 0
+```
+
 
 ## Exercises
 

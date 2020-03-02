@@ -17,6 +17,7 @@
   * [Happy server :-)](#happy-server--)  
   * [Initial configuration](#initial-configuration)  
   * [Waiting for connections](#waiting-for-connections)  
+  * [Error: Address already in use](#error-address-already-in-use)  
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

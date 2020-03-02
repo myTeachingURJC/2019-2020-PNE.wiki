@@ -5,7 +5,8 @@
 * **Time**: 2h
 * **Date**: Tuesday, March-03th-2020
 * **Goals**:
-  * 
+  * Learn how servers work
+  * Program our first server
 
 ## Contents
 

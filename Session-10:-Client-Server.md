@@ -111,9 +111,24 @@ ls.bind((IP, PORT))
 # -- Step 3: Configure the socket for listening
 ls.listen()
 
+print("The server is configured!")
+
 # -- Close the socket
 ls.close()
 ```
+
+This server will be **running in your computer**. Makes sure that your **IP address is correct**. 
+
+* **Run it**. You will see the message we have printed and nothing more. It just finished ok
+
+```
+The server is configured!
+
+Process finished with exit code 0
+```
+If you have not configure the right IP you will see a message in red like this:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/error-01.png)
 
 ## Exercises
 

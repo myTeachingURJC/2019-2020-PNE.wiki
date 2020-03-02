@@ -258,6 +258,24 @@ print(f"Message received: {msg}")
 ls.close()
 ```
 
+We **run** the server and **send a message** from a client, for example with the nc command:
+
+```
+$ printf "Test" | nc 192.168.124.179 8080
+```
+
+We will see the message on the **Server's console**:
+
+```
+The server is configured!
+Waiting for Clients to connect
+A client has connected to the server!
+Message received: Test
+
+Process finished with exit code 0
+```
+
+### Sending the response message
 
 ## Exercises
 

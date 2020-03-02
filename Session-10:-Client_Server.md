@@ -37,7 +37,7 @@ The way the twos apps behaves in the communication depends on the **model used**
 
 We saw in the previous sessions that the **client** uses only **one socket** to connect to a server
 
-In the case of Servers they need **two sockets**: One for **listening** to the connections from the clients, and the other for **transferring** the data from/to the client, once the **connection** has been **established**
+In the case of Servers they need **two sockets**: One for **listenning** to the connections from the clients, and the other for **transferring** the data from/to the client, once the **connection** has been **established**
 
 The **communication process** between the **client** and server is as follows:
 

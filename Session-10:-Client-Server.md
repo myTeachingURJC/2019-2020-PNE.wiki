@@ -172,7 +172,7 @@ The server is configured!
 Waiting for Clients to connect
 ```
 
-The program no longer finish (like before). Now it **waits** for the clients to connect. You can **test** it with some of the clients you did in **Practice 2**, or you can directly use the **nc command** form the **linux console**:
+The program no longer finish (like before). Now it **waits** for the clients to connect. You can **test** it with some of the clients you did in **Practice 2**, or you can directly use the **nc command** from the **linux console**:
 
 ```
 $ print "Test" | nc 192.168.124.179 8080

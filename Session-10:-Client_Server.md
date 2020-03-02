@@ -226,9 +226,36 @@ ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
 ``` 
 
+### Reading data form the client
 
+The **accept() method** returns a pair of values: the **new socket** used for **communicating with the client** and the **client's ip** and **port** values
 
+We **store** the socket in the **cs object** (client-socket). We use the **rcv() method** of the cs socket for 
+**receiving** the **client's message** and printing it on the **console**
 
+```python3
+# ....
+# ....
+# -- Waits for a client to connect
+print("Waiting for Clients to connect")
+(cs, client_ip_port) = ls.accept()
+
+print("A client has connected to the server!")
+
+# -- Read the message from the client
+# -- The received message is in raw bytes
+msg_raw = cs.recv(2048)
+
+# -- We decode it for converting it
+# -- into a human-redeable string
+msg = msg_raw.decode()
+
+# -- Print the received message
+print(f"Message received: {msg}")
+
+# -- Close the socket
+ls.close()
+```
 
 
 ## Exercises

@@ -54,6 +54,10 @@ The **communication process** between the **client** and server is as follows:
 
 What happens if **another client** tries to **connect** to the server when it is already connected to the previous client?
 
+The **clients** connect to the first socket, the one that is in **listening mode**. Typically, whenever there is a new connection, the server creates a **copy of itself** (we call it a fork, or a thread) that attends the client using another socket
+
+(Draw)
+
 ## Introduction to the programming of servers
 
 We will learn the **basic ideas** used for programming a simple server. communicating a **client an a server** thought internet

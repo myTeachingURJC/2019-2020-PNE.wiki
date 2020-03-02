@@ -56,6 +56,10 @@ What happens if **another client** tries to **connect** to the server when it is
 
 The **clients** connect to the first socket, the one that is in **listening mode**. Typically, whenever there is a new connection, the server creates a **copy of itself** (we call it a fork, or a thread) that attends the client using another socket
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/intro-04.png)
+
+Depending on the **capacity of the server**, it could attend more or less clients. If the server is **busy** and it cannot attend more clients, the **listening socket** will put the requests in a **queue**. They will be attended when the server finished with the previous clients 
+
 (Draw)
 
 ## Introduction to the programming of servers

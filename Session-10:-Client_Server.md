@@ -21,6 +21,7 @@
   * [Reading data from the client](#reading-data-from-the-client)  
   * [Sending the response message](#sending-the-response-message)  
   * [Server's main loop](#servers-main-loop)  
+  * [Manually stopping the server](#manually-stopping-the-server)  
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

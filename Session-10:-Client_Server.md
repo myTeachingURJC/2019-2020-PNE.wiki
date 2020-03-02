@@ -214,9 +214,9 @@ OSError: [Errno 98] Address already in use
 ```
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/happy-server-05.png)
 
-This is because the port has not still been freed by the operating system. Soemetimes it takes one minute or two to free it. One solution is just to change the server port to another. For example 8081. Then running it again
+This is because the port **has not still been freed** by the operating system. Soemetimes it takes one minute or two to free it. One solution is just to **change the server port to another**. For example 8081. Then running it again
 
-Another solution is to configure the socket so that the addresses can be reused. You have to add this line below the socket creations:
+**Another solution** is to configure the socket so that the **addresses can be reused**. You have to add this line below the socket creations:
 
 ```python3
 # -- Step 1: create the socket

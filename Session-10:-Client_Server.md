@@ -448,6 +448,15 @@ Modify the server from exercise 1 so that **it counts the number of connections*
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-02-1.png)
 
+### Exercise 3
+
+Modify the server of exercise 2 so that it **stores the client's tuples (IP, PORT)** in a **list**. After **5 clients** has connected, it will print the information of all the clients in the console and finish
+
+* **Filename**: Session-10/echo-server3.py
+* **Description**: This is an example of the output
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-03-1.png)
+
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

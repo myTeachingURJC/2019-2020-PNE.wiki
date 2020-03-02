@@ -428,25 +428,19 @@ All the exercises and experiments performed during this session should be stored
 
 ### Exercise 1
 
-* **Filename**: Session-08/IPs.py
+Convert the happy server into an **echo server**: It is a server that just response with the **same message** sent by the client. It should start the response message with the **string "ECHO: "** and then add the **client's message**
 
-Let's play a little bit with the **IP address**. Try to find the IP address of your **mobile phone**. If you are connected to the URJC wifi you should have an IP
+* **Filename**: Session-10/echo-server1.py
+* **Description**: Once the server is running, it will print the client's messages in the **server's console** in green color. If we send 3 messages using the nc command, this is what we will on the **linux's console**:
 
-How to find this information depends on your mobile phone. Usually on **Android phones** you will find it in **Settings/system/About the phone/state/IP address**
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-01.png)
 
-Get the **IP address** of your **computer** at the LAB
+And this is what we should see on the **Server's console**:
 
-Open a new file (IPs.txt) and complete the following information:
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-01-2.png)
 
-|Machine      | Interface   | Date        |  Place             |   IP            |
-|-------------|-------------|-------------|--------------------|-----------------|
-|mobile       | Wifi        |             |                    |                 |
-|Lab computer | Wire        |             |                    |                 |
-|.....        | .....       | .....       | ..........         | ..............  |
 
-The first column is for your computer in the lab and/or your mobile. The second is the type of interface. Wifi or wire. The third is the date. The fourth is the place: home/Alcorcon Lab and the last one is the IP address.
 
-You should get the IP of your phone when you reach **home**. And also, take note of your mobile IP when you reach the LAB tomorrow. Write down all the IPs in the table
 
 ### Exercise 2
 

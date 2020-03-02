@@ -441,7 +441,7 @@ And this is what we should see on the **Server's console**:
 
 ### Exercise 2
 
-Modify the server from exercise 1 so that it counts the number of connections from the clients. It should also print the client's Ip and ports
+Modify the server from exercise 1 so that **it counts the number of connections** from the clients. It should also print the client's Ip and ports
 
 * **Filename**: Session-10/echo-server2.py
 * **Description**: This is an example of the output that you should see on the Server's console. In this example 4 clients have been connected to the server

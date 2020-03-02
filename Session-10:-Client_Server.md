@@ -18,7 +18,7 @@
   * [Initial configuration](#initial-configuration)  
   * [Waiting for connections](#waiting-for-connections)  
   * [Error: Address already in use](#error-address-already-in-use)  
-  * [Reading data from the client](#reading-data-form-the-client)  
+  * [Reading data from the client](#reading-data-from-the-client)  
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

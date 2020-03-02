@@ -457,6 +457,10 @@ Modify the server of exercise 2 so that it **stores the client's tuples (IP, POR
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-03-1.png)
 
+### Exercise 4
+
+Write a client for testing the server of the exercise 3.It should connect 5 times to the server, sending the message: **message i**, where i change from 0 to 4. You should use the client module developed in the Practice 2
+
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

@@ -135,7 +135,7 @@ If you have not configure the right IP you will see a message in red like this:
 
 ### Waiting for connections
 
-Once the server is correctly configured, we** wait for connections** from the client. It is done by calling the **accept() method** on the **listening socket** (ls)
+Once the server is correctly configured, we **wait for connections** from the client. It is done by calling the **accept() method** on the **listening socket** (ls)
 
 ```python3
 import socket

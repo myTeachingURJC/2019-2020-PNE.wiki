@@ -17,8 +17,8 @@
 [S8: Client-Server-1](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-8:-Client_Server-I)  
 [S9: Client-Server-2](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-9:-Practice-2)  
 
-### Practice 3
-[S10: Client-server-3]  
+### P3: Seq Server
+[S10: Client-server-3](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-10:-Client_Server)  
 [S11: Client-server-4]  
 
 ### Practice 4

@@ -439,12 +439,14 @@ And this is what we should see on the **Server's console**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-01-2.png)
 
-
-
-
 ### Exercise 2
 
-* **Filename**: Session-08/Ex2.txt
+Modify the server from exercise 1 so that it counts the number of connections from the clients. It should also print the client's Ip and ports
+
+* **Filename**: Session-10/echo-server2.py
+* **Description**: This is an example of the output that you should see on the Server's console. In this example 4 clients have been connected to the server
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-01-2.png)
 
 ## END of the session
 

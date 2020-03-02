@@ -60,7 +60,9 @@ The **clients** connect to the first socket, the one that is in **listening mode
 
 Depending on the **capacity of the server**, it could attend more or less clients. If the server is **busy** and it cannot attend more clients, the **listening socket** will put the requests in a **queue**. They will be attended when the server finished with the previous clients 
 
-(Draw)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/intro-05.png)
+
+In the **servers** we are developing in **this subject**, we will only **attend one client at a time**, for simplicity
 
 ## Introduction to the programming of servers
 

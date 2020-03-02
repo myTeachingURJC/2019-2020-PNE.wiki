@@ -83,8 +83,37 @@ The **steps** that should be followed to setup a **working server** are:
   * **Step 7**: Read the client messages. What does the client want? (metho rcv)
   * **Step 8**: Process the request and send a response message (method send)
 
+### Happy server :-)
 
-TODO
+Let's write our **first server**. We will call it **happy server**, as it is always sending us a message no matter what is the request from the client
+
+Create the **Session-10** folder in your working repo. Our server will be programed in the **happy-server.py** file
+
+We will write our server from **scratch**. Make sure you understand all the parts
+
+### Initial configuration
+
+This is the **version 1**. We create the **socket**, **bind** it to its **IP and PORT** parameters and configure it for being a **listening** socket. Finally we **close** the socket
+
+```python3
+import socket
+
+# Configure the Server's IP and PORT
+PORT = 8080
+IP = "192.168.1.45"
+
+# -- Step 1: create the socket
+ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# -- Step 2: Bind the socket to server's IP and PORT
+ls.bind((IP, PORT))
+
+# -- Step 3: Configure the socket for listening
+ls.listen()
+
+# -- Close the socket
+ls.close()
+```
 
 ## Exercises
 

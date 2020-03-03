@@ -256,7 +256,7 @@ msg_raw = cs.recv(2048)
 msg = msg_raw.decode()
 
 # -- Print the received message
-print(f"Message received: {msg}")
+print(f"Received Message: {msg}")
 
 # -- Close the socket
 ls.close()

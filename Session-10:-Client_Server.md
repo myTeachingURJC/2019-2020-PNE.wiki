@@ -181,7 +181,7 @@ Waiting for Clients to connect
 The program no longer finish (like before). Now it **waits** for the clients to connect. You can **test** it with some of the clients you did in **Practice 2**, or you can directly use the **nc command** from the **linux console**:
 
 ```
-$ print "Test" | nc 192.168.124.179 8080
+$ printf "Test" | nc 192.168.124.179 8080
 ```
 
 In the **server's console** you will see **new messages** and then the **server is done**:
@@ -291,6 +291,9 @@ response = "HELLO. I am the Happy Server :-)\n"
 
 # -- The message has to be encoded into bytes
 cs.send(response.encode())
+
+# -- Close the client socket
+cs.close()
 ```
 if we **run the server** and send a message with the **nc command**, we will see the **server's response**:
 

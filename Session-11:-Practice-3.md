@@ -126,8 +126,6 @@ And this is what we should get in the **Server's console**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-06.png)
 
-TODO
-
 ### Exercise 4: COMP
 
 TODO

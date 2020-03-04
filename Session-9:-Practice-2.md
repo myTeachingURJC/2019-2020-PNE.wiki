@@ -300,8 +300,8 @@ Process finished with exit code 0
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 6 checked!
-* [ ] Your working repo contains the **P1 Folder** with the following files:
+* [ ] You have all the items of the session 8 checked!
+* [ ] Your working repo contains the **P2 Folder** with the following files:
   * [ ] Ex1.py
   * [ ] Ex2.py
   * [ ] Ex3.py

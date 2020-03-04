@@ -73,10 +73,11 @@ printf "PING" | nc 127.0.0.1 8080
 
 This is what we will see on the **linux console**:
 
-```
-```
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-01.png)
 
 And this is what we should get in the **Server's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-02.png)
 
 
 ### Exercise 2:

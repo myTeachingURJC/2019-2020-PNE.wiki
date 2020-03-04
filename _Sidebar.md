@@ -19,7 +19,7 @@
 
 ### P3: Seq Server
 [S10: Client-server-3](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-10:-Client_Server)  
-[S11: Client-server-4]  
+[S11: Client-server-4](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-11:-Practice-3)  
 
 ### Practice 4
 [S12: HTTP protocol-1]  

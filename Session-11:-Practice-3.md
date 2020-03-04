@@ -172,7 +172,23 @@ And this is what we should get in the **Server's console**:
 
 ### Exercise 6: GENE
 
-TODO
+* **Filename:** P3/Seq-Server.py
+
+Modify the Seq server for implementing the **GENE command**. The client sends a message with the word **REV** followed by a **gene name**: U5, ADA, FRAT1, FXN or RNU6_269P. The server will return a **response message** with the complete sequence of that gene. It should be obtained using the **Seq Class** (and reading the gene from the corresponding file)
+
+For **testing the server** we use commands like this, executed from the **Linux's command line**:
+
+```
+printf "GENE U5" | nc 127.0.0.1 8080
+```
+
+This is what is shown in the **Linux's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-11.png)
+
+And this is what we should get in the **Server's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-12.png)
 
 ### Exercise 7: Test client
 

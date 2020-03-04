@@ -12,7 +12,7 @@
 
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
-  * TODO
+  * [Exercise 1: PING](#exercise-1-ping)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

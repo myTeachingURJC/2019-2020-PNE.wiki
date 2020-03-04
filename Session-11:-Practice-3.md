@@ -14,6 +14,7 @@
 * [Localhost IP address](#localhost-ip-address)  
 * [Exercises](#exercises)  
   * [Exercise 1: PING](#exercise-1-ping)
+  * [Exercise 2: GET](#exercise-2-get)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

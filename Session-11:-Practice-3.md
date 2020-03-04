@@ -17,6 +17,7 @@
   * [Exercise 2: GET](#exercise-2-get)  
   * [Exercise 3: INFO](#exercise-3-info)  
   * [Exercise 4: COMP](#exercise-4-comp)  
+  * [Exercise 5: REV](#exercise-5-rev)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

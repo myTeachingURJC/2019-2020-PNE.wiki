@@ -108,6 +108,24 @@ And this is what we should get in the **Server's console**:
 
 ### Exercise 3: INFO
 
+* **Filename:** P3/Seq-Server.py
+
+Modify the Seq server for implementing the **INFO command**. The client sends a message with the word **INFO** followed by a sequence. The server will return a **response message** with information about that sequence. This information should be obtained using the **Seq Class**
+
+For **testing the server** we use commands like this, executed from the **Linux's command line**:
+
+```
+printf "INFO AACCGTA\n" | nc 127.0.0.1 8080
+```
+
+This is what is shown in the **Linux's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-05.png)
+
+And this is what we should get in the **Server's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-06.png)
+
 TODO
 
 ### Exercise 4: COMP

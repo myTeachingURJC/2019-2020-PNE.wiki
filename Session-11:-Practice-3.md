@@ -11,6 +11,7 @@
 ## Contents
 
 * [Introduction](#introduction)  
+* [Localhost IP address](#localhost-ip-address)  
 * [Exercises](#exercises)  
   * [Exercise 1: PING](#exercise-1-ping)
 * [End of the session](#end-of-the-session)

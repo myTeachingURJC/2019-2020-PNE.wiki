@@ -16,6 +16,7 @@
   * [Exercise 1: PING](#exercise-1-ping)
   * [Exercise 2: GET](#exercise-2-get)  
   * [Exercise 3: INFO](#exercise-3-info)  
+  * [Exercise 4: COMP](#exercise-4-comp)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

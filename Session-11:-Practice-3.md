@@ -132,7 +132,7 @@ And this is what we should get in the **Server's console**:
 
 * **Filename:** P3/Seq-Server.py
 
-Modify the Seq server for implementing the **COMP command**. The client sends a message with the word **COMP** followed by a sequence. The server will return a **response message** with information about that sequence. It should be obtained using the **Seq Class**
+Modify the Seq server for implementing the **COMP command**. The client sends a message with the word **COMP** followed by a sequence. The server will return a **response message** with the complement of that sequence. It should be obtained using the **Seq Class**
 
 For **testing the server** we use commands like this, executed from the **Linux's command line**:
 
@@ -150,7 +150,24 @@ And this is what we should get in the **Server's console**:
 
 ### Exercise 5: REV
 
-TODO
+* **Filename:** P3/Seq-Server.py
+
+Modify the Seq server for implementing the **REV command**. The client sends a message with the word **REV** followed by a sequence. The server will return a **response message** with the reverse of the given sequence. It should be obtained using the **Seq Class**
+
+For **testing the server** we use commands like this, executed from the **Linux's command line**:
+
+```
+printf "REV AACCGTA" | nc 127.0.0.1 8080
+```
+
+This is what is shown in the **Linux's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-09.png)
+
+And this is what we should get in the **Server's console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-10.png)
+
 
 ### Exercise 6: GENE
 

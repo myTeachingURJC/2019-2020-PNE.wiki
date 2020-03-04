@@ -19,6 +19,7 @@
   * [Exercise 4: COMP](#exercise-4-comp)  
   * [Exercise 5: REV](#exercise-5-rev)  
   * [Exercise 6: GENE](#exercise-6-gene)  
+  * [Exercise 7: Test-client](#exercise-7-test-client)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

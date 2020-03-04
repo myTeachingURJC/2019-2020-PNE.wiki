@@ -80,8 +80,11 @@ And this is what we should get in the **Server's console**:
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-02.png)
 
 
-### Exercise 2:
+### Exercise 2: GET
 
+* **Filename:** P3/Seq-Server.py
+
+TODO
 
 ## END of the session
 

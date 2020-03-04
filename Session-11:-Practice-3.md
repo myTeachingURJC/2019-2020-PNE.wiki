@@ -26,11 +26,12 @@
 
 ## Introduction
 
-The goal of this practice is to develop our **Seq** server for working with **DNA sequences**. We have been working with DNA sequences for many sessions, but always in our local computer. Now we will make this calculations available to other applications on Internet
+The goal of this practice is to develop our own **Seq** server for working with **DNA sequences**. We have been working with DNA sequences for many sessions, but always in our local computer. Now we will make these calculations available to other applications on Internet
 
-The first step is to **define** the set of **rules** and **commands** that the **clients** need to follow in order to access the **services** given by our **server**
+The first step is to **define** the set of **rules** and **commands** that the **clients** need to follow in order to access the **services** given by our **server**>: we should define the **protocol**
 
-
+* Services
+* Commands
 
 | Method           | Parameters                | Return | Description        |
 |------------------|---------------------------|--------|--------------------|

@@ -103,6 +103,23 @@ And this is what we should get in the **Server's console**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-04.png)
 
+### Exercise 3: INFO
+
+TODO
+
+### Exercise 4: COMP
+
+TODO
+
+### Exercise 5: REV
+
+TODO
+
+### Exercise 6: GENE
+
+TODO
+
+### Exercise 7: Test client
 
 TODO
 

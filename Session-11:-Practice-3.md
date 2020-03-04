@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/Cover/cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/Cover/Cover.png)
 
 # Session 11: Practice 3
 

@@ -110,18 +110,9 @@ TODO
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 6 checked!
-* [ ] Your working repo contains the **P1 Folder** with the following files:
-  * [ ] Ex1.py
-  * [ ] Ex2.py
-  * [ ] Ex3.py
-  * [ ] Ex4.py
-  * [ ] Ex5.py
-  * [ ] Ex6.py
-  * [ ] Ex7.py
-  * [ ] server1.py
-  * [ ] server2.py
-  * [ ] Client0.py
+* [ ] You have all the items of the session 10 checked!
+* [ ] Your working repo contains the **P3 Folder** with the following files:
+  * [ ] Seq-server.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

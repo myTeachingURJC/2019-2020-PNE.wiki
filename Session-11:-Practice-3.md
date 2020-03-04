@@ -195,7 +195,7 @@ And this is what we should get in the **Server's console**:
 
 * **Filename:** P3/test-client.py
 
-Finally let's create a client for **testing our server**. You should use the Client class from practice 2. Use the talk method
+Finally let's create a client for **testing our server**. You should use the **Client class** from **practice 2**. Use the **talk** method
 
 For the services **INFO**, **COMP** and **REV**, use the sequence obtained when calling the **GET 0 command**
 

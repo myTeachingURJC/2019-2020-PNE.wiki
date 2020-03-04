@@ -18,6 +18,7 @@
   * [Exercise 3: INFO](#exercise-3-info)  
   * [Exercise 4: COMP](#exercise-4-comp)  
   * [Exercise 5: REV](#exercise-5-rev)  
+  * [Exercise 6: GENE](#exercise-6-gene)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

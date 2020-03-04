@@ -57,7 +57,9 @@ The server will be programmed **step by step**, following the guides given in th
 
 ## Localhost IP address
 
-TODO
+There is a special **IP** address: **127.0.0.1**, which is used to identify **your local machines**. When programming a server, instead of having to used the real IP, it is** easier to use this IP. Doing so, you do not have to change the code when running the server in a different computer
+
+From now on, **we will always use the 127.0.0.1 address** in our servers
 
 ## Exercises
 

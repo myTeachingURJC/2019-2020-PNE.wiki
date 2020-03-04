@@ -12,13 +12,7 @@
 
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
-  * [Exercise 1: ping()](#exercise-1-ping)
-  * [Exercise 2: \_\_str\_\_()](#exercise-2-__str__)  
-  * [Exercise 3: talk()](#exercise-3-talk)  
-  * [Exercise 4: debug_talk()](#exercise-4-debug_talk)  
-  * [Exercise 5: Sending a gene to the server](#exercise-5-sending-a-gene-to-the-server)  
-  * [Exercise 6: Sending fragments of a gene to the server](#exercise-6-sending-fragments-of-a-gene-to-the-server)  
-  * [Exercise 7: Sending fragments to two different servers](#exercise-7-sending-fragments-to-two-different-servers)  
+  * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)
@@ -32,35 +26,36 @@ The first step is to **define** the set of **rules** and **commands** that the *
 
 | Service name | Request message | Argument |Response message | Description |
 |--------------|-----------------|---------|-----------------|-------------|
-| PING         | "PING"          |  none   | "OK"            | Ping service for testing if the server is alive of not |
-| GET          | "GET n"         | n: 0-4  | A sequence      | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
-| INFO         | "INFO seq"      | seq: A sequence |  See format below | Get information about the given sequence: total length, number of bases and their percentages |
-| COMP         | "COMP seq"     | seq: A sequene | The complement sequence | Calculate the complement of the given sequence |
-| REV          | "REV seq"      | seq: A sequence | The reverse sequence | Calculate the reverse of the given sequence |
-| GENE         | "GENE name"    | Gene name. See format below | The sequence of the gene |  Get the complete sequence of the given GENE |
+| **PING**         | "PING"          |  none   | "OK"            | Ping service for testing if the server is alive of not |
+| **GET**          | "GET n"         | n: 0-4  | A sequence      | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
+| **INFO**         | "INFO seq"      | seq: A sequence |  See format below | Get information about the given sequence: total length, number of bases and their percentages |
+| **COMP**         | "COMP seq"     | seq: A sequene | The complement sequence | Calculate the complement of the given sequence |
+| **REV**          | "REV seq"      | seq: A sequence | The reverse sequence | Calculate the reverse of the given sequence |
+| **GENE**         | "GENE name"    | Gene name. See format below | The sequence of the gene |  Get the complete sequence of the given GENE |
 
+The response message returned by the **INFO** service should be like this example:
 
+```
+Sequence: ATAGACCAAACATGAGAGGCT
+Total length: 21
+A: 9 (42.9%)
+C: 4 (19.0%)
+G: 5 (23.8%)
+T: 3 (14.3%)
+```
 
-* Services
-* Commands
+The names of the genes that are **valid** when calling the **GENE service** are: **U5**, **ADA**, **FRAT1**, **FXN**, **RNU6_269P**
 
-| Method           | Parameters                | Return | Description        |
-|------------------|---------------------------|--------|--------------------|
-| **\_\_init\_\_(ip, port)** | IP: String, Port: Integer | None   | Object Constructor. Stores the IP and Port values inside the object |
-| **\_\_str\_\_()**    | none    | String | It returns the string: "Connection to SERVER at {ip}, PORT: {port}", where the {ip} and {port} are the server's ip and port respectivelly |
-| **ping()**  | None | None | It prints the "OK" message on the console. It is just for testing the module |
-| **talk(msg)**   | msg: String to send to the server | The response message from the server | It creates a new socket, connects to the server, sends the message, receive the response message from the server and closes the socket |
-| **debug_talk(msg)** | msg: String to send to the server | The response message from the server | It works the same than the talk method, but it prints on the console both the message sent to the server and the response received, in different colors |
-
-As always, this class will be created step by step in the exercises. The process is guided
+The server will be programmed **step by step**, following the guides given in the **exercises**
 
 ## Exercises
 
-We will implement the **Client Class** and develop some example programs to test it against the server
+We will implement the **Seq Server** and develop some example clients for testing it. While developing the server, we will use the **printf** and **nc** linux commands for **sending messages** to the **server**. But you can also do it from your own client, if you like
 
-### Exercise 1: ping()
+The server will be stored in the **Seq-Server.py file** inside **folder P3**
 
-Let's start writing the **Client Class**. Create the file **P2/Client0.py**. Implement the \_\_init\_\_() and the **ping()** methods. Do not forget to **mark** the **P2 folder** as **Sources Root**
+### Exercise 1: PING
+
 
 * **Filename:** P2/Client0.py
 * **Description**: Class for sending messages easily to the server

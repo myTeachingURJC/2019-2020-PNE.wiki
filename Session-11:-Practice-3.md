@@ -26,9 +26,11 @@
 
 ## Introduction
 
-The goal of this practice is to **gain experience** running **servers** and **clients** in the same computer. We will develop python programs (clients) that **send messages** and **sequences** to other servers
+The goal of this practice is to develop our **Seq** server for working with **DNA sequences**. We have been working with DNA sequences for many sessions, but always in our local computer. Now we will make this calculations available to other applications on Internet
 
-For making it easier to send the messages, we will develop the **class Client** located in the **Client0 module** (File Client0.py)
+The first step is to **define** the set of **rules** and **commands** that the **clients** need to follow in order to access the **services** given by our **server**
+
+
 
 | Method           | Parameters                | Return | Description        |
 |------------------|---------------------------|--------|--------------------|

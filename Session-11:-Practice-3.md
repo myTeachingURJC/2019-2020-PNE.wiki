@@ -30,6 +30,17 @@ The goal of this practice is to develop our own **Seq** server for working with 
 
 The first step is to **define** the set of **rules** and **commands** that the **clients** need to follow in order to access the **services** given by our **server**: we should define the **protocol**
 
+| Service name | Request message | Argument |Response message | Description |
+|--------------|-----------------|---------|-----------------|-------------|
+| PING         | "PING"          |  none   | "OK"            | Ping service for testing if the server is alive of not |
+| GET          | "GET n"         | n: 0-4  | A sequence      | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
+| INFO         | "INFO seq"      | seq: A sequence |  See format below | Get information about the given sequence: total length, number of bases and their percentages |
+| COMP         | "COMP seq"     | seq: A sequene | The complement sequence | Calculate the complement of the given sequence |
+| REV          | "REV seq"      | seq: A sequence | The reverse sequence | Calculate the reverse of the given sequence |
+| GENE         | "GENE name"    | Gene name. See format below | The sequence of the gene |  Get the complete sequence of the given GENE |
+
+
+
 * Services
 * Commands
 

@@ -116,62 +116,69 @@ Let's create our **first HTTP server**, step by step, learning while doing
 
 ## Reading the browser's request message
 
- We start from a **simple server**, from the previous week, that just **receives the request message** and print it on the console. It does no generates a response yet. We already know the code:
+ We start from a **simple server**, from the previous week, that just **receives the request message** and print it on the console: The **echo server**. It does no generates a response yet
 
-```python
+**Create** the **Session 12 folder** and the **new** python file **echo-server.py**. Copy & paste the following code
+
+```python3
 import socket
 import termcolor
 
-# Change this IP to yours!!!!!
-IP = "192.168.124.41"
-PORT = 8089
-MAX_OPEN_REQUESTS = 5
+
+# -- Server network parameters
+IP = "127.0.0.1"
+PORT = 8080
 
 
-def process_client(cs):
-    """Process the client request.
-    Parameters:  cs: socket for communicating with the client"""
+def process_client(s):
+    # -- Receive the request message
+    req_raw = s.recv(2000)
+    req = req_raw.decode()
 
-    # Read client message. Decode it as a string
-    msg = cs.recv(2048).decode("utf-8")
-
-    # Print the received message, for debugging
-    print()
-    print("Request message: ")
-    termcolor.cprint(msg, 'green')
-
-    # Close the socket
-    cs.close()
+    print("Message FROM CLIENT: ")
+    termcolor.cprint(req, "green")
 
 
-# MAIN PROGRAM
+# -------------- MAIN PROGRAM
+# ------ Configure the server
+# -- Listening socket
+ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-# create an INET, STREAMing socket
-serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+# -- Optional: This is for avoiding the problem of Port already in use
+ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
 
-# Bind the socket to the IP and PORT
-serversocket.bind((IP, PORT))
+# -- Setup up the socket's IP and PORT
+ls.bind((IP, PORT))
 
-# Configure the server sockets
-# MAX_OPEN_REQUESTS connect requests before refusing outside connections
-serversocket.listen(MAX_OPEN_REQUESTS)
+# -- Become a listening socket
+ls.listen()
 
-print("Socket ready: {}".format(serversocket))
+print("SEQ Server configured!")
 
+# --- MAIN LOOP
 while True:
-    # accept connections from outside
-    # The server is waiting for connections
-    print("Waiting for connections at {}, {} ".format(IP, PORT))
-    (clientsocket, address) = serversocket.accept()
+    print("Waiting for clients....")
+    try:
+        (cs, client_ip_port) = ls.accept()
+    except KeyboardInterrupt:
+        print("Server Stopped!")
+        ls.close()
+        exit()
+    else:
 
-    # Connection received. A new socket is returned for communicating with the client
-    print("Attending connections from client: {}".format(address))
+        # Service the client
+        process_client(cs)
 
-    # Service the client
-    process_client(clientsocket)
+        # -- Close the socket
+        cs.close()
+
 ```
 
-**Notice** that we are using the **termcolor** library for **highlighting** the message received from the client
+First, let's check that our **server** is **working fine**. From the **linux console** we send a message to the server using the **printf** and **nc commands**:
+
+```
+$ printf "Hello!" | nc 127.0.0.1 8080
+```
 
 For testing it, open a **new tab** in your **browser** and type it:
 

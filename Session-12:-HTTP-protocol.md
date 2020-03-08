@@ -120,7 +120,7 @@ In this example, there is no body (it is empty)
 
 This is the **format** of the response message. It is the same than for the request message
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-response-message.svg?sanitize=true)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/src/http-response-message.svg?sanitize=true)
 
 This is an **example** of a response message:
 

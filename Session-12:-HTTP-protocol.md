@@ -95,6 +95,21 @@ This is the **format** of the Request messages
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/src/http-request-message.svg?sanitize=true)
 
+The **request line** is the most important part. Here is where the client tells the server the service it needs. Consist of **three parts** separated by one space:
+
+* **Method**: Command name. There are three: GET, POST, HEAD
+  * **GET**: Request an **object** to the server. The client wants the server to send it an object. The object id is given in the Path argument
+  * **POST**: The client wants to send data to the server. They are placed in the message body
+  * **HEAD**: Similar to GET, but only the object's headers are requested. It is used by the client to know if the object has been modified without having to transfer the whole object
+* **Path**: It is the name of the object that the client wants to get from the server, or the object which will receive the data the client is sending
+* **Version**: the HTTP version used. The syntax is like this: **HTTP/x.y**, where x and y are integer numbers
+
+This is an **Example** of a request line:
+
+```
+GET /directorio/otro/fichero.html HTTP/1.0
+```
+
 And this is an **example** of a real message:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-request-message-example.svg?sanitize=true)

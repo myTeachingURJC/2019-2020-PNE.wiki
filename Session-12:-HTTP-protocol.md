@@ -536,59 +536,37 @@ All the exercises and experiments performed during this session should be stored
 
 ### Exercise 1
 
-Convert the happy server into an **echo server**: It is a server that just response with the **same message** sent by the client. It should start the response message with the **string "ECHO: "** and then add the **client's message**
+* **Filename**: Session-12/exercise-1.txt
+* **Description**: Text file in which you should write down you answers to the exercise 1
 
-* **Filename**: Session-10/echo-server1.py
-* **Description**: Once the server is running, it will print the client's messages in the **server's console** in green color. If we send 3 messages using the nc command, this is what we will on the **linux's console**:
+Run the **webserver**. Open the browser and connect to the URL:  **http://127.0.0.1:8080/hello**. Answer the following questions:
 
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-01.png)
+* Which is the request line?
+* Which is the resource name that the client is asking for? (Path)
 
-And this is what we should see on the **Server's console**:
+Repeat the exercise for this URL:  **http://127.0.0.1:8080/file.html**
 
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-01-2.png)
+Repeat the exercise for this URL:  **http://127.0.0.1:8080/hi/there?name=virus&type=corona**
+
+What should be the URL that we have to write in the Browser for accessing the /dna/u5 resource?
 
 ### Exercise 2
 
-Modify the server from exercise 1 so that **it counts the number of connections** from the clients. It should also print the client's Ip and ports
-
-* **Filename**: Session-10/echo-server2.py
-* **Description**: This is an example of the output that you should see on the Server's console. In this example 4 clients have been connected to the server
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-02-1.png)
 
 ### Exercise 3
 
-Modify the server of exercise 2 so that it **stores the client's tuples (IP, PORT)** in a **list**. After **5 clients** has connected, it will print the information of all the clients in the console and finish
-
-* **Filename**: Session-10/echo-server3.py
-* **Description**: This is an example of the output
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-03-1.png)
 
 ### Exercise 4
 
-**Write a client** for **testing** the server of the exercise 3.It should connect **5 times** to the server, sending the message: **message i**, where i change from 0 to 4. You must use the **Client0 module** developed in the **Practice 2**. Use the method debug_talk() for sending the messages to the server
 
-* **Filename**: Session-10/client-test.py
-* **Description**: This is an example of the output in the **client's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-04-1.png)
-
-And this is what is shown in the **server's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Ex-04-2.png)
 
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 9 checked!
-* [ ] Your working repo contains the **Session-10 Folder** with the following files:
-  * [ ] happy-server.py
-  * [ ] echo-server1.py
-  * [ ] echo-server2.py
-  * [ ] echo-server3.py
-  * [ ] client-test.py
+* [ ] You have all the items of the session 11 checked!
+* [ ] Your working repo contains the **Session-12 Folder** with the following files:
+  * [ ] 
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

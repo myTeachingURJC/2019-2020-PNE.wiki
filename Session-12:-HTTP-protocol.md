@@ -114,7 +114,7 @@ This is an **example** of a response message:
 
 Let's create our **first HTTP server**, step by step, learning while doing
 
-## Reading the browser's request message
+## Starting point: The echo server
 
  We start from a **simple server**, from the previous week, that just **receives the request message** and print it on the console: The **echo server**. It does no generates a response yet
 
@@ -179,6 +179,12 @@ First, let's check that our **server** is **working fine**. From the **linux con
 ```
 $ printf "Hello!" | nc 127.0.0.1 8080
 ```
+
+We should see this message on the **server's console**, in **green** color
+
+(Screenshot)
+
+## Reading the browser's request message
 
 For testing it, open a **new tab** in your **browser** and type it:
 

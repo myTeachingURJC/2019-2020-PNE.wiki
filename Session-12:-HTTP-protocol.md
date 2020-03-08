@@ -122,6 +122,21 @@ This is the **format** of the response message. It is the same than for the requ
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/src/http-response-message.svg?sanitize=true)
 
+The **status line** consist of **three parts** separated by spaces
+
+* **Version**: HTTP version. The syntax is: HTTP/x.y
+* **Status code**: A number that indicates what happened with the request
+  * 200 --> OK
+  * 404 --> Not Found
+  * 304 --> Not modified
+* **Status**: Status information, in text format (readable)
+
+**Example** of a status line:
+
+```
+HTTP/1.0 200 OK
+```
+
 This is an **example** of a response message:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-request-response-example.svg?sanitize=true)

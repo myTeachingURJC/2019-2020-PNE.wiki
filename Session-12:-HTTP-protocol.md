@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s10-client-server-3/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/Cover/Cover.png)
 
 # Session 12: HTTP protocol
 

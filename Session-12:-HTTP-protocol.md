@@ -267,19 +267,21 @@ The browser is asking our server for the **/** object. It means the **main page.
 
 ## Sending a simple response message
 
+Let's modify our server for generating a **valid response message** in **HTTP format**
+
 Our **response message** should have the following format:
 
-* **Status line**. We will inform the browser that everything went well. The typicall status line is like this:
+* **Status line**. We will inform the browser that everything went well. The typical status line is like this:
 
 ```
 HTTP/1.1 200 OK\n
 ``` 
 * The **header** should contain at least two elements:
   * **Content-Type:** This is for indicating the type of content return by the server. It will be typically **text/html** (but can also be image/png in the case of sending back an image in png format)
-  * **Content-Length:** It indicates the total length of the information sent in the body of the response
+  * **Content-Length:** It indicates the **total length** of the information sent in the **body** of the response
 * The **body** with the **contents** we are sending to the browser
 
-In our server we will generate a **simple response**, which contents are the string: "Hello from my first server!"
+In our server we will generate a **simple response** in which body we will store the string: "Hello from my first server!"
 
 ```python
 import socket

@@ -552,13 +552,15 @@ What should be the URL that we have to write in the Browser for accessing the /d
 
 ### Exercise 2
 
+TODO: Change the contet-type to "unknown". Connect from the browser... What happens?
 
 ### Exercise 3
 
+TODO: Change the Content-length: ....
 
 ### Exercise 4
 
-
+TODO: Read the html from a file...
 
 ## END of the session
 

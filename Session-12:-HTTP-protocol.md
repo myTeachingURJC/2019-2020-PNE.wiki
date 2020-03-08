@@ -240,11 +240,7 @@ As our server does NOT speak HTTP yet, the **browser** could **not** establish t
 
 But... our server **has received** the **request messages** from the **browser**. If we have a look at the **server's console**, we will see something like this:
 
-
-
-Now have a look at the **server's console** in pycharm. You can see in **green** the **request message** sent by the browser
-
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/echo-server-03.png)
 
 **Notice** that there appear **many** request messages (all the same). This is because we have not generate a response to the client's request messages. The browser **re-sends** the request messages many times, until there is a **timeout** and the browser writes an **error message** 
 

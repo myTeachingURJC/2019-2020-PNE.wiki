@@ -532,7 +532,7 @@ Now we will see a **different page** in the browser:
 
 ## Exercises
 
-All the exercises and experiments performed during this session should be stored in the **Session-10 folder**
+All the exercises and experiments performed during this session should be stored in the **Session-12 folder**
 
 ### Exercise 1
 

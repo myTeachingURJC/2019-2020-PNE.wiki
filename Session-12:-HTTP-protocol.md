@@ -107,7 +107,7 @@ The **request line** is the most important part. Here is where the client tells 
 This is an **Example** of a request line:
 
 ```
-GET /directorio/otro/fichero.html HTTP/1.0
+GET /directory/other/file.html HTTP/1.0
 ```
 
 And this is an **example** of a real message:
@@ -217,12 +217,32 @@ We should see this message on the **server's console**, in **green** color
 
 ## Reading the browser's request message
 
-For testing it, open a **new tab** in your **browser** and type it:
+**Internet browsers** (like Firefox or Chrome) speak the **HTTP protocol**. It means that they send a request message with the format we have already seen. Let's check it
+
+Open a **new tab** in your **browser** and type it:
 
 ```
-http://192.168.124.41:8089/
+http://127.0.0.1:8080/
 ```
-Now have a look at the **console** in pycharm. You can see in **green** the **request message** sent by the browser
+
+This is the **URL** of the **main page** of our server:
+
+* **"http://"**: It means that we want to use the HTTP protocol
+* **127.0.0.1**: Server's IP (in this case is the server in our local machine)
+* **:8080**: The Server's Port. It is separated by the caracter **:** from the IP
+* **/**: This slash indicate that we want to access the server's **main page**
+
+In the **browser** we will see something like this:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/echo-server-02.png)
+
+As our server does NOT speak HTTP yet, the **browser** could **not** establish the connection with the web server. An error message is shown
+
+But... our server **has received** the **request messages** from the **browser**. If we have a look at the **server's console**, we will see something like this:
+
+
+
+Now have a look at the **server's console** in pycharm. You can see in **green** the **request message** sent by the browser
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-01.png)
 

@@ -178,12 +178,12 @@ while True:
 First, let's check that our **server** is **working fine**. From the **linux console** we send a message to the server using the **printf** and **nc commands**:
 
 ```
-$ printf "Hello!" | nc 127.0.0.1 8080
+printf "Hello!" | nc 127.0.0.1 8080
 ```
 
 We should see this message on the **server's console**, in **green** color
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/Cover/echo-server-01.png)
 
 ## Reading the browser's request message
 

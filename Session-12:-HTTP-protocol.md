@@ -367,50 +367,27 @@ while True:
         cs.close()
 ```
 
-Run the server and connect with the browser again. Now we can see the **answer**. Our first mini-web server is working!!! :-)
+Run the server and connect with the browser again. Now we can see the **answer**. Our first **mini-web server** is working!!! :-)
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-02.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/echo-server-04.png)
 
-Let's **analyze** the information we have in our **console**. We can see that we have received **two requests**. The first request message is:
+In the **server's console** in pycharm we see that there are **two request messages**:
 
-```
-GET / HTTP/1.1
-Host: 192.168.124.41:8090
-User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:65.0) Gecko/20100101 Firefox/65.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
-Accept-Language: en-US,en;q=0.5
-Accept-Encoding: gzip, deflate
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-```
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/echo-server-05.png)
 
-The first line is the **request line**, the most important part. We can ignore the rest of the message. Our request line is this one:
+This is the first one:
 
 ```
 GET / HTTP/1.1
 ```
 
-It has **three parts**:
+We see the three parts:
 
-* **The method**: This first word is called the method. It indicates the **operation** that the client needs. In this case is a **GET** method. It means that the client wants to **have access** to some **resource**
-* **The resource**: The second word is the resource. The meaning of the "/" resource is: "I want to have access to your main page"
-* The **HTTP version** that is being used
-
-In our case, the browser wants to get our main page with the first request
+* **Method**: GET. The client wants some object from the server
+* **Resource (Path)**: The client wants the main object (/)
+* **HTTP Version**: 1.1
 
 The **second request message** is this one:
-
-```
-GET /favicon.ico HTTP/1.1
-Host: 192.168.124.41:8090
-User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:65.0) Gecko/20100101 Firefox/65.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
-Accept-Language: en-US,en;q=0.5
-Accept-Encoding: gzip, deflate
-Connection: keep-alive
-```
-
-Let's focused only on the **request line**:
 
 ```
 GET /favicon.ico HTTP/1.1

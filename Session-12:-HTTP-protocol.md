@@ -93,7 +93,7 @@ The lines are divided into two parts: the **heather** and the **body**. There is
 
 This is the **format** of the Request messages
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-request-message.svg?sanitize=true)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/src/http-request-message.svg?sanitize=true)
 
 And this is an **example** of a real message:
 

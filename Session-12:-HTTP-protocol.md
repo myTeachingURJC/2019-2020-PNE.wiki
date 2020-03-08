@@ -405,31 +405,37 @@ In our server we are changing the contents. Instead of responding with a **strin
 import socket
 import termcolor
 
-IP = "192.168.124.41"
+
+# -- Server network parameters
+IP = "127.0.0.1"
 PORT = 8080
-MAX_OPEN_REQUESTS = 5
 
 
-def process_client(cs):
-    """Process the client request.
-    Parameters:  cs: socket for communicating with the client"""
+def process_client(s):
+    # -- Receive the request message
+    req_raw = s.recv(2000)
+    req = req_raw.decode()
 
-    # Read client message. Decode it as a string
-    msg = cs.recv(2048).decode("utf-8")
+    print("Message FROM CLIENT: ")
 
-    # Print the received message, for debugging
-    print()
-    print("Request message: ")
-    termcolor.cprint(msg, 'green')
+    # -- Split the request messages into lines
+    lines = req.split('\n')
 
-    # Build the HTTP response message. It has the following lines
+    # -- The request line is the first
+    req_line = lines[0]
+
+    print("Request line: ", end="")
+    termcolor.cprint(req_line, "green")
+
+    # -- Generate the response message
+    # It has the following lines
     # Status line
     # header
     # blank line
     # Body (content to send)
 
     # This new contents are written in HTML language
-    contents = """
+    body = """
     <!DOCTYPE html>
     <html lang="en" dir="ltr">
       <head>
@@ -442,52 +448,57 @@ def process_client(cs):
       </body>
     </html>
     """
+    # -- Status line: We respond that everything is ok (200 code)
+    status_line = "HTTP/1.1 200 OK\n"
 
-    # -- Everything is OK
-    status_line = "HTTP/1.1 200 OK\r\n"
+    # -- Add the Content-Type header
+    header = "Content-Type: text/html\n"
 
-    # -- Build the header
-    header = "Content-Type: text/html\r\n"
-    header += "Content-Length: {}\r\n".format(len(str.encode(contents)))
+    # -- Add the Content-Length
+    header += "Content-Length: {body}\n"
 
     # -- Build the message by joining together all the parts
-    response_msg = str.encode(status_line + header + "\r\n" + contents)
-    cs.send(response_msg)
-
-    # Close the socket
-    cs.close()
+    response_msg = status_line + header + "\r\n" + body
+    cs.send(response_msg.encode())
 
 
-# MAIN PROGRAM
+# -------------- MAIN PROGRAM
+# ------ Configure the server
+# -- Listening socket
+ls = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-# create an INET, STREAMing socket
-serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+# -- Optional: This is for avoiding the problem of Port already in use
+ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
 
-# Bind the socket to the IP and PORT
-serversocket.bind((IP, PORT))
+# -- Setup up the socket's IP and PORT
+ls.bind((IP, PORT))
 
-# Configure the server sockets
-# MAX_OPEN_REQUESTS connect requests before refusing outside connections
-serversocket.listen(MAX_OPEN_REQUESTS)
+# -- Become a listening socket
+ls.listen()
 
-print("Socket ready: {}".format(serversocket))
+print("SEQ Server configured!")
 
+# --- MAIN LOOP
 while True:
-    # accept connections from outside
-    # The server is waiting for connections
-    print("Waiting for connections at {}, {} ".format(IP, PORT))
-    (clientsocket, address) = serversocket.accept()
+    print("Waiting for clients....")
+    try:
+        (cs, client_ip_port) = ls.accept()
+    except KeyboardInterrupt:
+        print("Server Stopped!")
+        ls.close()
+        exit()
+    else:
 
-    # Connection received. A new socket is returned for communicating with the client
-    print("Attending connections from client: {}".format(address))
+        # Service the client
+        process_client(cs)
 
-    # Service the client
-    process_client(clientsocket)
+        # -- Close the socket
+        cs.close()
 ```
 
 Now we will see a **different page** in the browser:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-03.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/web-server-01.png)
 
 # HTML
 

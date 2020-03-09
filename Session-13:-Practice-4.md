@@ -5,7 +5,8 @@
 * **Time**: 2h
 * **Date**: Wednesday, March-11th-2020
 * **Goals**:
-  * 
+  * Practicing with web servers
+  * Practicing with HTML
 
 ## Contents
 

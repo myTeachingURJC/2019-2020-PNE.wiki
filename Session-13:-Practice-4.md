@@ -43,25 +43,12 @@ The server will be stored in the **Seq-Server.py file** inside **folder P3**
 
 you should use the **Seq1 module** developed in **practice 1**
 
-### Exercise 1: PING
+### Exercise 1: A.html
 
-* **Filename:** P3/Seq-Server.py
+* **Filename:** P4/A.html
 
-Let's start by programming a server that implements the **PING command**. The client will send a message with the word **PING**. Then, the server should **parse** the request message. If the PING command is **detected**, it should generate the response message **"OK!\n"**. Also, it should **print on the console** the message "PING command!" in GREEN, and then the response message in white
+Let's start by writing the **HTML page** for the **Adenine** base. We will use it as a **template**. The pages for the other bases will be similar but with a different color and information
 
-For **testing the server** we use this command, executed from the **command line**:
-
-```
-printf "PING" | nc 127.0.0.1 8080
-```
-
-This is what we will see on the **linux console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-01.png)
-
-And this is what we should get in the **Server's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-02.png)
 
 
 ### Exercise 2: GET

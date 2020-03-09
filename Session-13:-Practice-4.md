@@ -12,6 +12,7 @@
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
   * [Exercise 1: A.html](#exercise-1-ahtml)
+  * [Exercise 2: info/A](#exercise-2-infoa)  
   * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

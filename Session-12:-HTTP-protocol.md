@@ -565,7 +565,7 @@ All the exercises and experiments performed during this session should be stored
 * **Filename**: Session-12/exercise-1.txt
 * **Description**: A Text file in which you should write down you answers to the exercise 1
 
-Run the **webserver**. Open the browser and connect to the URL:  **http://127.0.0.1:8080/hello**. Answer the following questions:
+Run the **web-server-2**. Open the browser and connect to the URL:  **http://127.0.0.1:8080/hello**. Answer the following questions:
 
 * Which is the request line?
 * Which is the resource name that the client is asking for? (Path)
@@ -578,7 +578,16 @@ What should be the URL that we have to write in the Browser for accessing the /d
 
 ### Exercise 2
 
-TODO: Change the contet-type to "unknown". Connect from the browser... What happens?
+* **Filename**: Session-12/we-server-Ex2.py
+* **Description**: It is the web-server-2.py server, modify so that the **Content-Type** header has the value: **text/plain**
+
+**Run** the server and use the **curl tool** to confirm that the response message has the new header:
+
+```
+< Content-Type: text/plain
+```
+
+Try to connect from the Browser. What happens? Could you see the web page? (a green page?)
 
 ### Exercise 3
 

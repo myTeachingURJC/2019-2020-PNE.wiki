@@ -24,6 +24,7 @@
   * [Starting point: The echo server](#starting-point-the-echo-server)
   * [Reading the browser's request message](#reading-the-browsers-request-message)
   * [Sending a simple response message](#sending-a-simple-response-message)
+  * [curl: Watching the http messages](#curl-watching-the-http-messages)
   * [Response with HTML contents](#response-with-html-contents)
 * [HTML](#html)
 * [Exercises](#exercises)

@@ -57,25 +57,8 @@ The page is quite similar to the Page of the **Green server**. Use the **H1 tags
 
 ### Exercise 2: info/A
 
-* **Filename:** P4/Ex2.py
-
-Modify the Seq server for implementing the **GET command**. The client sends a message with the word **GET** followed by a **number** between **0** and **4**. The server will return a **response message** with a **sequence** associated to that number. These sequences are for testing purposes, therefore you can use whatever sequences you want. They should be stored into a **list**. The server uses the number received in the GET command for accessing this list and **returning the sequence**
-
-For **testing the server** we use this command, executed from the **command line**:
-
-```
-printf "GET 2" | nc 127.0.0.1 8080
-```
-
-In this example the client is asking for the sequence number 2
-
-This is what is shown in the **Linux's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-03.png)
-
-And this is what we should get in the **Server's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-04.png)
+* **Filename**: P4/EX2.py
+* **Description**: TODO
 
 ### Exercise 3: INFO
 

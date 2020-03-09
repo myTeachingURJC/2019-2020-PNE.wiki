@@ -516,6 +516,16 @@ Now we will see a **different page** in the browser:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/web-server-01.png)
 
+If we test it with the curl command:
+
+```
+curl 127.0.0.1:8080 -v
+```
+
+We will see that now the ****Content-Type header of the response message is different. Its new value is **"text/html"** because the server is returning an html document
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s12-http-1/web-server-02.png)
+
 # HTML
 
 [HTML](https://en.wikipedia.org/wiki/HTML) is a special language used for defining the **structure** and the contents of the **web pages**. It consist of **text** inside **tags**. There is always an **opening tag** and a **closing tag**. This is the HTML code for the green server we used in the previous example

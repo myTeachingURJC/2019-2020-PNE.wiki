@@ -267,7 +267,7 @@ The browser is asking our server for the **/** object. It means the **main page.
 
 ## Sending a simple response message
 
-Let's modify our server for generating a **valid response message** in **HTTP format**
+Let's modify our server for generating a **valid response message** in **HTTP format**. Use the file **Session-12/webserver1.py**
 
 Our **response message** should have the following format:
 

@@ -54,9 +54,9 @@ The page is quite similar to the Page of the **Green server**. Use the **H1 tags
 <a href="https://en.wikipedia.org/">Wikipedia</a>
 ```
 
-### Exercise 2: GET
+### Exercise 2: info/A
 
-* **Filename:** P3/Seq-Server.py
+* **Filename:** P4/Ex2.py
 
 Modify the Seq server for implementing the **GET command**. The client sends a message with the word **GET** followed by a **number** between **0** and **4**. The server will return a **response message** with a **sequence** associated to that number. These sequences are for testing purposes, therefore you can use whatever sequences you want. They should be stored into a **list**. The server uses the number received in the GET command for accessing this list and **returning the sequence**
 

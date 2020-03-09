@@ -26,39 +26,13 @@
 
 ## Introduction
 
-The goal of this practice is to develop our own **Seq** server for working with **DNA sequences**. We have been working with DNA sequences for many sessions, but always in our local computer. Now we will make these calculations available to other applications on Internet
+The goal of this practice is to develop a **web server** with information about the **four bases**: A, C, T and G. Each base should have each page, with the following information: Name, letter, chemical formula and a link to the wikipedia URL with more information.In addition, each page will be in a different color. This table describe the **names** of the resources (path) for getting the web pages
 
-The first step is to **define** the set of **rules** and **commands** that the **clients** need to follow in order to access the **services** given by our **server**: we should define the **protocol**
+| Resource     | html page | Description |
+|--------------|-----------|-------------|
+| **/info/A**  | A.html    |  Information about the Adenine base. Color: Green |
+| **/info/C**  | C.html    |  Information about the Adenine base. Color: yellow |
 
-| Service name | Request message | Argument |Response message | Description |
-|--------------|-----------------|---------|-----------------|-------------|
-| **PING**         | "PING"          |  none   | "OK"            | Ping service for testing if the server is alive of not |
-| **GET**          | "GET n"         | n: 0-4  | A sequence      | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
-| **INFO**         | "INFO seq"      | seq: A sequence |  See format below | Get information about the given sequence: total length, number of bases and their percentages |
-| **COMP**         | "COMP seq"     | seq: A sequene | The complement sequence | Calculate the complement of the given sequence |
-| **REV**          | "REV seq"      | seq: A sequence | The reverse sequence | Calculate the reverse of the given sequence |
-| **GENE**         | "GENE name"    | Gene name. See format below | The sequence of the gene |  Get the complete sequence of the given GENE |
-
-The response message returned by the **INFO** service should be like this example:
-
-```
-Sequence: ATAGACCAAACATGAGAGGCT
-Total length: 21
-A: 9 (42.9%)
-C: 4 (19.0%)
-G: 5 (23.8%)
-T: 3 (14.3%)
-```
-
-The names of the genes that are **valid** when calling the **GENE service** are: **U5**, **ADA**, **FRAT1**, **FXN**, **RNU6_269P**
-
-The server will be programmed **step by step**, following the guides given in the **exercises**
-
-## Localhost IP address
-
-There is a special **IP** address: **127.0.0.1**, which is used to identify **your local machines**. When programming a server, instead of having to used the real IP, it is** easier to use this IP. Doing so, you do not have to change the code when running the server in a different computer
-
-From now on, **we will always use the 127.0.0.1 address** in our servers
 
 ## Exercises
 

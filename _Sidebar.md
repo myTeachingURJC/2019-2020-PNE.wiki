@@ -22,7 +22,7 @@
 [S11: Client-server-4](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-11:-Practice-3)  
 
 ### Practice 4
-[S12: HTTP protocol-1]  
+[S12: HTTP protocol-1](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-12:-HTTP-protocol)  
 [S13: HTTP protocol-2]  
 
 ### Practice 5

@@ -105,12 +105,20 @@ In addition, **modify** all the other **html** files (A.html, C.html, G.html, T.
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 10 checked!
-* [ ] Your working repo contains the **P3 Folder** with the following files:
-  * [ ] Seq-server.py
-  * [ ] test-client.py
+* [ ] You have all the items of the session 12 checked!
+* [ ] Your working repo contains the **P4 Folder** with the following files:
+  * [ ] A.html
+  * [ ] C.html
+  * [ ] G.html
+  * [ ] T.html
+  * [ ] Error.html
+  * [ ] index.html
+  * [ ] EX2.html
+  * [ ] EX3.html
+  * [ ] EX4.html
+  * [ ] EX5.html
+  * [ ] EX6.html
 * [ ] All the previous files have been pushed to your remote Github repo
-
 
 # Author
 

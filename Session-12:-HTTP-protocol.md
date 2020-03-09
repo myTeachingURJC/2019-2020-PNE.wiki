@@ -563,7 +563,7 @@ All the exercises and experiments performed during this session should be stored
 ### Exercise 1
 
 * **Filename**: Session-12/exercise-1.txt
-* **Description**: Text file in which you should write down you answers to the exercise 1
+* **Description**: A Text file in which you should write down you answers to the exercise 1
 
 Run the **webserver**. Open the browser and connect to the URL:  **http://127.0.0.1:8080/hello**. Answer the following questions:
 

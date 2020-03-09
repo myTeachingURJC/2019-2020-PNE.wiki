@@ -32,7 +32,8 @@ The goal of this practice is to develop a **web server** with information about 
 | **/info/C**  | C.html    |  Information about the Cytosine base. Color: yellow |
 | **/info/G**  | G.html    |  Information about the Guanine base. Color: ligthblue |
 | **/info/T**  | T.html    |  Information about the Guanine base. Color: pink |
-
+| **/**        | index.html|  Main page: index. Color: white |
+| any other    | error.html|  Error page. Color: red |
 
 ## Exercises
 

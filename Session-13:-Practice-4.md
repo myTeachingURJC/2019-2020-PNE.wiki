@@ -73,6 +73,10 @@ The page is quite similar to the Page of the **Green server**. Use the **H1 tags
 
 ### Exercise 4: info/G and info/T
 
+* **Filenames**: P4/T.html and P4/EX4.py
+* **Description**: Extend the previous web server for accessing to the web pages of the **G** and **T** bases, in addition to A and C. They should be available in the **path /info/G** and **/info/T** respectively
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s13-http-2/exercises-05.png)
 
 ### Exercise 5: REV
 

@@ -11,13 +11,8 @@
 
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
-  * [Exercise 1: PING](#exercise-1-ping)
-  * [Exercise 2: GET](#exercise-2-get)  
-  * [Exercise 3: INFO](#exercise-3-info)  
-  * [Exercise 4: COMP](#exercise-4-comp)  
-  * [Exercise 5: REV](#exercise-5-rev)  
-  * [Exercise 6: GENE](#exercise-6-gene)  
-  * [Exercise 7: Test-client](#exercise-7-test-client)  
+  * [Exercise 1: A.html](#exercise-1-ahtml)
+  * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

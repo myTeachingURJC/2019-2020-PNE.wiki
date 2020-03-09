@@ -401,22 +401,7 @@ The server is asking for the resource **/favicon.ico**. The [favicon](https://en
 The Linux command **curl** allow us to watch both the  http **request** and **response messages**. Run the **web-server-1.py** and **execute** the following command on the **Linux Console**:
 
 ```
-$ curl 127.0.0.1:8080 -v
-* Rebuilt URL to: 127.0.0.1:8080/
-*   Trying 127.0.0.1...
-* TCP_NODELAY set
-* Connected to 127.0.0.1 (127.0.0.1) port 8080 (#0)
-> GET / HTTP/1.1
-> Host: 127.0.0.1:8080
-> User-Agent: curl/7.58.0
-> Accept: */*
-> 
-< HTTP/1.1 200 OK
-< Content-Type: text/plain
-< Content-Length: 28
-< 
-Hello from my first server!
-* Connection #0 to host 127.0.0.1 left intact
+curl 127.0.0.1:8080 -v
 ```
 
 The messages that start with the **\>** symbol are the **requests:** from the client to the server. The messages with the **\<** symbol are the responses: from the server to the client

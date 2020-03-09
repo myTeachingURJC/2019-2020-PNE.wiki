@@ -59,33 +59,19 @@ The page is quite similar to the Page of the **Green server**. Use the **H1 tags
 ### Exercise 2: info/A
 
 * **Filename**: P4/EX2.py
-* **Description**: Programar un servidor web que devuelva el fichero A.html cuando se solicita el recurso info/A. Al introducir la URL http://127.0.0.1:8080/info/A en el navegador deberemos poder acceder a la página web de la base A. Si se solicita otro recurso, se devolverá un mensaje con el cuerpo vacío (y se verá una página en blanco, sin nada)
+* **Description**: Write a webserver that returns the **A.html** file when the **info/A** resource is **requested** by the client. When the URL **http://127.0.0.1:8080/info/A** is written in the browser, we should see the **web page** of the **A base**. If another resource is requested, the server will send a response message with a **blank body** (therefore a blank page will be shown) 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s13-http-2/exercises-03.png)
 
 ### Exercise 3: info/C
 
+* **Filenames**: P4/C.html and P4/EX3.py
+* **Description**: Extend the previous web server for accessing to the web pages of the **C base**, in addition to the A base. It should be available in the **path /info/C**
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s13-http-2/exercises-04.png)
 
-### Exercise 4: COMP
+### Exercise 4: info/G and info/T
 
-* **Filename:** P3/Seq-Server.py
-
-Modify the Seq server for implementing the **COMP command**. The client sends a message with the word **COMP** followed by a sequence. The server will return a **response message** with the complement of that sequence. It should be obtained using the **Seq Class**
-
-For **testing the server** we use commands like this, executed from the **Linux's command line**:
-
-```
-printf "COMP AACCGTA" | nc 127.0.0.1 8080
-```
-
-This is what is shown in the **Linux's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-07.png)
-
-And this is what we should get in the **Server's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-08.png)
 
 ### Exercise 5: REV
 

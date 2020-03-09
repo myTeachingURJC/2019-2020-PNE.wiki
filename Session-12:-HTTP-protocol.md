@@ -414,6 +414,8 @@ Let's response with our first web page written in [HTML](https://en.wikipedia.or
 
 In our server we are changing the contents. Instead of responding with a **string**, we will send a **message in HTML**. It is important to change the **Content-type** header from **text/plain** to **text/html** for indicating that we are sending HTML code instead of plain text
 
+Write the following server in the **Sesion-12/web-server-2.py** file
+
 ```python
 import socket
 import termcolor

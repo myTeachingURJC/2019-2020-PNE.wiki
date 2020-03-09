@@ -29,8 +29,9 @@ The goal of this practice is to develop a **web server** with information about 
 
 | Resource     | html page | Description |
 |--------------|-----------|-------------|
-| **/info/A**  | A.html    |  Information about the Adenine base. Color: Green |
-| **/info/C**  | C.html    |  Information about the Adenine base. Color: yellow |
+| **/info/A**  | A.html    |  Information about the Adenine base. Color: lightgreen |
+| **/info/C**  | C.html    |  Information about the Cytosine base. Color: yellow |
+| **/info/G**  | G.html    |  Information about the Guanine base. Color: ligthblue |
 
 
 ## Exercises

@@ -14,6 +14,7 @@
   * [Exercise 1: A.html](#exercise-1-ahtml)
   * [Exercise 2: info/A](#exercise-2-infoa)  
   * [Exercise 3: info/C](#exercise-3-infoc)  
+  * [Exercise 4: info/G and info/T](#exercise-4-infog-and-infot)  
   * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

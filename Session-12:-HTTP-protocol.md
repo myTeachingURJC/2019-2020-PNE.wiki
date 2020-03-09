@@ -600,7 +600,30 @@ Test it with the curl command. Could you see the HTML message?
 
 ### Exercise 4
 
-TODO: Read the html from a file...
+* **Filename**: Session-12/we-server-Ex4.py
+* **Description**: It is the web-server-2.py server, modified so that it reads the **index.html** file and sends it as a response to the client
+
+* **Filename**: Session12/index.html
+* **Description**: The HTML page of the Green server, in a file
+
+```html
+<!DOCTYPE html>
+    <html lang="en" dir="ltr">
+      <head>
+        <meta charset="utf-8">
+        <title>Green server</title>
+      </head>
+      <body style="background-color: lightgreen;">
+        <h1>GREEN SERVER</h1>
+        <p>I am the Green Server! :-)</p>
+      </body>
+    </html>
+```
+
+When you connect from the browser, you will se the Green server web page
+
+Once it is working, modify the file **index.html** so that the message that appears is: "I am the Green Server! :-) (MODIFIED BY ME!!!!)"
+
 
 ## END of the session
 

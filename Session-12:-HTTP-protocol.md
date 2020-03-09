@@ -602,7 +602,6 @@ Test it with the curl command. Could you see the HTML message?
 
 * **Filename**: Session-12/we-server-Ex4.py
 * **Description**: It is the web-server-2.py server, modified so that it reads the **index.html** file and sends it as a response to the client
-
 * **Filename**: Session12/index.html
 * **Description**: The HTML page of the Green server, in a file
 
@@ -631,7 +630,15 @@ The session is finished. Make sure, during this week, that everything in this li
 
 * [ ] You have all the items of the session 11 checked!
 * [ ] Your working repo contains the **Session-12 Folder** with the following files:
-  * [ ] 
+  * [ ] echo-server.py
+  * [ ] web-server-1.py
+  * [ ] web-server-2.py
+  * [ ] exercise-1.txt
+  * [ ] web-server-Ex2.py
+  * [ ] web-server-Ex3.py
+  * [ ] web-server-Ex4.py
+  * [ ] index.html
+
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

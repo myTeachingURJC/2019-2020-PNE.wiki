@@ -78,26 +78,12 @@ The page is quite similar to the Page of the **Green server**. Use the **H1 tags
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s13-http-2/exercises-05.png)
 
-### Exercise 5: REV
+### Exercise 5: Error
+
+* **Filename:** P4/Error.html and P4/EX5.py
+* **Description**: Extend the previous web server.  If the user tries to access to any other resource not implemented, and error page should be shown
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s13-http-2/exercises-06.png)
-* **Filename:** P3/Seq-Server.py
-
-Modify the Seq server for implementing the **REV command**. The client sends a message with the word **REV** followed by a sequence. The server will return a **response message** with the reverse of the given sequence. It should be obtained using the **Seq Class**
-
-For **testing the server** we use commands like this, executed from the **Linux's command line**:
-
-```
-printf "REV AACCGTA" | nc 127.0.0.1 8080
-```
-
-This is what is shown in the **Linux's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-09.png)
-
-And this is what we should get in the **Server's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-10.png)
 
 
 ### Exercise 6: GENE

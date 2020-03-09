@@ -587,7 +587,7 @@ What should be the URL that we have to write in the Browser for accessing the /d
 < Content-Type: text/plain
 ```
 
-Try to connect from the Browser. What happens? Could you see the web page? (a green page?)
+Try to connect from the Browser. What happens? Could you see the web page? (is the page green?)
 
 ### Exercise 3
 

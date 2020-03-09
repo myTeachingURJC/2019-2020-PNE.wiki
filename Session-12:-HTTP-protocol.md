@@ -470,7 +470,7 @@ def process_client(s):
     header = "Content-Type: text/html\n"
 
     # -- Add the Content-Length
-    header += "Content-Length: {body}\n"
+    header += f"Content-Length: {len(body)}\n"
 
     # -- Build the message by joining together all the parts
     response_msg = status_line + header + "\r\n" + body
@@ -509,6 +509,7 @@ while True:
 
         # -- Close the socket
         cs.close()
+
 ```
 
 Now we will see a **different page** in the browser:

@@ -80,6 +80,7 @@ The page is quite similar to the Page of the **Green server**. Use the **H1 tags
 
 ### Exercise 5: REV
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s13-http-2/exercises-06.png)
 * **Filename:** P3/Seq-Server.py
 
 Modify the Seq server for implementing the **REV command**. The client sends a message with the word **REV** followed by a sequence. The server will return a **response message** with the reverse of the given sequence. It should be obtained using the **Seq Class**

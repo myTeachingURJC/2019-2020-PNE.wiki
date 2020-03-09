@@ -32,11 +32,7 @@ The goal of this practice is to develop a **web server** with information about 
 
 ## Exercises
 
-We will implement the **Seq Server** and develop some example clients for testing it. While developing the server, we will use the **printf** and **nc** linux commands for **sending messages** to the **server**. But you can also do it from your own client, if you like
-
-The server will be stored in the **Seq-Server.py file** inside **folder P3**
-
-you should use the **Seq1 module** developed in **practice 1**
+We will implement the **Web Server** step by step. The exercise will guide you
 
 ### Exercise 1: A.html
 

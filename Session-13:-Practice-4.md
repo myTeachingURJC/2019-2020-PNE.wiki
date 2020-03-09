@@ -58,27 +58,13 @@ The page is quite similar to the Page of the **Green server**. Use the **H1 tags
 ### Exercise 2: info/A
 
 * **Filename**: P4/EX2.py
-* **Description**: TODO
+* **Description**: Programar un servidor web que devuelva el fichero A.html cuando se solicita el recurso info/A. Al introducir la URL http://127.0.0.1:8080/info/A en el navegador deberemos poder acceder a la página web de la base A. Si se solicita otro recurso, se devolverá un mensaje con el cuerpo vacío (y se verá una página en blanco, sin nada)
 
-### Exercise 3: INFO
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s13-http-2/exercises-03.png)
 
-* **Filename:** P3/Seq-Server.py
+### Exercise 3: info/C
 
-Modify the Seq server for implementing the **INFO command**. The client sends a message with the word **INFO** followed by a sequence. The server will return a **response message** with information about that sequence. This information should be obtained using the **Seq Class**
 
-For **testing the server** we use commands like this, executed from the **Linux's command line**:
-
-```
-printf "INFO AACCGTA" | nc 127.0.0.1 8080
-```
-
-This is what is shown in the **Linux's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-05.png)
-
-And this is what we should get in the **Server's console**:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s11-client-server-4/exercises-06.png)
 
 ### Exercise 4: COMP
 

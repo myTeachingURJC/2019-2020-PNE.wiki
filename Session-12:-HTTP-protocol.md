@@ -591,7 +591,12 @@ Try to connect from the Browser. What happens? Could you see the web page? (is t
 
 ### Exercise 3
 
-TODO: Change the Content-length: ....
+* **Filename**: Session-12/we-server-Ex3.py
+* **Description**: It is the web-server-2.py server, modified so that the **Content-Length** header has the value: **5**
+
+When you connect from the browser without any change in the Content-Length you will see the Green server... but What happens when you modify the Content-Length?
+
+Test it with the curl command. Could you see the HTML message?
 
 ### Exercise 4
 

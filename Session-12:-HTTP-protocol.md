@@ -282,7 +282,7 @@ HTTP/1.1 200 OK\n
   * **Content-Length:** It indicates the **total length** of the information sent in the **body** of the response
 * The **body** with the **contents** we are sending to the browser
 
-In our server we will generate a **simple response** in which body we will store the string: "Hello from my first server!"
+In our server we will generate a **simple response** in which body we will store the string: "Hello from my first web server!"
 
 ```python
 import socket
@@ -318,7 +318,7 @@ def process_client(s):
     # Body (content to send)
 
     # -- Let's start with the body
-    body = "Hello from my first server!\n"
+    body = "Hello from my first web server!\n"
 
     # -- Status line: We respond that everything is ok (200 code)
     status_line = "HTTP/1.1 200 OK\n"

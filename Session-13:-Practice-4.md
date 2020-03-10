@@ -27,7 +27,7 @@
 
 The goal of this practice is to develop a **web server** with information about the **four bases**: A, C, T and G. Each base should have **its page**, with the following information: **Name**, **letter**, **chemical formula** and a **link** to the wikipedia URL with **more information**. In addition, each page will be in a **different color**. This table describe the **names** of the resources (path) for getting the web pages
 
-| Resource     | html page | Description |
+| Resource     | html File | Description |
 |--------------|-----------|-------------|
 | **/info/A**  | A.html    |  Information about the Adenine base. Color: lightgreen |
 | **/info/C**  | C.html    |  Information about the Cytosine base. Color: yellow |

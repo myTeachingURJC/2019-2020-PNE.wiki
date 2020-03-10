@@ -86,7 +86,7 @@ The client receive the **html content** and shows it on the screen
 
 ## HTTP messages
 
-There are two types of messages in HTTP: **Request** and **response**. They both have the **same format**: They consist of **Lines in plain text** (strings) separated by the **special characters** '\n' and '\r'
+There are two types of messages in HTTP: **Request** and **response**. They both have the **same format**: They consist of **Lines in plain text** (strings) separated by the **special character** '\n'
 
 The lines are divided into two parts: the **heather** and the **body**. There is a **blank line** for separating both elements
 

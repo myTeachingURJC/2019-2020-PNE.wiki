@@ -22,7 +22,7 @@
 # Students 
 * [Enrique Feito Casares](https://github.com/by3nrique) (P0: 🥇)
 * [Martina López González](https://github.com/MartinaLopez27)
-* [Ferran García Torres](https://github.com/ferran-garcia)  
+* [Ferran García Torres](https://github.com/ferran-garcia)  (+1)
 * [Lorena Aznaran Alcantara](https://github.com/lcaznaran)
 * [Costa Diaz Sanchez](https://github.com/costita)
 * [Mario Torrego García](https://github.com/mtorrego)

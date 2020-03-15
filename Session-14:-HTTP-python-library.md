@@ -163,7 +163,7 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
         httpd.server_close()
 
 ```
-We should create a **Class** derived from the **http.server.BaseHTTPRequestHandler** base Class. For attending the GET request message, we should implement the **do_GET** method. This method will be called whenever there is a GET request from the client. In this example we are just printing a message on the console
+We should create a **Class** derived from the **http.server.BaseHTTPRequestHandler** base Class. For attending the GET request message, we should implement the **do_GET** method. This method will be called whenever there is a **GET request** from the client. In this example we are just **printing a message** on the console
 
 Notice that we are **not processing** the client **requests**. And we are not generating any **response message**. For the later reason the browser will show us an **error message**
 

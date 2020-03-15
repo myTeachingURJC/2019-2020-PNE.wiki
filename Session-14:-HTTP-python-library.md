@@ -181,7 +181,7 @@ In our console there should appear the message: **GET received!** (many times, b
 
 ## Webserver 2-2: Getting information from the request message
 
-As our **TestHandler** is derived from the Base class BaseHTTPRequestHandler, it inheritates all its properties and methods. You can find all the properties and method in the [http.server documentation](https://docs.python.org/3/library/http.server.html#module-http.server) (Check it!!)
+As our **TestHandler** is derived from the Base class **BaseHTTPRequestHandler**, it inheritates all its properties and methods. You can find all the properties and method in the [http.server documentation](https://docs.python.org/3/library/http.server.html#module-http.server) (Check it!!)
 
 In this example we will print the following properties:
 

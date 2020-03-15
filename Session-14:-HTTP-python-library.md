@@ -77,7 +77,10 @@ import http.server
 import socketserver
 
 # Define the Server's port
-PORT = 8000
+PORT = 8080
+
+# -- This is for preventing the error: "Port already in use"
+socketserver.TCPServer.allow_reuse_address = True
 
 # -- Use the http.server Handler
 Handler = http.server.SimpleHTTPRequestHandler
@@ -89,10 +92,14 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
 
     # -- Main loop: Attend the client. Whenever there is a new
     # -- clint, the handler is called
-    httpd.serve_forever()
+    try:
+        httpd.serve_forever()
+    except KeyboardInterrupt:
+        print("Server Stopped!")
+        exit()
 ```
 
-Initially a server socket is created, bound to our IP and port and changed to the listen mode. Then, **serve_forever()** method is called. It makes the server waits until a client is connected. When it happens, the handler function is called. 
+Initially a **server socket** is created, bound to our **IP** and **port** and changed to the **listen mode**. Then, **serve_forever()** method is called. It makes the server wait until a client is connected. When it happens, the **handler function** is called. 
 
 * **Execute** it from pycharm. It should work exactly the same as the previous example
 

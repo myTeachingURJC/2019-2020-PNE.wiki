@@ -63,43 +63,6 @@ The server is showing the **index.html** (that is our main web page). You should
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-05.gif)
 
-## Exercise 1: linked servers
-
-* Modify the **index.html** file for adding your **name**, your **IP address** and your row number
-* **Add two links** in your **main page**: one to the server's of the classmate located at your **right**, and another to the one located on your left, following this scheme:
-
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/src/class-01.svg?sanitize=true)
- 
-You can use the following template for the **index.html** page
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Linked Servers</title>
-</head>
-<body style="background-color: tomato">
-  <h1>Your-name page</h1>
-  <h2>IP: 192.168.124.41</h2>
-  <h2>Row: 3</h2>
-<p>Click on the page you want to access</p>
-<a href="green.html">[Green page]</a>
-<a href="blue.html">[Blue page]</a>
-<a href="pink.html">[Pink page]</a>
-  <br><br>
-<a href="">[PREV]</a>
-<a href="">[NEXT]</a>
-</body>
-</html>
-```
-
-This page looks like this (you can change the background color if you want)
-
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-03.png)
-
-When all the servers are linked, we have created our own small **world wide web**: html documents located in different machines and linked one to each other
-
 # Web Server 1: Using the http.server handler
 
 This is our first version of the web server using the **http.server** module. [Here you can find all the documentation of the http.server module](https://docs.python.org/3/library/http.server.html#module-http.server)

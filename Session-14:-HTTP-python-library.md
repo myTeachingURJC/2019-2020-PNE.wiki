@@ -197,7 +197,10 @@ import socketserver
 import termcolor
 
 # Define the Server's port
-PORT = 8003
+PORT = 8080
+
+# -- This is for preventing the error: "Port already in use"
+socketserver.TCPServer.allow_reuse_address = True
 
 
 # Class with our Handler. It is a called derived from BaseHTTPRequestHandler
@@ -245,14 +248,11 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
         print("")
         print("Stoped by the user")
         httpd.server_close()
-
-print("")
-print("Server Stopped")
 ```
 
 * **Execute** the new web server and connects from the browser. Check your **console messages**:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-06.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-08.png)
 
 ## Webserver 2-3: Generating the response message
 

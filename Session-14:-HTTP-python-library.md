@@ -172,7 +172,7 @@ We have also **improved** how the server is **stopped**: whenever the **control-
 * Type the code in the **webserver2-1.py** file and execute it
 * In the server you should see an error like this:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-04.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-06.png)
 
 In our console there should appear the message: **GET received!** (many times, because as the browser is not getting any response from the server, it is sending the request message many times)
 

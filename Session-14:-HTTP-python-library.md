@@ -24,7 +24,7 @@
 
 # Introduction
 
-Python includes an [HTTP module](https://docs.python.org/3/library/http.html) for implementing both HTTP **clients** and **servers** very **easily**. In the previous week we learnt how to implement them from sockets. We did it this way for you to learn how the **socket mechanism** worked. Now that you know how they work, we will focus on programming the server using the *HTTP module**. This is the module that we will use from now on.
+Python includes an [HTTP module](https://docs.python.org/3/library/http.html) for implementing both HTTP **clients** and **servers** very **easily**. In the previous week we learnt how to implement them from sockets. We did it this way for you to learn how the **socket mechanism** worked. Now that you know how they work, we will focus on programming the server using the **HTTP module**. This is the module that we will use from now on.
 
 We will follow a **top-down** approach: starting with the **fully-working server** provided by the **http module**. Then we will focused on the **internal details** for implementing our own servers
 

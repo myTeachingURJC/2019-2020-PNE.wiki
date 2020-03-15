@@ -118,7 +118,11 @@ import http.server
 import socketserver
 
 # Define the Server's port
-PORT = 8002
+PORT = 8080
+
+
+# -- This is for preventing the error: "Port already in use"
+socketserver.TCPServer.allow_reuse_address = True
 
 
 # Class with our Handler. It is a called derived from BaseHTTPRequestHandler
@@ -158,8 +162,6 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
         print("Stopped by the user")
         httpd.server_close()
 
-print("")
-print("Server Stopped")
 ```
 We should create a **Class** derived from the **http.server.BaseHTTPRequestHandler** base Class. For attending the GET request message, we should implement the **do_GET** method. This method will be called whenever there is a GET request from the client. In this example we are just printing a message on the console
 

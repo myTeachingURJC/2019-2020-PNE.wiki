@@ -61,7 +61,7 @@ python -m http.server 8080
 
 The server is showing the **index.html** (that is our main web page). You should be able to **navigate** to the other pages, just **clicking on the links**
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-02.gif)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-05.gif)
 
 ## Exercise 1: linked servers
 

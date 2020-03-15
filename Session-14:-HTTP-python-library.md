@@ -98,7 +98,7 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
         httpd.serve_forever()
     except KeyboardInterrupt:
         print("Server Stopped!")
-        exit()
+        httpd.server_close()
 ```
 
 Initially a **server socket** is created, bound to our **IP** and **port** and changed to the **listen mode**. Then, **serve_forever()** method is called. It makes the server wait until a client is connected. When it happens, the **handler function** is called. 

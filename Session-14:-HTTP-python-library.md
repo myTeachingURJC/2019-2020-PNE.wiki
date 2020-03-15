@@ -11,7 +11,8 @@
 ## Contents
 
 * [Introduction](#introduction)  
-* [HTTP module web server](#http-module-web-server)
+* [HTTP module web server](#http-module-web-server)  
+* [Web Server 1: Using the httpserver handler](#web-server-1-using-the-httpserver-handler)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

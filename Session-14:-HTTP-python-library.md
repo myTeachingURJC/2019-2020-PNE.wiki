@@ -57,7 +57,7 @@ python -m http.server 8080
 
 * It will launch the **web server**. Go to the browser and open this page: **http://localhost:8000**. This other URLs are equivalent: **http://0.0.0.0:8000/**, **http://your-IP:8000**. You should see something like this:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-04.png)
 
 The server is showing the **index.html** (that is our main web page). You should be able to **navigate** to the other pages, just **clicking on the links**
 

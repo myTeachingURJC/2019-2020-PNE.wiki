@@ -15,6 +15,7 @@
 * [Web Server 1: Using the httpserver handler](#web-server-1-using-the-httpserver-handler)  
 * [Web Server 2: Implementing our own handler](#web-server-2-implementing-our-own-handler)  
   * [WebServer 2-1: Detecting get requests](#webserver-2-1-detecting-get-requests)  
+  * [WebServer 2-2: Getting information from the request message)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

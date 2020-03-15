@@ -56,7 +56,7 @@ python -m http.server 8080
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-03.png)
 
 
-* It will launch the **web server**. Go to the browser and open this page: **http://localhost:8000**. This other URLs are equivalent: **http://0.0.0.0:8000/**, **http://your-IP:8000**. You should see something like this:
+* It will launch the **web server**. Go to the browser and open this page: **http://localhost:8080**. This other URLs are equivalent: **http://0.0.0.0:8080/**, **http://your-IP:8080** and **http://127.0.0.1:8080**. You should see something like this:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-04.png)
 

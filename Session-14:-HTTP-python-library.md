@@ -273,7 +273,10 @@ import socketserver
 import termcolor
 
 # Define the Server's port
-PORT = 8000
+PORT = 8080
+
+# -- This is for preventing the error: "Port already in use"
+socketserver.TCPServer.allow_reuse_address = True
 
 
 # Class with our Handler. It is a called derived from BaseHTTPRequestHandler
@@ -300,13 +303,13 @@ class TestHandler(http.server.BaseHTTPRequestHandler):
 
         # Define the content-type header:
         self.send_header('Content-Type', 'text/plain')
-        self.send_header('Content-Length', len(str.encode(contents)))
+        self.send_header('Content-Length', len(contents.encode()))
 
         # The header is finished
         self.end_headers()
 
         # Send the response message
-        self.wfile.write(str.encode(contents))
+        self.wfile.write(contents.encode())
 
         return
 
@@ -330,9 +333,6 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
         print("")
         print("Stoped by the user")
         httpd.server_close()
-
-print("")
-print("Server Stopped")
 ```
 
 * **Run the server**. Now the browser should display the **following message**:

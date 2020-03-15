@@ -189,7 +189,7 @@ In this example we will print the following properties:
 * **self.command**: The command that the clients is invoking. It should be always **GET** as we are inside the do_GET() method
 * **self.path**: It contains the resource that the client is asking for
 
-This is the new web server:
+This is the **new web server**:
 
 ```python
 import http.server

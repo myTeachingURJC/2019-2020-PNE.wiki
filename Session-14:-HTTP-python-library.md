@@ -38,7 +38,11 @@ The **HTTP module** includes a fully working web server. Let's test it
   * [green.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/green.html)
   * [blue.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/blue.html)
   * [pink.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/pink.html)
-* Select the Session-14 folder. Right-click on it and chose the **Open in terminal** entry
+* Select the **Session-14** folder
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-01.png)
+
+* Right-click on it and chose the **Open in terminal** entry
 * From that terminal **execute** the following command:
 ```
 python -m http.server 8080

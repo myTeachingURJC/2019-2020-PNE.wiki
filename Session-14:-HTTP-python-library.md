@@ -337,11 +337,11 @@ print("Server Stopped")
 
 * **Run the server**. Now the browser should display the **following message**:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-07.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-10.png)
 
 And this is what you get in the **pycharm** console:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-08.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-09.png)
 
 # Debugging the HTTP protocol
 

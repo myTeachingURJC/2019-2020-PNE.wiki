@@ -10,6 +10,7 @@
 
 ## Contents
 
+* [Introduction](#introduction)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

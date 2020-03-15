@@ -51,9 +51,7 @@ The **HTTP module** includes a fully working web server. Let's test it
 python -m http.server 8080
 ```
 
-
-
-
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-03.png)
 
 
 * It will launch the **web server**. Go to the browser and open this page: **http://localhost:8000**. This other URLs are equivalent: **http://0.0.0.0:8000/**, **http://your-IP:8000**. You should see something like this:

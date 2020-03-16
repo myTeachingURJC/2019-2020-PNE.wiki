@@ -22,7 +22,6 @@
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)
   * [Exercise 3](#exercise-3)  
-  * [Exercise 4](#exercise-4)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)
@@ -391,12 +390,10 @@ and this is what is shown when **any other page** different than the main page i
 
 In this **animation** you can see how it should behave:
 
-
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-03.gif)
 
 ### Exercise 3
 
-
-### Exercise 4
 
 ## END of the session
 

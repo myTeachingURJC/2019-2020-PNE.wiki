@@ -18,7 +18,6 @@
   * [WebServer 2-2: Getting information from the request message](#webserver-2-2-getting-information-from-the-request-message) 
   * [Webserver 2-3: Generating the response message](#webserver-2-3-generating-the-response-message) 
 * [Debugging the HTTP protocol](#debugging-the-http-protocol)  
-* TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  
   * [Exercise 2](#exercise-2)

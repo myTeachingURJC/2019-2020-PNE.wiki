@@ -399,7 +399,7 @@ In this **animation** you can see how it should behave:
 
 This is an **example** of how the server should behave:
 
-
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-04.gif)
 
 ## END of the session
 

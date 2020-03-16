@@ -373,7 +373,7 @@ All the exercises and experiments performed during this session should be stored
 
 ### Exercise 1
 
-* **Filename**: Session-14/mywebserver-01.py
+* **Filename**: Session-14/webserver-EX01.py
 * **Description**: Program a server, based on **webserver4.py** that **only** has a **main page** (/ resource). If the client request this resource, the server sends the content: **"Welcome to my server"**. But if any other resource is requested, the server should display and error message: **"Resource not available"**
 
 This is what you should see when the **main page** is requested:
@@ -385,6 +385,13 @@ and this is what is shown when **any other page** different than the main page i
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-02.png)
 
 ### Exercise 2
+
+* **Filename**: Session-14/webserver-EX02.py
+* **Description**: Modify the previous server so that the main page returned is the index.hmtl from a file. Notice that now there are two ways for reaching the main page: **localhost:8080** and **localhost:8080/index.html**. Both URLs should return the index.html HTML file. If a different resource than the main page is request, the **Error.html** page should be return (this file was proposed as an exercise in Practice 4)
+
+In this **animation** you can see how it should behave:
+
+
 
 ### Exercise 3
 

@@ -394,6 +394,12 @@ In this **animation** you can see how it should behave:
 
 ### Exercise 3
 
+* **Filename**: Session-14/webserver-EX03.py
+* **Description**: Modify the previous server so that **any resource** requested from the server is treated as a **file**. For example, the URL: **localhost:8080/myfile.html** means that the server will open the the file **myfile.html** and send it to the client. If the requested file is not available on the server, the Error.html page is sent. Use the **Path** object from the **pathlib** python module for opening the files. You will have to catch the **FileNotFoundError** exemption for knowing if the requested file exist or not
+
+This is an **example** of how the server should behave:
+
+
 
 ## END of the session
 

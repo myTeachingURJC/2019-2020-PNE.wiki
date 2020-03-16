@@ -349,10 +349,12 @@ And this is what you get in the **pycharm** console:
 The servers are sometimes **hard to debug**. Maybe one of our server is not working fine, but we do not know why. The browsers have tools for helping the **developers** to understand what is going wrong. We will learn how to use the Firefox's **developer toools**. Although I will use Firefox in the examples, the Chrome browser has also very similar tools
 
 * **Run** the previous web server
-* Open a new tab
-* click on the top-right menu and select the entry webdeveloper/network
-* Connect to the server: localhost:8000 (or the port you have configured)
+* Go to the Browser
+* click on the **top-right menu** and select the entry **webdeveloper/network**
+* Connect to the server: localhost:8080
 * You will see all the **requests** done by the browser, and their **status codes**
+
+In this **animation** you can see the process.
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-09.png)
 

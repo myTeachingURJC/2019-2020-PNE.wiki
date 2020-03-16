@@ -364,9 +364,9 @@ In this example we see that the browser has sent **two request messages**. The f
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-12.png)
 
-* **Clicking** on the first request will give you **more information** about the response and request messages interchanged:
+* **Clicking** on the first request will give you **more information** about the **response** and **request messages** interchanged:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-10.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-13.png)
 
 # Exercise 2
 

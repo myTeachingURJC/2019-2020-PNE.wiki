@@ -354,9 +354,15 @@ The servers are sometimes **hard to debug**. Maybe one of our server is not work
 * Connect to the server: localhost:8080
 * You will see all the **requests** done by the browser, and their **status codes**
 
-In this **animation** you can see the process.
+In this **animation** you can see the process:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-09.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-11.gif)
+
+In the lower panel you will see all the **requests** sent by the **browser**. This appear on the bottom by default, but it can be placed anywhere. Maybe you will see it on your right
+
+In this example we see that the browser has sent **two request messages**. The first one is the **main page** (resoruce /) with an **Status code** of **200**: everything went ok. The second one is the [favicon.icon](https://en.wikipedia.org/wiki/Favicon). It is an optional small icon displayed on the browser's tab. As our server is not sending it to the browser, a **404 Status code** is obtained (not found)
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-12.png)
 
 * **Clicking** on the first request will give you **more information** about the response and request messages interchanged:
 

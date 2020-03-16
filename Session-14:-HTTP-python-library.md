@@ -376,6 +376,13 @@ All the exercises and experiments performed during this session should be stored
 * **Filename**: Session-14/mywebserver-01.py
 * **Description**: Program a server, based on **webserver4.py** that **only** has a **main page** (/ resource). If the client request this resource, the server sends the content: **"Welcome to my server"**. But if any other resource is requested, the server should display and error message: **"Resource not available"**
 
+This is what you should see when the **main page** is requested:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-01.png)
+
+and this is what is shown when **any other page** different than the main page is requested:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-02.png)
 
 ### Exercise 2
 

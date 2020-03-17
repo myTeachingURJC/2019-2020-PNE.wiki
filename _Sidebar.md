@@ -25,9 +25,9 @@
 [S12: HTTP protocol-1](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-12:-HTTP-protocol)  
 [S13: HTTP protocol-2](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-13:-Practice-4)  
 
-### Practice 5
+### P5: Bases2 Web Server
 [S14: HTTP module](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-14:-HTTP-python-library)  
-[S15: HTTP module]  
+[S15: HTTP module](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-15:-Practice-5)  
 
 ### Practice 6
 [S16: HTML forms]  

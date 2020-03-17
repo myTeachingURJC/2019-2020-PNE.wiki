@@ -175,6 +175,8 @@ We have also **improved** how the server is **stopped**: whenever the **control-
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-06.png)
 
+**NOTE**: If you still see the previous yellow page is due to the browser has stored it into its cache memory. Just click on the reload button (or press F5). It will send a new request message to the server
+
 In our console there should appear the message: **GET received!** (many times, because as the browser is not getting any response from the server, it is sending the request message many times)
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/intro-07.png)

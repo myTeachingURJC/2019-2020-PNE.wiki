@@ -25,7 +25,7 @@
 
 ## Introduction
 
-The goal of this practice is to develop a the same **web server** that we did in practice 4, but using the **HTTP python module** instead of raw sockets. It should also treat **all the resources** requested as **HTML files**, so that the server can be feed with more data just by including more HTML files, and without having to modify the code 
+The goal of this practice is to develop the same **web server** as the one of the practice 4, but using the **HTTP python module** instead of raw sockets. It should also treat **all the resources** requested as **HTML files**, so that the server can be fed with more data just by including more HTML files, and without having to modify the code 
 
 with information about the **four bases**: A, C, T and G. Each base should have **its page**, with the following information: **Name**, **letter**, **chemical formula** and a **link** to the wikipedia URL with **more information**. In addition, each page will be in a **different color**. This table describe the **names** of the resources (path) for getting the web pages
 

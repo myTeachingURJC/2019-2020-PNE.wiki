@@ -61,6 +61,8 @@ Implement the server. Use the same HTML files from the practice 4, with small mo
 
 In this **animation** you can see it working:
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s15-http-module-2/exercise-01.gif)
+
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

@@ -5,7 +5,8 @@
 * **Time**: 2h
 * **Date**: Tuesday, March-24th-2020
 * **Goals**:
-  * 
+  * Learn how to send information form the Client to the server
+  * Design our first HTML forms
 
 ## Contents
 

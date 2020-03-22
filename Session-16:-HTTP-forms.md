@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s16-http-forms/Cover/Cover.png)
 
 # Session 16: HTTP forms
 

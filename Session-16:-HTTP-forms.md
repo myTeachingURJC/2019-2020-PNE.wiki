@@ -11,6 +11,7 @@
 ## Contents
 
 * [Introduction](#introduction)  
+* [Our first form](#our-first-form)
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

@@ -30,7 +30,7 @@
 [S15: HTTP module](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-15:-Practice-5)  
 
 ### Practice 6
-[S16: HTML forms]  
+[S16: HTML forms](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-16:-HTTP-forms)  
 [S17: HTML forms]  
 
 ### Practice 7

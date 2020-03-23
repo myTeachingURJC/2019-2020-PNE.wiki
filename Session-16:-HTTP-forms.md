@@ -12,6 +12,7 @@
 
 * [Introduction](#introduction)  
 * [Our first form](#our-first-form)
+* [Happy Server](#happy-web-server)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1](#exercise-1)  

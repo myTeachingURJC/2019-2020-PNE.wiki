@@ -229,8 +229,8 @@ Modify the echo server for including a **check button**. When it is checked, the
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 13 checked!
-* [ ] Your working repo contains the **Session-14 Folder** with the following files:
+* [ ] You have all the items of the session 15 checked!
+* [ ] Your working repo contains the **Session-16 Folder** with the following files:
   * [ ] form-server1.py
   * [ ] form-1.html
   * [ ] form-2.html

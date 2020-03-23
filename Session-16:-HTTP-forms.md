@@ -226,44 +226,6 @@ Modify the echo server for including a **check button**. When it is checked, the
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-08.gif)
 
-
-
-
-## Exercises
-
-All the exercises and experiments performed during this session should be stored in the **Session-14 folder**
-
-### Exercise 1
-
-* **Filename**: Session-14/webserver-EX01.py
-* **Description**: Program a server, based on **webserver4.py** that **only** has a **main page** (/ resource). If the client request this resource, the server sends the content: **"Welcome to my server"**. But if any other resource is requested, the server should display and error message: **"Resource not available"**
-
-This is what you should see when the **main page** is requested:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-01.png)
-
-and this is what is shown when **any other page** different than the main page is requested:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-02.png)
-
-### Exercise 2
-
-* **Filename**: Session-14/webserver-EX02.py
-* **Description**: Modify the previous server so that the main page returned is the index.hmtl from a file. Notice that now there are two ways for reaching the main page: **localhost:8080** and **localhost:8080/index.html**. Both URLs should return the index.html HTML file. If a different resource than the main page is request, the **Error.html** page should be return (this file was proposed as an exercise in Practice 4)
-
-In this **animation** you can see how it should behave:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-03.gif)
-
-### Exercise 3
-
-* **Filename**: Session-14/webserver-EX03.py
-* **Description**: Modify the previous server so that **any resource** requested from the server is treated as a **file**. For example, the URL: **localhost:8080/myfile.html** means that the server will open the the file **myfile.html** and send it to the client. If the requested file is not available on the server, the Error.html page is sent. Use the **Path** object from the **pathlib** python module for opening the files. You will have to catch the **FileNotFoundError** exemption for knowing if the requested file exist or not
-
-This is an **example** of how the server should behave:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s14-http-module-1/Exercise-04.gif)
-
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

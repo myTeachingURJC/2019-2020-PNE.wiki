@@ -15,7 +15,7 @@
 * [Happy Server](#happy-web-server)  
 * [Type of inputs](#type-of-inputs)  
 * [Exercises](#exercises)
-  * [Exercise 1](#exercise-1)  
+  * [Exercise 1: Echo server](#exercise-1-echo-server)  
   * [Exercise 2](#exercise-2)
   * [Exercise 3](#exercise-3)  
 * [End of the session](#end-of-the-session)

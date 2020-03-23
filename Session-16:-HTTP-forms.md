@@ -196,12 +196,11 @@ There are many different type of **inputs elements** you can use in your **forms
   </body>
 </html>
 ```
-
-This is how the looks like in the **browser**:
+Save it in the **form-2.html** file and test it in the Brower. This how it should look:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-05.png)
 
-In this **animated gif** you can see how the work:
+In this **animated gif** you can see how it works:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-06.gif)
 

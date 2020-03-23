@@ -231,18 +231,14 @@ The session is finished. Make sure, during this week, that everything in this li
 
 * [ ] You have all the items of the session 13 checked!
 * [ ] Your working repo contains the **Session-14 Folder** with the following files:
-  * [ ] webserver1.py
-  * [ ] webserver2.py
-  * [ ] webserver3.py
-  * [ ] webserver4.py
-  * [ ] webserver-EX01.py
-  * [ ] webserver-EX02.py
-  * [ ] webserver-EX03.py
-  * [ ] blue.html
+  * [ ] form-server1.py
+  * [ ] form-1.html
+  * [ ] form-2.html
+  * [ ] echo-server-EX01.py
+  * [ ] form-EX01.html
   * [ ] Error.html
-  * [ ] green.html
-  * [ ] index.html
-  * [ ] pink.html
+  * [ ] echo-server-EX02.py
+  * [ ] form-EX02.html
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

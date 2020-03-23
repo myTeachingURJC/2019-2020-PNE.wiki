@@ -26,6 +26,8 @@
 
 The **clients** can **request** resources from a web server, but also **submit data** to them. For sending information from the client to the server we use the **html forms**
 
+All the examples of this session should be stored in the **Session-16** Folder
+
 # Our first form
 
 Let's create our first simple form: Just a **text box** with a submit button. We will use it to send a **text message** to our **echo server**. This is the HTML code:
@@ -46,6 +48,8 @@ Let's create our first simple form: Just a **text box** with a submit button. We
   </body>
 </html>
 ```
+
+Write the HTML in the **form-1.html** file
 
 If you **open** it in the **browser** you will see:
 

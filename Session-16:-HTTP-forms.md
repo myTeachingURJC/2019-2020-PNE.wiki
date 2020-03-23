@@ -74,9 +74,14 @@ Let's write a **web server** that always response with the **same page**, regard
 import http.server
 import socketserver
 import termcolor
+from pathlib import Path
 
 # Define the Server's port
-PORT = 8001
+PORT = 8080
+
+
+# -- This is for preventing the error: "Port already in use"
+socketserver.TCPServer.allow_reuse_address = True
 
 
 # Class with our Handler. It is a called derived from BaseHTTPRequestHandler
@@ -91,8 +96,8 @@ class TestHandler(http.server.BaseHTTPRequestHandler):
         termcolor.cprint(self.requestline, 'green')
 
         # Open the form1.html file
-        f = open("form1.html", 'r')
-        contents = f.read()
+        # Read the index from the file
+        contents = Path('form-1.html').read_text()
 
         # Generating the response message
         self.send_response(200)  # -- Status line: OK!
@@ -129,11 +134,8 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
         print("")
         print("Stoped by the user")
         httpd.server_close()
-
-print("")
-print("Server Stopped")
 ```
-* **Write** the previous html page in the **form1.html** file, in the **session-15** folder
+
 * **Run** the server and try with the Browser
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-04.gif)

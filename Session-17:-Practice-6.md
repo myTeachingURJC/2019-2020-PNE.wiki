@@ -5,7 +5,8 @@
 * **Time**: 2h
 * **Date**: Wednesday, March-25th-2020
 * **Goals**:
-  * 
+  * Practicing with forms
+  * Practicing with servers
 
 ## Contents
 
@@ -24,20 +25,33 @@
 
 ## Introduction
 
-The goal of this practice is to develop the same **web server** as the one of the practice 4, but using the **HTTP python module** instead of raw sockets. It should also treat **all the resources** requested as **HTML files**, so that the server can be fed with more data just by including more HTML files, and without having to modify the code 
+The goal of this practice is to develop the second version of the **Seq server** developed in practice 3, but using the **HTTP python module** instead of raw sockets and accessing to its services by means of forms
 
-This table describe the **names** of the resources (path) for getting the web pages. The entry **/filename** means "any filename". You can specify any filename. If the Server has it, it will send it to the client. Otherwise the Error.html page is returned
+This table describe the **names** of the actions and their parameters
 
-| Resource          | html File | Description |
-|-------------------|-----------|-------------|
-| **/info/A.html**  | info/A.html    |  Information about the Adenine base. Color: lightgreen |
-| **/info/C.html**  | info/C.html    |  Information about the Cytosine base. Color: yellow |
-| **/info/G.html**  | info/G.html    |  Information about the Guanine base. Color: ligthblue |
-| **/info/T.html**  | info/T.html    |  Information about the Guanine base. Color: pink |
-| **/**             | index.html|  Main page: index. Color: white |
-| **/index.html**   | index.html|  Main page: index. Color: white |
-| **/filename**     | filename  |  "filename" page if it exist |
-| **/filename**     | Error.html|  Error page, if "filename" does not exist |
+| Service name | Action | Argument |Response message | Description |
+|--------------|--------|---------|-----------------|-------------|
+| **PING**     | ping   |  none   | See exercise 1  | Ping service for testing if the server is alive of not |
+| **GET**          | "GET n"         | n: 0-4  | A sequence      | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
+| **INFO**         | "INFO seq"      | seq: A sequence |  See format below | Get information about the given sequence: total length, number of bases and their percentages |
+| **COMP**         | "COMP seq"     | seq: A sequene | The complement sequence | Calculate the complement of the given sequence |
+| **REV**          | "REV seq"      | seq: A sequence | The reverse sequence | Calculate the reverse of the given sequence |
+| **GENE**         | "GENE name"    | Gene name. See format below | The sequence of the gene |  Get the complete sequence of the given GENE |
+
+The response message returned by the **INFO** service should be like this example:
+
+```
+Sequence: ATAGACCAAACATGAGAGGCT
+Total length: 21
+A: 9 (42.9%)
+C: 4 (19.0%)
+G: 5 (23.8%)
+T: 3 (14.3%)
+```
+
+The names of the genes that are **valid** when calling the **GENE service** are: **U5**, **ADA**, **FRAT1**, **FXN**, **RNU6_269P**
+
+The server will be programmed **step by step**, following the guides given in the **exercises**
 
 ## Exercises
 

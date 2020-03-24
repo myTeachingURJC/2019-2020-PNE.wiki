@@ -13,6 +13,7 @@
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
   * [Exercise 1: Ping](#exercise-1-ping)
+  * [Exercise 2: Get](#exercise-2-get)  
   * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)

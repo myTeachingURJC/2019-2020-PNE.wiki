@@ -78,6 +78,17 @@ This is how it should work:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-02.gif)
 
+### Exercise 3: GENE
+
+Extend the previous server for **implementing the gene service**. It should return the requested gene by its name. A **response message** with a page with the gene is generated. It should include a **link** to the **main page**
+
+* **Server Filename**: P6/Seq2-server.py
+* **HTML file**: P6/form-3.html
+ 
+This is how it should work:
+
+![]()
+
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

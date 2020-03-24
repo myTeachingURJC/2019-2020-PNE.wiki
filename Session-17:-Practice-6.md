@@ -12,12 +12,8 @@
 
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
-  * [Exercise 1: A.html](#exercise-1-ahtml)
-  * [Exercise 2: info/A](#exercise-2-infoa)  
-  * [Exercise 3: info/C](#exercise-3-infoc)  
-  * [Exercise 4: info/G and info/T](#exercise-4-infog-and-infot)  
-  * [Exercise 5: Error](#exercise-5-error)  
-  * [Exercise 6: Index.html](#exercise-6-indexhtml)
+  * [Exercise 1: Ping](#exercise-1-ping)
+  * TODO
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

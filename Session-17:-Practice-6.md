@@ -100,15 +100,14 @@ This is how it should work:
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 14 checked!
-* [ ] Your working repo contains the **P5 Folder** with the following files:
-  * [ ] info/A.html
-  * [ ] info/C.html
-  * [ ] info/G.html
-  * [ ] info/T.html
+* [ ] You have all the items of the session 16 checked!
+* [ ] Your working repo contains the **P6 Folder** with the following files:
+  * [ ] Seq2-server.py
   * [ ] Error.html
-  * [ ] index.html
-  * [ ] Bases2-webserver.py
+  * [ ] form-1.html
+  * [ ] form-2 html
+  * [ ] form-3 html
+  * [ ] form-4 html
 * [ ] All the previous files have been pushed to your remote Github repo
 
 # Author

@@ -31,7 +31,7 @@
 
 ### P6: Seq2 Server
 [S16: HTML forms](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-16:-HTTP-forms)  
-[S17: HTML forms]  
+[S17: HTML forms](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-17:-Practice-6)  
 
 ### Practice 7
 [S18: JSON and API REST]  

@@ -30,10 +30,11 @@ This table describe the **names** of the actions and their parameters
 |--------------|--------|---------|-----------------|-------------|
 | **PING**     | ping   |  none   | OK. See exercise 1  | Ping service for testing if the server is alive of not |
 | **GET**      | get    | n: 0-4  | A sequence. See exercise 2 | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
+| **GENE**     | gene   | name: U5, ADA, FRAT1, RNU6_269P, FXN | The sequence of the gene. See exercise 3 |  Get the complete sequence of the given GENE |
 | **INFO**         | "INFO seq"      | seq: A sequence |  See format below | Get information about the given sequence: total length, number of bases and their percentages |
 | **COMP**         | "COMP seq"     | seq: A sequene | The complement sequence | Calculate the complement of the given sequence |
 | **REV**          | "REV seq"      | seq: A sequence | The reverse sequence | Calculate the reverse of the given sequence |
-| **GENE**         | "GENE name"    | Gene name. See format below | The sequence of the gene |  Get the complete sequence of the given GENE |
+
 
 The response message returned by the **INFO** service should be like this example:
 

@@ -55,10 +55,14 @@ As always, we will develop this server **step by step**, in the **Seq2-server.py
 
 ### Exercise 1: PING
 
+Implement the ping service
+
 * **Server Filename**: P6/Seq2-server.py
 * **HTML file**: P6/form-1.html
  
 In this **animation** you can see it working:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-01.gif)
 
 ## END of the session
 

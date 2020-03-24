@@ -31,7 +31,7 @@ This table describe the **names** of the actions and their parameters
 
 | Service name | Action | Argument |Response message | Description |
 |--------------|--------|---------|-----------------|-------------|
-| **PING**     | ping   |  none   | See exercise 1  | Ping service for testing if the server is alive of not |
+| **PING**     | ping   |  none   | OK. See exercise 1  | Ping service for testing if the server is alive of not |
 | **GET**          | "GET n"         | n: 0-4  | A sequence      | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
 | **INFO**         | "INFO seq"      | seq: A sequence |  See format below | Get information about the given sequence: total length, number of bases and their percentages |
 | **COMP**         | "COMP seq"     | seq: A sequene | The complement sequence | Calculate the complement of the given sequence |

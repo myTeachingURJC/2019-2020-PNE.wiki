@@ -55,26 +55,14 @@ The server will be programmed **step by step**, following the guides given in th
 
 ## Exercises
 
-**NOTE**: This webserver is extremely easy if you already have finished the server from the Practice 4 and the exercises of the Session 14
+As always, we will develop this server **step by step**, in the **Seq2-server.py** file. It will be extended in every exercise (but working on the same file)
 
-For making it works, you only have to change **small things** and **pay attention** to the details 
+### Exercise 1: PING
 
-### Exercise 1: A.html
-
-Implement the server. Use the same HTML files from the practice 4, with small modifications for working ok on this server. The A,C, T and G HTML pages are store into the P5/info/ folder
-
-* **Server Filename**: P5/Bases2-webserver.py
-* **HTML files**: 
-  * P5/index.html
-  * P5/Error.html
-  * P5/info/A.html
-  * P5/info/C.html
-  * P5/info/T.html
-  * P5/info/G.html
-
+* **Server Filename**: P6/Seq2-server.py
+* **HTML file**: P6/form-1.html
+ 
 In this **animation** you can see it working:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s15-http-module-2/exercise-01.gif)
 
 ## END of the session
 

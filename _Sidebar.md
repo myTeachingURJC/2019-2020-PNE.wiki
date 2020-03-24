@@ -29,7 +29,7 @@
 [S14: HTTP module](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-14:-HTTP-python-library)  
 [S15: HTTP module](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-15:-Practice-5)  
 
-### Practice 6
+### P6: Seq2 Server
 [S16: HTML forms](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-16:-HTTP-forms)  
 [S17: HTML forms]  
 

@@ -87,14 +87,14 @@ This is how it should work:
 
 ### Exercise 4: Operation
 
-Extend the previous server for **implementing the gene service**. It should return the requested gene by its name. A **response message** with a page with the gene is generated. It should include a **link** to the **main page**
+Extend the previous server for **implementing the operation service**. It should return the requested operation on the sequence introduced. There are three operation: Info about the sequence, its complement and its reverse . A **response message** with a page with the results of the operation is generated. It should include a **link** to the **main page**
 
 * **Server Filename**: P6/Seq2-server.py
 * **HTML file**: P6/form-4.html
  
 This is how it should work:
 
-![]()
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-04.gif)
 
 ## END of the session
 

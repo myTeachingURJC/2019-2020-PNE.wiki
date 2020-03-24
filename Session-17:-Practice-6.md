@@ -55,10 +55,11 @@ As always, we will develop this server **step by step**, in the **Seq2-server.py
 
 ### Exercise 1: PING
 
-Implement the ping service
+Implement the ping service in the server. It should return a response message with a page saying that the server es alive. It should include a link to the main page. If a different resource is requeste, and Error web page is returned
 
 * **Server Filename**: P6/Seq2-server.py
 * **HTML file**: P6/form-1.html
+* **HTML file**: P6/Error.html
  
 In this **animation** you can see it working:
 

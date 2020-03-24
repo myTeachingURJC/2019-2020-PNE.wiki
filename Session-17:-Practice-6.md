@@ -65,6 +65,17 @@ In this **animation** you can see it working:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-01.gif)
 
+### Exercise 2: GET
+
+Extend the previous server for **implementing the get service**. It should return the requested sequence (0 - 4). A **response message** with a page with the sequence is generated. It should include a **link** to the **main page**
+
+* **Server Filename**: P6/Seq2-server.py
+* **HTML file**: P6/form-2.html
+ 
+This is how it should work:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-02.gif)
+
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!

@@ -23,7 +23,7 @@
 
 ## Introduction
 
-The goal of this practice is to develop the second version of the **Seq server** developed in practice 3, but using the **HTTP python module** instead of raw sockets and accessing to its services by means of forms
+The goal of this practice is to develop the second version of the **Seq server** developed in practice 3, but using the **HTTP python module** instead of raw sockets and accessing to its services by means of **HTML forms**
 
 This table describe the **names** of the actions and their parameters
 

@@ -224,9 +224,9 @@ for i, num in enumerate(phoneNumbers):
 
 # API Rest
 
-The **web server** were initially created for delivering information for the **humans**. We use the **browser** for **requesting** web pages to the server, and the browser **render** them on the **screen** for the human to read them
+The **web server** were initially created for delivering information for the **humans**. We use the **browser** for **requesting** web pages to the server, and the browser **renders** them on the **screen** for the human to read
 
-But it is also possible to use the **Web servers** for delivering **objects** different than html pages or images to **any application**. This way, the servers offers an special **API** (Aplication Programming Interface) to the applications, that is call **API REST**.  The applications **request** information to the servers using this Interface. The **procotol** used form the communication is **HTTP**
+But it is also possible to use the **Web servers** for delivering **objects** different than html pages or images to **any application**. This way, the servers offers an special **API** (Application Programming Interface) to the applications, that is call **API REST**.  The applications **request** information to the servers using this Interface. The **protocol** used for the communication is **HTTP**
 
 The **response messages** from the server will contain the information in the **JSON format**
 

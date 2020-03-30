@@ -158,6 +158,8 @@ for i, num in enumerate(phoneNumbers):
 
 The **objects** defined with **curly brackets** can also be elements in an **array**. Let's modify our previous example for including additional information on the **type** of phone number. Now, the phone number will have two attributes: the **number** and the **type**
 
+* File: **Session-18/people-3.json**
+
 ```json
 {
     "Firstname": "Troll",
@@ -171,6 +173,8 @@ The **objects** defined with **curly brackets** can also be elements in an **arr
 ```
 
 We **change** the program for **printing** the new information on the console
+
+* File: **Session-18/test-json-3.py**
 
 ```python
 import json

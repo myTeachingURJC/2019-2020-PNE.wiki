@@ -5,7 +5,9 @@
 * **Time**: 2h
 * **Date**: Tuesday, March-31st-2020
 * **Goals**:
-  * 
+  * Learning about JSON
+  * Learning about API REST
+  * Testing our first python program capable of getting remote objects
 
 ## Contents
 

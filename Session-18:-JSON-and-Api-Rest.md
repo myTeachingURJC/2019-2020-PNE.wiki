@@ -12,6 +12,7 @@
 ## Contents
 
 * [Introduction](#introduction)  
+* [JSON Format](#json-format)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1: Echo server](#exercise-1-echo-server)  

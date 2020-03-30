@@ -350,7 +350,7 @@ and this is the **index.html** file:
 
 When the **/listusers** resource is requested, the **JSON file** is sent to the **browser** and we will see this:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-08.png)
 
 ## HTTP.client python library
 

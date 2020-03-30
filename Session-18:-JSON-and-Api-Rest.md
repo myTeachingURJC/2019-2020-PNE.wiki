@@ -233,21 +233,28 @@ The **response messages** from the server will contain the information in the **
 
 ### Our first JSON server
 
-Let's create a **server** with a special **entry point** called **/listusers**. When the client request that resource, the server will return a json file with all the users. For this example, our list will only have one user: the same that we used for the examples 1 to 3 (trollface)
+Let's create a **server** with a special **entry point** called **/listusers**. When the client request that resource, the server will return a **JSON file** with all the users. For this example, our list will only have one user: the same that we used for the examples 1 to 3 (*trollface*)
 
-The **server** is exactly the same than the servers we have been programming so far, but when the /listuser is requested, instead of an html file, what will be returned is the **person.json** file. It will be very important to set the **Content-Type** header to **application/json**
+The **server** is exactly the same than the servers we have been programming so far, but when the **/listuser** is requested, instead of an html file, what will be returned is the **people-3.json** file. It will be very important to set the **Content-Type** header to **application/json**
 
 When the **main page** is requested, the server will return the **index.html** file, with information about its API REST
 
 This is the server's **code**
 
+* File: **Session-18/json-server.py**
+
 ```python
 import http.server
 import socketserver
 import termcolor
+from pathlib import Path
 
 # Define the Server's port
-PORT = 8001
+PORT = 8080
+
+
+# -- This is for preventing the error: "Port already in use"
+socketserver.TCPServer.allow_reuse_address = True
 
 
 # Class with our Handler. It is a called derived from BaseHTTPRequestHandler
@@ -261,33 +268,29 @@ class TestHandler(http.server.BaseHTTPRequestHandler):
         # Print the request line
         termcolor.cprint(self.requestline, 'green')
 
-        # -- Parser the path
+        # -- Parse the path
+        # -- NOTE: self.path already contains the requested resource
         list_resource = self.path.split('?')
         resource = list_resource[0]
 
         if resource == "/":
-            f = open("index.html", 'r')
-            code = 200
             # Read the file
-            contents = f.read()
-
+            contents = Path('index.html').read_text()
             content_type = 'text/html'
-
+            error_code = 200
         elif resource == "/listusers":
-            f = open("person.json", 'r')
-            code = 200
             # Read the file
-            contents = f.read()
+            contents = Path('people-3.json').read_text()
             content_type = 'application/json'
+            error_code = 200
         else:
-            f = open("error.html", 'r')
-            code = 404
             # Read the file
-            contents = f.read()
+            contents = Path('Error.html').read_text()
             content_type = 'text/html'
+            error_code = 404
 
         # Generating the response message
-        self.send_response(code)  # -- Status line: OK!
+        self.send_response(error_code)  # -- Status line: OK!
 
         # Define the content-type header:
         self.send_header('Content-Type', content_type)
@@ -321,14 +324,14 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
         print("")
         print("Stoped by the user")
         httpd.server_close()
-
-print("")
-print("Server Stopped")
-
 ```
-This is the **index.html** file:
+
+and this is the **index.html** file:
+
+* File: **Session-18/index.html**
 
 ```html
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -337,15 +340,15 @@ This is the **index.html** file:
 <body>
     <p>JSON Server. My API REST is: </p>
     <ul>
-        <li>GET listusers</a></li>
-        <p>Get the list of all my users</p>
-        <a href="listusers">Test</a>
+        <li>GET listusers</li>
     </ul>
+    <p>Get the list of all my users</p>
+    <a href="listusers">Test</a>
 </body>
 </html>
 ```
 
-When the **/listusers** resource is requested, the json file is sent to the browser and we will see this:
+When the **/listusers** resource is requested, the **JSON file** is sent to the **browser** and we will see this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-01.png)
 

@@ -222,7 +222,6 @@ for i, num in enumerate(phoneNumbers):
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-07.png)
 
 
-
 # API Rest
 
 The **web server** were initially created for delivering information for the **humans**. We use the **browser** for **requesting** web pages to the server, and the browser **renders** them on the **screen** for the human to read
@@ -351,6 +350,10 @@ and this is the **index.html** file:
 When the **/listusers** resource is requested, the **JSON file** is sent to the **browser** and we will see this:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-08.png)
+
+In this **animation** you can see how it works
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-09.gif)
 
 ## HTTP.client python library
 

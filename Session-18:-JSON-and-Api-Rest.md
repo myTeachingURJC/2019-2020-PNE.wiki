@@ -402,7 +402,9 @@ print(f"CONTENT: {data1}")
 
 **Change** the requested resource to **/listusers** and **execute** the client again. What you get now is:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-03.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-11.png)
+
+You've received the **json file**!
 
 ## Reading the JSON object from the client
 

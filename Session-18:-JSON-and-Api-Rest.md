@@ -482,7 +482,7 @@ Congrats! You've read your first **remote json object**!!
 
 The only way of learning is practicing...
 
-## Exercise 1; JSON File
+## Exercise 1: JSON File
 
 * File: Session-18/people-EX01.json
 * File: Session-18/test-json-EX01.py

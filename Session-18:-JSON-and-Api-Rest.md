@@ -151,7 +151,7 @@ for i, num in enumerate(phoneNumbers):
 ```
 **Run** the program. This is what is shown in the console
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-03.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-06.png)
 
 ### Example 3: Array of objects
 

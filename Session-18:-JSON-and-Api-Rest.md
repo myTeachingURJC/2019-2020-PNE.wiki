@@ -22,6 +22,7 @@
   * [Reading the JSON object from the client](#reading-the-json-object-from-the-client)
 * [Exercises](#exercises)
   * [Exercise 1: JSON file](#exercise-1-json-file)
+  * [Exercise 2: JSON client](#exercise-2-json-client)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

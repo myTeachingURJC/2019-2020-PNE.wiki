@@ -57,7 +57,7 @@ For **viewing** the file just **drag** the .json file from the File manager and 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-04.gif)
 
-## Example 1: Reading the person's info from python
+## Example 1: Reading the people's json file from python
 
 Let's learn how to **read** that information from our **python** programs. We will use the **json python library**
 

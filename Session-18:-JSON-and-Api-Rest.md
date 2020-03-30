@@ -101,7 +101,7 @@ Congrats! You've read your first **JSON file** from python!
 
 The JSON format let us define **arrays** of elements, stored in order. The first element is 0, the second 1, and so on. The arrays are created using the **brackets []**
 
-Let's extend the people-1.json file for adding a new attribute called **phoneNumber**, which  is an **array** of the phone numbers of that person. This information should be stored in the **people-2.json** file
+Let's **extend** the people-1.json file for adding a new attribute called **phoneNumber**, which  is an **array** of the phone numbers of that person. This information should be stored in the **people-2.json** file
 
 ```json
 {
@@ -112,6 +112,8 @@ Let's extend the people-1.json file for adding a new attribute called **phoneNum
 }
 ```
 The phone number 0 is "1111" and the phone number 1 is "2222". Let's change our program for printing the new information. The variable **phoneNumbers** contains the **list of phone numbers**. Using a **for loop** we read all the phone numbers and print them on the console
+
+* **Session-18/test-json-2.py** file
 
 ```python
 import json

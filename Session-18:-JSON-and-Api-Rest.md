@@ -412,30 +412,32 @@ You've received the **json file**!
 Now we are ready for implementing a **client** that connects to the server through its **REST API**. It should read the **JSON data** and print it on the console. We will use as an example the previous server and print the list of users:
 
 ```python
-# -- Example of a client that uses the HTTP.client library
-# -- for requesting a JSON object and printing their
-# -- contents
+
 import http.client
 import json
 import termcolor
 
-PORT = 8001
+PORT = 8080
 SERVER = 'localhost'
 
-print("\nConnecting to server: {}:{}\n".format(SERVER, PORT))
+print(f"\nConnecting to server: {SERVER}:{PORT}\n")
 
 # Connect with the server
 conn = http.client.HTTPConnection(SERVER, PORT)
 
 # -- Send the request message, using the GET method. We are
 # -- requesting the main page (/)
-conn.request("GET", "/listusers")
+try:
+    conn.request("GET", "/listusers")
+except ConnectionRefusedError:
+    print("ERROR! Cannot connect to the Server")
+    exit()
 
 # -- Read the response message from the server
 r1 = conn.getresponse()
 
 # -- Print the status line
-print("Response received!: {} {}\n".format(r1.status, r1.reason))
+print(f"Response received!: {r1.status} {r1.reason}\n")
 
 # -- Read the response's body
 data1 = r1.read().decode("utf-8")
@@ -470,12 +472,11 @@ for i, num in enumerate(phoneNumbers):
     print(num['type'])
     termcolor.cprint("    Number: ", 'red', end='')
     print(num['number'])
-
 ```
 
 **Run** the json server and **execute** the client. This is what should be obtained:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-04.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-12.png)
 
 Congrats! You've read your first **remote json object**!!
 

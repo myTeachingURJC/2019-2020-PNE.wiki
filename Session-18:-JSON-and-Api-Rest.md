@@ -179,26 +179,28 @@ We **change** the program for **printing** the new information on the console
 ```python
 import json
 import termcolor
+from pathlib import Path
 
-# -- Open the json file
-f = open("person.json", 'r')
+# -- Read the json file
+jsonstring = Path("people-3.json").read_text()
 
-# Read the data from the file
-# Now person is a dictionary with all the information
-person = json.load(f)
+# Create the object person from the json string
+person = json.loads(jsonstring)
 
-# Print the information in the object
+# Person is now a dictionary. We can read the values
+# associated to the fields 'Firstname', 'Lastname' and 'age'
+
+# Print the information on the console, in colors
 print()
 termcolor.cprint("Name: ", 'green', end="")
 print(person['Firstname'], person['Lastname'])
-
 termcolor.cprint("Age: ", 'green', end="")
 print(person['age'])
 
 # Get the phoneNumber list
 phoneNumbers = person['phoneNumber']
 
-# Print the number of elements int the list
+# Print the number of elements in the list
 termcolor.cprint("Phone numbers: ", 'green', end='')
 print(len(phoneNumbers))
 
@@ -211,7 +213,6 @@ for i, num in enumerate(phoneNumbers):
     print(num['type'])
     termcolor.cprint("    Number: ", 'red', end='')
     print(num['number'])
-
 ```
 
 **Run it**. This is the result:

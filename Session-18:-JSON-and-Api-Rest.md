@@ -58,27 +58,35 @@ For **viewing** the file just **drag** the .json file from the File manager and 
 
 ## Example 1: Reading the person's info from python
 
-Let's learn how to read that information from our python programs. We will use the **json python library**
+Let's learn how to **read** that information from our **python** programs. We will use the **json python library**
 
-Our program will open the **person.json** file and create the **person** variable with all the data. Then the information is **printed** on the **console**
+Our program will open the **people-1.json** file and create the **person** variable with all the data. Then the information is **printed** on the **console**
 
 ```python
 import json
 import termcolor
+from pathlib import Path
 
-# -- Open the json file
-f = open("person.json", 'r')
+# -- Read the json file
+jsonstring = Path("people-1.json").read_text()
 
-# Read the data from the file
-# Now person is a dictionary with all the information
-person = json.load(f)
+# Create the object person from the json string
+person = json.loads(jsonstring)
 
-# Print the information of the object
+# Person is now a dictionary. We can read the values
+# associated to the fields 'Firstname', 'Lastname' and 'age'
+
+# -- Read the Firtname
+firstname = person['Firstname']
+lastname = person['Lastname']
+age = person['age']
+
+# Print the information on the console, in colors
 print()
 termcolor.cprint("Name: ", 'green', end="")
-print(person['Firstname'], person['Lastname'])
+print(firstname, lastname)
 termcolor.cprint("Age: ", 'green', end="")
-print(person['age'])
+print(age)
 ```
 
 **Execute** the program. You should see this information on the console:

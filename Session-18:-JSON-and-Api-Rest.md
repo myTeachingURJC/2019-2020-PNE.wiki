@@ -493,11 +493,13 @@ The **output** should be something like this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-05.png)
 
-## Exercise 2
+## Exercise 2: JSON client
 
-Modify the server for returning the **json file** created on the **Exercise 1**, with the information of 3 people. Modify the client for printing the information of all the people received
+* **File**: Session-18/json-server-EX02.py
+* **Description**: Modify the json-server.py for returning the **people-EX01.json** file when the resource **/listusers** is requested. This file contains the data of the three users
 
-
+* **File**: Session-18/json-client-EX02.py
+* **Description**: Modify the json-client-2.py for requesting que list of users to the server and printing them o the console, like in the Exercise 1
 
 ## END of the session
 

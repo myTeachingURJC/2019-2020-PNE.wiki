@@ -19,6 +19,7 @@
 * [API REST](#api-rest)  
   * [Our first JSON server](#our-first-json-server)  
   * [HTTP client python-library](#httpclient-python-library)  
+  * [Reading the JSON object from the client](#reading-the-json-object-from-the-client)
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1: Echo server](#exercise-1-echo-server)  

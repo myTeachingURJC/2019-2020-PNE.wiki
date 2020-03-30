@@ -16,7 +16,7 @@
   * [Example 1: Reading people's json file from python](#example-1-reading-the-peoples-json-file-from-python)  
   * [Example 2: Arrays](#example-2-arrays)  
   * [Example 3: Array of objects](#example-3-array-of-objects)  
-* [Api rest](#api-rest)  
+* [API REST](#api-rest)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1: Echo server](#exercise-1-echo-server)  

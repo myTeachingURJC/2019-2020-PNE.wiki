@@ -20,9 +20,8 @@
   * [Our first JSON server](#our-first-json-server)  
   * [HTTP client python-library](#httpclient-python-library)  
   * [Reading the JSON object from the client](#reading-the-json-object-from-the-client)
-* TODO
 * [Exercises](#exercises)
-  * [Exercise 1: JSON file](#exercise-1)
+  * [Exercise 1: JSON file](#exercise-1-json-file)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)

@@ -230,7 +230,7 @@ But it is also possible to use the **Web servers** for delivering **objects** di
 
 The **response messages** from the server will contain the information in the **JSON format**
 
-### Example 4:  JSON server
+### Our first JSON server
 
 Let's create a **server** with a special **entry point** called **/listusers**. When the client request that resource, the server will return a json file with all the users. For this example, our list will only have one user: the same that we used for the examples 1 to 3 (trollface)
 

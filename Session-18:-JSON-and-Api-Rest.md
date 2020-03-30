@@ -224,7 +224,11 @@ for i, num in enumerate(phoneNumbers):
 
 # API Rest
 
-The **web** was initially created for humans: we can get html pages with images, information and so on. However, many web servers have another **interface** for the **applications** to connect and get data, using the **HTTP protocol**. A very extended interface is the **API Rest**. The clients (Apps) **request information** to the servers. The latter return that information as **json files**
+The **web server** were initially created for delivering information for the **humans**. We use the **browser** for **requesting** web pages to the server, and the browser **render** them on the **screen** for the human to read them
+
+But it is also possible to use the **Web servers** for delivering **objects** different than html pages or images to **any application**. This way, the servers offers an special **API** (Aplication Programming Interface) to the applications, that is call **API REST**.  The applications **request** information to the servers using this Interface. The **procotol** used form the communication is **HTTP**
+
+The **response messages** from the server will contain the information in the **JSON format**
 
 ### Example 4:  JSON server
 

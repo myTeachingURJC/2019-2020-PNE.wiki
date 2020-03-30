@@ -40,9 +40,21 @@ Imagine that we need to **store information** about **people** in our applicatio
 }
 ```
 
-We use the **curly brackets {}** to indicate that it is an **object**. Let's save this information in the **person.json** file, and open it with the **browser**. All the **fields** will be displayed in different colors
+We use the **curly brackets {}** to indicate that it is an **object**. Let's save this information in the **people-1.json** file, inside the **Session-18 folder**
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-01.png)
+
+Some **browsers** allow you to **display** the *json files** in **color**. This is what you see if you open the **people-1.json** file in **Firefox**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-02.png)
+
+You can change to the **raw view** just by clicking on the **raw tab**. Other browsers different than Firefox may have only the raw visualization mode:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-03.png)
+
+For **viewing** the file just **drag** the .json file from the File manager and **drop it** to the browser's URL input
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-04.gif)
 
 ## Example 1: Reading the person's info from python
 

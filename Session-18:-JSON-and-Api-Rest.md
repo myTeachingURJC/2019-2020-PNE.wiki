@@ -18,6 +18,7 @@
   * [Example 3: Array of objects](#example-3-array-of-objects)  
 * [API REST](#api-rest)  
   * [Our first JSON server](#our-first-json-server)  
+  * [HTTP client python-library](#httpclient-python-library)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1: Echo server](#exercise-1-echo-server)  

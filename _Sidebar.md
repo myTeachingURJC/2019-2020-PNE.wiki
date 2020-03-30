@@ -34,7 +34,7 @@
 [S17: HTML forms](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-17:-Practice-6)  
 
 ### Practice 7
-[S18: JSON and API REST]  
+[S18: JSON. API REST](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-18:-JSON-and-Api-Rest)  
 [S19: JSON and API REST]  
 
 ### Practice 8

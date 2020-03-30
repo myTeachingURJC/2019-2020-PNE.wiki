@@ -92,7 +92,7 @@ print(age)
 
 **Execute** the program. You should see this information on the console:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-02.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-05.png)
 
 Congrats! You've read your first **JSON file** from python!
 

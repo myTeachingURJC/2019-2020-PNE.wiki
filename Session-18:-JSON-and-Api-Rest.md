@@ -506,16 +506,23 @@ The **output** should be something like this:
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 15 checked!
-* [ ] Your working repo contains the **Session-16 Folder** with the following files:
-  * [ ] form-server1.py
-  * [ ] form-1.html
-  * [ ] form-2.html
-  * [ ] echo-server-EX01.py
-  * [ ] form-EX01.html
+* [ ] You have all the items of the session 17 checked!
+* [ ] Your working repo contains the **Session-18 Folder** with the following files:
   * [ ] Error.html
-  * [ ] echo-server-EX02.py
-  * [ ] form-EX02.html
+  * [ ] index.html
+  * [ ] json-client-1.py
+  * [ ] json-client-2.py
+  * [ ] json-client-EX02.py
+  * [ ] json-server.py
+  * [ ] json-server-EX02.py
+  * [ ] people-1.json
+  * [ ] people-2.json
+  * [ ] people-3.json
+  * [ ] people-EX01.json
+  * [ ] test-json-1.py
+  * [ ] test-json-2.py
+  * [ ] test-json-3.py
+  * [ ] test-json-EX01.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 

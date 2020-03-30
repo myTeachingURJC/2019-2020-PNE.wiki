@@ -15,6 +15,7 @@
 * [JSON Format](#json-format)  
   * [Example 1: Reading people's json file from python](#example-1-reading-the-peoples-json-file-from-python)  
   * [Example 2: Arrays](#example-2-arrays)  
+  * [Example 3: Array of objects](#example-3-array-of-objects)  
 * TODO
 * [Exercises](#exercises)
   * [Exercise 1: Echo server](#exercise-1-echo-server)  

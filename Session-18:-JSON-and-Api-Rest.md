@@ -44,7 +44,7 @@ We use the **curly brackets {}** to indicate that it is an **object**. Let's sav
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-01.png)
 
-Some **browsers** allow you to **display** the *json files** in **color**. This is what you see if you open the **people-1.json** file in **Firefox**:
+Some **browsers** allow you to **display** the **json files** in **color**. This is what you see if you open the **people-1.json** file in **Firefox**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-02.png)
 

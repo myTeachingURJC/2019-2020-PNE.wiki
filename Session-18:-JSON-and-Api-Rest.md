@@ -480,41 +480,26 @@ for i, num in enumerate(phoneNumbers):
 
 Congrats! You've read your first **remote json object**!!
 
-## Exercise 2
-
-Modify the server for returning the **json file** created on the **Exercise 1**, with the information of 3 people. Modify the client for printing the information of all the people received
-
-
 # Exercises
 
 The only way of learning is practicing...
 
-### Exercise 1
+## Exercise 1
 
-Modify the **person.json** file. Add **two more people** (fake people) using the same attributes (Tip: You should create and array of people). Change the python program for printing the information of all the people. Initially it should print the **total number of people** in the database
+* File: Session-18/people-EX01.json
+* File: Session-18/test-json-EX01.py
+
+Extend the **people-3.json** file for adding **two more people** (fake people) using the same attributes (Tip: You should create and array of people). Create a python program (based on test-json-3.py) for printing the information of all the people contained in the JSON file. Initially it should print the **total number of people** in the database
 
 The **output** should be something like this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-05.png)
 
-## Exercise 1: Echo Server
+## Exercise 2
 
-* **Filename**: Session-16/echo-server-EX01.py
-* **Filename**: Session-16/form-EX01.html
-* **Filename**: Session-16/Error.html
-* **Description**:
+Modify the server for returning the **json file** created on the **Exercise 1**, with the information of 3 people. Modify the client for printing the information of all the people received
 
-Develop an **Echo Server with forms**. When you ask the server for the main page (/ resource) it should return a form with a **text input** and a **submit button**. When a **text message** is sent to the echo server, it will generate a **response html page** that contains the **user message**. With a **link** in the bottom it should be possible to return to the main form. The message will be processed though the **echo action**
 
-If the requested resource is different form **/** or **/echo**, the server will return an **error page**, with a **link** in the bottom for returning to the form
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s16-http-forms/exercises-01.gif)
-
-## Exercise 2: Echo server with check button
-
-Modify the echo server for including a **check button**. When it is checked, the echo should be converted into **capital letters**
-
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-08.gif)
 
 ## END of the session
 

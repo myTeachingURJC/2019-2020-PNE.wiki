@@ -22,8 +22,7 @@
   * [Reading the JSON object from the client](#reading-the-json-object-from-the-client)
 * TODO
 * [Exercises](#exercises)
-  * [Exercise 1: Echo server](#exercise-1-echo-server)  
-  * [Exercise 2: Echo server with check button](#exercise-2-echo-server-with-check-button)
+  * [Exercise 1: JSON file](#exercise-1)
 * [End of the session](#end-of-the-session)
 * [Author](#author)
 * [Credits](#credits)
@@ -484,7 +483,7 @@ Congrats! You've read your first **remote json object**!!
 
 The only way of learning is practicing...
 
-## Exercise 1
+## Exercise 1; JSON File
 
 * File: Session-18/people-EX01.json
 * File: Session-18/test-json-EX01.py

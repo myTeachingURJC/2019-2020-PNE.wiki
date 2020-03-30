@@ -217,15 +217,9 @@ for i, num in enumerate(phoneNumbers):
 
 **Run it**. This is the result:
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-04.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s18-json-rest/json-07.png)
 
-### Exercise 1
 
-Modify the **person.json** file. Add **two more people** (fake people) using the same attributes (Tip: You should create and array of people). Change the python program for printing the information of all the people. Initially it should print the **total number of people** in the database
-
-The **output** should be something like this:
-
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-05.png)
 
 # API Rest
 
@@ -474,6 +468,14 @@ Modify the server for returning the **json file** created on the **Exercise 1**,
 # Exercises
 
 The only way of learning is practicing...
+
+### Exercise 1
+
+Modify the **person.json** file. Add **two more people** (fake people) using the same attributes (Tip: You should create and array of people). Change the python program for printing the information of all the people. Initially it should print the **total number of people** in the database
+
+The **output** should be something like this:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-05.png)
 
 ## Exercise 1: Echo Server
 

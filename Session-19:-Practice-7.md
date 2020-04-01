@@ -109,16 +109,12 @@ If you want to get, for example, the identifier for the FRAT1 gene, you use: GEN
 ### Exercise 3: Getting a remote gene
 TODO
 
-### Exercise 4: Operation
+### Exercise 4: Information of a gene
 
-Extend the previous server for **implementing the operation service**. It should return the requested operation on the sequence introduced. There are three operation: Info about the sequence, its complement and its reverse . A **response message** with a page with the results of the operation is generated. It should include a **link** to the **main page**
 
-* **Server Filename**: P6/Seq2-server.py
-* **HTML file**: P6/form-4.html
- 
-This is how it should work:
+### Exercise 5: Information of all the genes
 
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-04.gif)
+In which gene the percentage of A's is the biggest?
 
 ## END of the session
 

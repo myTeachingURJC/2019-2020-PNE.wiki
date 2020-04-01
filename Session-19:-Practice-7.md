@@ -27,7 +27,7 @@ The goal of this practice is to develop a **python application** that reads **10
 
 These are the **genes** that we want to get from the **remote database**: FRAT1, ADA, FXN, RNU6_269P, MIR633, TTTY4C, RBMY2YP, FGFR3, KDR, ANK2 
 
-This practice is guided. On every exercise we will implement new functionalities in our application
+This practice is **guided**. On every exercise we will implement new functionalities in our application
 
 I recommend you to read again the information on the **Session-4**: [The Ensembl genome browser](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-4:-The-ensembl-genome-browser)
 

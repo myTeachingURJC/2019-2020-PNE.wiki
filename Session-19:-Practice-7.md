@@ -15,7 +15,7 @@
   * [Exercise 1: Ping](#exercise-1-ping)
   * [Exercise 2: Gene identification string](#exercise-2-gene-identification-string)  
   * [Exercise 3: Getting a remote gene](#exercise-3-getting-a-remote-gene)  
-  * [Exercise 4: Processing the information of a gene](h#exercise-4-processing-the-information-of-a-gene)  
+  * [Exercise 4: Processing the information of a gene](#exercise-4-processing-the-information-of-a-gene)  
   * [Exercise 4: Operation](#exercise-4-operation)  
 * [End of the session](#end-of-the-session)
 * [Author](#author)

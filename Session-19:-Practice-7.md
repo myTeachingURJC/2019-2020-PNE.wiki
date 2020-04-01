@@ -81,7 +81,7 @@ Try to receive the information in another format, for example in **XML**:
 
 Implement a **python client**, using the **http.client module**, for accesing to the ensembl's ping endpoint. It should print on the console the server name, the complete URL and a message telling the state of the server
 
-* **File**: P7/ping.py
+* **File**: P7/EX01-ping.py
 * **Description**:
 
 The program should read the **object** provided by the server and store it in a **variable** called **response**. Then, it should check the **response['ping']** property and **print a message** if it is equal to 1
@@ -89,9 +89,6 @@ The program should read the **object** provided by the server and store it in a 
 This is what it should be **printed on the console** after executing the client:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-06.png)
-
-
-TODO
 
 ### Exercise 2: GET
 

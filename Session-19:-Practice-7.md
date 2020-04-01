@@ -23,7 +23,11 @@
 
 ## Introduction
 
-The goal of this practice is to develop 
+The goal of this practice is to develop a **python application** that reads **10 genes** from the [Ensembl database](http://www.ensembl.org/index.html) and perform some **calculations** on them: total number of bases, number of every base and its percentage and most frequent base
+
+These are the **genes** that we want to get from the **remote database**: FRAT1, ADA, FXN, RNU6_269P, MIR633, TTTY4C, RBMY2YP, FGFR3, KDR, ANK2 
+
+This practice is guided. On every exercise we will implement new functionalities in our application
 
 ## Exercises
 

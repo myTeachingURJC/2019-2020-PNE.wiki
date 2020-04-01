@@ -92,14 +92,11 @@ This is what it should be **printed on the console** after executing the client:
 
 ### Exercise 2: GENE identification string
 
-Extend the previous server for **implementing the get service**. It should return the requested sequence (0 - 4). A **response message** with a page with the sequence is generated. It should include a **link** to the **main page**
+Every **sequence** on the ensembl database has an identifier, called **stable identified** (id). If you want to get a **gene**, you can use the [/sequence/id](https://rest.ensembl.org/documentation/info/sequence_id) endpoint. You should pass the **stable identifier** as the **first argument**
 
-* **Server Filename**: P6/Seq2-server.py
-* **HTML file**: P6/form-2.html
- 
-This is how it should work:
+As an example, the **identifier** for the [SRCAP](https://en.wikipedia.org/wiki/SRCAP) gene is **ENSG00000080603**
 
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-02.gif)
+
 
 ### Exercise 3: GENE
 

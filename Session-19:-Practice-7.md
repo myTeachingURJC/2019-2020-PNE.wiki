@@ -46,6 +46,10 @@ Let's create our first application that receives information directly from a rem
 
 ### Exercise 1: PING
 
+Go to the [API REST of the ensembl project](https://rest.ensembl.org/) and try to find an **endpoint** for checking if the **service is alive** (try searching for ping)
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-01.png)
+
 **Implement the ping service** in the server. It should return a **response message** with a page saying that the **server is alive**. It should include a **link** to the **main page**. If a different resource is requested an **Error** web page is returned
 
 * **Server Filename**: P6/Seq2-server.py

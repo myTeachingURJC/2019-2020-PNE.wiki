@@ -31,6 +31,16 @@ This practice is guided. On every exercise we will implement new functionalities
 
 I recommend you to read again the information on the **Session-4**: [The Ensembl genome browser](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-4:-The-ensembl-genome-browser)
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/architecture-01.png)
+
+Recall that the **ensembl database** can be accessed in two ways. The first one is by means of a **browser**. We write the **ensembl URL** in the brower and we get a web page, provided by the emsembl server. This interface is meant for humans
+
+The second one is an **interface for applications**. The applications can get objects directly from the server by means of its **API REST**. Therefore, the first step is to **know** this API: what objects can we get from the databse and what are the names we should use for accessing to that resources
+
+
+
+
+
 ## Exercises
 
 Let's create our first application that receives information directly from a remote application

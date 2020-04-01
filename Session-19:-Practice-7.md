@@ -63,6 +63,14 @@ Let's **analyze** the URL:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-04.png)
 
+It consist of three parts:
+
+* **The server name**: rest.ensembl.org
+* **The endpoint name**: /info/ping
+* **The endpoint parameters**: content-type=application/json
+
+The **parameter content-type** indicates the format in which the application wants to receive the data. In our case we should set it to "application/json"
+
 **Implement the ping service** in the server. It should return a **response message** with a page saying that the **server is alive**. It should include a **link** to the **main page**. If a different resource is requested an **Error** web page is returned
 
 * **Server Filename**: P6/Seq2-server.py

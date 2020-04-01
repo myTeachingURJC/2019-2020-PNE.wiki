@@ -59,6 +59,10 @@ In the bottom there is an **example** on how to use this endpoint. Click on the 
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-03.png)
 
+Let's **analyze** the URL:
+
+
+
 **Implement the ping service** in the server. It should return a **response message** with a page saying that the **server is alive**. It should include a **link** to the **main page**. If a different resource is requested an **Error** web page is returned
 
 * **Server Filename**: P6/Seq2-server.py

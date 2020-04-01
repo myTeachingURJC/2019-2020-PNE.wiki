@@ -131,20 +131,25 @@ In this **animation** you can see the program running
 
 ### Exercise 5: Information of all the genes
 
-In which gene the percentage of A's is the biggest?
+* **File**: P7/Ex05-gene-all.py
+* **Description**: Create a python program for performing the same calculations than in exercise 4, but for ALL the genes, not only one. The gene's names should be obtained from the Dictionary and not from the user
+
+In this **animation** you can see how it works:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-11.gif)
+
 
 ## END of the session
 
 The session is finished. Make sure, during this week, that everything in this list is checked!
 
-* [ ] You have all the items of the session 16 checked!
-* [ ] Your working repo contains the **P6 Folder** with the following files:
-  * [ ] Seq2-server.py
-  * [ ] Error.html
-  * [ ] form-1.html
-  * [ ] form-2 html
-  * [ ] form-3 html
-  * [ ] form-4 html
+* [ ] You have all the items of the session 18 checked!
+* [ ] Your working repo contains the **P7 Folder** with the following files:
+  * [ ] EX01-ping.py
+  * [ ] EX02-gene-id.py
+  * [ ] EX03-gene-MIR633.py
+  * [ ] EX04-gene-process.py
+  * [ ] EX05-gene-all.py
 * [ ] All the previous files have been pushed to your remote Github repo
 
 # Author

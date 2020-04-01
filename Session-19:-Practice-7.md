@@ -122,7 +122,11 @@ Now that we can **get genes** from the **server**, it is time to perform some **
 ** **File**: P7/EX04-gene-process.py
 * **Description**: The program should ask the user to **enter** the **gene name** and then get the gene from the server, print the **gene's name**, its **description** (same as exercise 3), the **total length**, then **number of bases**, the **base percentage** and the **most frequent Base** in the sequence
 
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-09.png)
+
 In this **animation** you can see the program running
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercise-10.gif)
 
 
 ### Exercise 5: Information of all the genes

@@ -53,6 +53,12 @@ Go to the [API REST of the ensembl project](https://rest.ensembl.org/) and try t
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-02.png)
 
+The **name** of the endpoint is **info/ping** and it should be accessed using the HTTP **GET method**. On the top right we can see **all the formats** in which the information can be received: json, xml and jsonp. We are using json
+
+In the bottom there is an **example** on how to use this endpoint. Click on the [given URL](https://rest.ensembl.org/info/ping?content-type=application/json): 
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-03.png)
+
 **Implement the ping service** in the server. It should return a **response message** with a page saying that the **server is alive**. It should include a **link** to the **main page**. If a different resource is requested an **Error** web page is returned
 
 * **Server Filename**: P6/Seq2-server.py

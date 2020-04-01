@@ -105,16 +105,8 @@ In this exercise you have to find the **stable identifiers** of the following ge
 
 If you want to get, for example, the identifier for the FRAT1 gene, you use: GENES['FRAT1']
 
-### Exercise 3: GENE
-
-Extend the previous server for **implementing the gene service**. It should return the requested gene by its name. A **response message** with a page with the gene is generated. It should include a **link** to the **main page**
-
-* **Server Filename**: P6/Seq2-server.py
-* **HTML file**: P6/form-3.html
- 
-This is how it should work:
-
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-03.gif)
+### Exercise 3: Getting a remote gene
+TODO
 
 ### Exercise 4: Operation
 

@@ -90,7 +90,7 @@ This is what it should be **printed on the console** after executing the client:
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-06.png)
 
-### Exercise 2: GET
+### Exercise 2: GENE identification string
 
 Extend the previous server for **implementing the get service**. It should return the requested sequence (0 - 4). A **response message** with a page with the sequence is generated. It should include a **link** to the **main page**
 

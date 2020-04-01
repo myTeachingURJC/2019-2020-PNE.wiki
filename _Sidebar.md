@@ -35,17 +35,9 @@
 
 ### Practice 7
 [S18: JSON. API REST](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-18:-JSON-and-Api-Rest)  
-[S19: JSON and API REST]  
-
-### Practice 8
-
-[S20: API REST]  
-[S21: API REST]  
+[S19: JSON. API REST](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-19:-Practice-7)  
 
 ### Final project
 
-[S22: Final project specification]  
+[S20: Final project specification]  
 
-### Final project 2
-
-[Final project2 specifications]  

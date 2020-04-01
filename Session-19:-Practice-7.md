@@ -35,10 +35,9 @@ I recommend you to read again the information on the **Session-4**: [The Ensembl
 
 Recall that the **ensembl database** can be accessed in two ways. The first one is by means of a **browser**. We write the **ensembl URL** in the brower and we get a web page, provided by the emsembl server. This interface is meant for humans
 
-The second one is an **interface for applications**. The applications can get objects directly from the server by means of its **API REST**. Therefore, the first step is to **know** this API: what objects can we get from the databse and what are the names we should use for accessing to that resources
+The second one is an **interface for applications**. The applications can get objects directly from the server by means of its **API REST**. Therefore, the first step is to **know** this API: what objects can we get from the databse and what are the names we should use for accessing to that resources. These names are called **endpoints**
 
-
-
+Here you can find the [API REST of the ensembl project](https://rest.ensembl.org/). You should have a look at it to get familiar with the terminology and names
 
 
 ## Exercises

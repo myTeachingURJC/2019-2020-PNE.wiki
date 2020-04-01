@@ -39,7 +39,6 @@ The second one is an **interface for applications**. The applications can get ob
 
 Here you can find the [API REST of the ensembl project](https://rest.ensembl.org/). You should have a look at it to get familiar with the terminology and names
 
-
 ## Exercises
 
 Let's create our first application that receives information directly from a remote application
@@ -49,6 +48,10 @@ Let's create our first application that receives information directly from a rem
 Go to the [API REST of the ensembl project](https://rest.ensembl.org/) and try to find an **endpoint** for checking if the **service is alive** (try searching for ping)
 
 ![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-01.png)
+
+**Click** on the ping endpoint. You will see the **documentation**. As a Engineer is your work to read all the provided information and understand how this endpoint works. I will help you a litlte bit
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-02.png)
 
 **Implement the ping service** in the server. It should return a **response message** with a page saying that the **server is alive**. It should include a **link** to the **main page**. If a different resource is requested an **Error** web page is returned
 

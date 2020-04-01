@@ -96,7 +96,14 @@ Every **sequence** on the ensembl database has an identifier, called **stable id
 
 As an example, the **identifier** for the [SRCAP](https://en.wikipedia.org/wiki/SRCAP) gene is **ENSG00000080603**
 
+In this exercise you have to find the **stable identifiers** of the following genes: **FRAT1**, **ADA**, **FXN**, **RNU6_269P**, **MIR633**, **TTTY4C**, **RBMY2YP**, **FGFR3**, **KDR**, **ANK2**
 
+* **File**: P7/EX02-gene-id.py
+* **Description**: Create a **dictionary** called GENES that contains the name of the genes and their identifiers. The program should print all the entries in the dicctionary with their identifiers:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-07.png)
+
+If you want to get, for example, the identifier for the FRAT1 gene, you use: GENES['FRAT1']
 
 ### Exercise 3: GENE
 

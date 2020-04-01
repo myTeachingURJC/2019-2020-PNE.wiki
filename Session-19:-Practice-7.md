@@ -69,17 +69,15 @@ It consist of three parts:
 * **The endpoint name**: /info/ping
 * **The endpoint parameters**: content-type=application/json
 
-The **parameter content-type** indicates the format in which the application wants to receive the data. In our case we should set it to "application/json"
+The **parameter content-type** indicates the **format** in which the application wants to receive the data. In our case we should set it to "application/json", because we are using the **json format**
 
-**Implement the ping service** in the server. It should return a **response message** with a page saying that the **server is alive**. It should include a **link** to the **main page**. If a different resource is requested an **Error** web page is returned
+In the **browser** we can see that we have **received** one **object**, which has a **property** called **"ping"** and its values is **1**. It means that the **server is alive**
 
-* **Server Filename**: P6/Seq2-server.py
-* **HTML file**: P6/form-1.html
-* **HTML file**: P6/Error.html
- 
-In this **animation** you can see it working:
+Try to receive the information in another format, for example in XML:
 
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s17-http-fomrs-ii/exercise-01.gif)
+
+
+TODO
 
 ### Exercise 2: GET
 

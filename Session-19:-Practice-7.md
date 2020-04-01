@@ -29,9 +29,11 @@ These are the **genes** that we want to get from the **remote database**: FRAT1,
 
 This practice is guided. On every exercise we will implement new functionalities in our application
 
+I recommend you to read again the information on the **Session-4**: [The Ensembl genome browser](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-4:-The-ensembl-genome-browser)
+
 ## Exercises
 
-As always, we will develop this server **step by step**, in the **Seq2-server.py** file. It will be extended in every exercise (but working on the same file)
+Let's create our first application that receives information directly from a remote application
 
 ### Exercise 1: PING
 

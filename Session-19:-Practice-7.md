@@ -5,8 +5,8 @@
 * **Time**: 2h
 * **Date**: Wednesday, April-1st-2020
 * **Goals**:
-  * Practicing with 
-  * Practicing with servers
+  * Practicing with JSON and the API REST
+  * Reading information from the [Ensembl project](http://www.ensembl.org/index.html)
 
 ## Contents
 
@@ -23,29 +23,7 @@
 
 ## Introduction
 
-The goal of this practice is to develop the second version of the **Seq server** developed in practice 3, but using the **HTTP python module** instead of raw sockets and accessing to its services by means of **HTML forms**
-
-This table describe the **names** of the actions and their parameters
-
-| Service name | Action | Argument |Response message | Description |
-|--------------|--------|---------|-----------------|-------------|
-| **PING**     | ping   |  none   | OK. See exercise 1  | Ping service for testing if the server is alive of not |
-| **GET**      | get    | n: 0-4  | A sequence. See exercise 2 | Get the sequence n. It could be any valid sequence of any length. There are only 5 sequences, numbered from 0 to 4 |
-| **GENE**     | gene   | name: U5, ADA, FRAT1, RNU6_269P, FXN | The sequence of the gene. See exercise 3 |  Get the complete sequence of the given GENE |
-| **OPERATION**| operation | seq: A sequence, op: Operation to perform: info, comp, rev |  See exercise 4 | Perform the operation on the given sequence. INFO: Get more info, COMP: Calculate the complement, REV: Calculate the rev sequence|
-
-The response message returned by the **INFO** service should be like this example:
-
-```
-Sequence: ATAGACCAAACATGAGAGGCT
-Total length: 21
-A: 9 (42.9%)
-C: 4 (19.0%)
-G: 5 (23.8%)
-T: 3 (14.3%)
-```
-
-The names of the genes that are **valid** when calling the **GENE service** are: **U5**, **ADA**, **FRAT1**, **FXN**, **RNU6_269P**
+The goal of this practice is to develop 
 
 ## Exercises
 

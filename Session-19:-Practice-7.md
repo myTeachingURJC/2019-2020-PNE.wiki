@@ -13,7 +13,7 @@
 * [Introduction](#introduction)  
 * [Exercises](#exercises)  
   * [Exercise 1: Ping](#exercise-1-ping)
-  * [Exercise 2: Get](#exercise-2-get)  
+  * [Exercise 2: Gene identification string](#exercise-2-gene-identification-string)  
   * [Exercise 3: Gene](#exercise-3-gene)  
   * [Exercise 4: Operation](#exercise-4-operation)  
 * [End of the session](#end-of-the-session)

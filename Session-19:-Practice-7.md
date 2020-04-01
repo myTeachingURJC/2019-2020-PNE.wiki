@@ -107,9 +107,15 @@ In this exercise you have to find the **stable identifiers** of the following ge
 If you want to get, for example, the identifier for the FRAT1 gene, you use: GENES['FRAT1']
 
 ### Exercise 3: Getting a remote gene
-TODO
 
-### Exercise 4: Information of a gene
+* **File**: P7/EX03-gene-MIR633.py
+* **Description**: In this exercise you have to program a **client** for connecting to the [/sequence/id](https://rest.ensembl.org/documentation/info/sequence_id) endpoint and getting the **sequence** and **description** of the **MIR633 Gene**
+
+Your program should print this information in the **console**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/exercises-08.png)
+
+### Exercise 4: Processing the information of a gene
 
 
 ### Exercise 5: Information of all the genes

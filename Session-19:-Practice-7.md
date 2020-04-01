@@ -117,6 +117,13 @@ Your program should print this information in the **console**:
 
 ### Exercise 4: Processing the information of a gene
 
+Now that we can **get genes** from the **server**, it is time to perform some **calculations** with them. We will use the **Seq1 Class** that we created in **Practice 1**
+
+** **File**: P7/EX04-gene-process.py
+* **Description**: The program should ask the user to **enter** the **gene name** and then get the gene from the server, print the **gene's name**, its **description** (same as exercise 3), the **total length**, then **number of bases**, the **base percentage** and the **most frequent Base** in the sequence
+
+In this **animation** you can see the program running
+
 
 ### Exercise 5: Information of all the genes
 

@@ -23,17 +23,20 @@
 
 ## Introduction
 
-Let's practice all the concepts we have learnt so far by doing a final project. You should develop a **python application** for getting information about the human and other vertebrates **genome**
+Let's practice all the concepts we have learnt so far by doing a **final project**. You should develop a **python application** for getting information about the human and other vertebrates **genome**
 
 The application **user interface** is a **web page** with **forms** for querying the genome database. We will use the database from the [ensembl project](http://www.ensembl.org/index.html). The API REST can be found in this link: [Ensembl REST API Endpoints](http://rest.ensembl.org/)
 
 It is **important** that you **spend time** understanding this **API** and all the information available before you begin to code. There are many details and definitions involved that are necessary for a complete understanding of all the services provided by your application
+
+As an Engineer, is your job to **understand** and **process** all the available information. Initially you may be a little lost... but **DON'T PANIC!** The more you read and test, the more you will understand it. All the projects initially look complex and are difficult to start. But little by little, everything makes sense. Read, work and test
  
 ## Project structure
 
 * The project will be developed in your **github** account
-* It should be stored in the **2018-19-PNE-Final-project** repository
-* Your application **filename** must be **server.py**. It must be listening on **port 8000**
+* It should be stored in your working **2019-2020-PNE-Practices** repository in github
+* It should be located inside the **Final-Project** folder
+* Your application **filename** must be **Final-Project/server.py**. It must be listening on **port 8080**
 * You can include any other additional files you need
 
 ## Project levels
@@ -44,7 +47,7 @@ The project is divided into three levels: **Basic**, **medium** and **advanced**
 
 ## Application API
 
-Your application is a **web server** that should provided some **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
+Your application will be a **web server** that should provided some **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
 
 ### Basic LEVEL
 

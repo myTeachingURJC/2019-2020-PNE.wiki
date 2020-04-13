@@ -1,11 +1,11 @@
-![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s19-json-rest-II/Cover/Cover.png)
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s20-final-project/Cover/Cover.png)
 
 # Session 20: Final project specification
 
-* **Time**: 2h
+* **Project tittle**:  Browsing human and vertebrates genome
 * **Date**: Tuesday, April-14th-2020
-* **Goals**:
-  * 
+* **Deadline**: May the 25th, 2020
+
 
 ## Contents
 

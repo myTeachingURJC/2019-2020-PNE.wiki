@@ -100,10 +100,12 @@ Your basic application should contains **at least** the following files:
 * **File**: Final-Project/report-basic.py
   * **Description**: Report file. It is a text file that contains the endpoints that you have tested and the information returned by your application to the browser. The purpose of this file is to document the functioning of your server, so that other engineer can review it 
 
-### Medium level
+## Medium level
 
 * **Maximum score**: 8 points
 * **Requirements**: You should have finished the Basic level (with an score equal or greater than 5)
+
+Extend the **Basic server** with the following **services**. Make sure that the Basic services continue working well once you have added the new ones
 
 |  Endpoint     |  Parameters | Description |
 |---------------|-------------|-------------|
@@ -112,9 +114,9 @@ Your basic application should contains **at least** the following files:
 | /geneCalc  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
 | /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
 
-Some endpoints are implemented directly using the REST API from ensamble but for others is neccesary to perform some calculations on the data
+Some endpoints are implemented directly using the REST API from ensamble but for others is neccessary to **perform some calculations** on the data. Use the **Seq class** when needed
 
-#### Examples
+### Examples
 
 * http://localhost:8080/geneSeq?gene=FRAT1
 * http://localhost:8080/geneInfo?gene=FRAT1

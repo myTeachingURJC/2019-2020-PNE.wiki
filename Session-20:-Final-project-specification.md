@@ -125,7 +125,18 @@ Some endpoints are implemented directly using the REST API from ensamble but for
 * http://localhost:8080/geneCalc?gene=FRAT1
 * http://localhost:8080/geneList?chromo=1&start=0&end=30000
 
-### Advance level
+As this is a medium level, no more information is given to you. You should read the Ensembl API and think of how to implement those services
+
+### Mandatory Files
+
+Your Medium level application should contains **at least** the following files:
+
+* **File**:  Final-Project/server.py
+  * **Description**: Main file for executing your application. It implements the 4 basic endpoints + the 4 medium endpoints mentioned in the specification 
+* **File**: Final-Project/report-medium.py
+  * **Description**: Report file. It is a text file that contains **ALL* the endpoints that you have tested and the information returned by your application to the browser. The purpose of this file is to document the functioning of your server, so that other engineer can review it. You should test AGAIN the **basic services** for ensuring that they are still working and write the result in this report along with the information of the new services
+
+## Advance level
 
 * **Maximum score**: 10 points
 * **Requirements**: You should have finished the Medium level (with an score equal or greater than 7)

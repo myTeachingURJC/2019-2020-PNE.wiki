@@ -73,6 +73,17 @@ These are examples of use of the previous endpoints
 * http://localhost:8080/karyotype?specie=mouse
 * http://localhost:8080/chromosomeLength?specie=mouse&chromo=18
 
+#### Mandatory Files
+
+Your basic application should contains **at least** the following files:
+
+| File | Description |
+|------|-------------|
+| Final-Project/server.py | Main file for executing your application. It implements the 4 basic endpoints mentioned in the specification |
+| Final-Project/report-basic.py | Report file. It is a text file that contains the endpoints that you have tested and the information returned by your application to the browser. The purpose of this file is to document the functioning of your server, so that other engineer can review it |
+| Other files | Any other file you need for your project |
+
+
 ### Medium level
 
 * **Maximum score**: 8 points

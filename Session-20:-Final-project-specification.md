@@ -104,6 +104,48 @@ Your basic application should contains **at least** the following files:
 * **File**: Final-Project/report-basic.txt
   * **Description**: Report file. It is a text file that contains the endpoints that you have tested and the information returned by your application to the browser. The purpose of this file is to document the functioning of your server, so that other engineer can review it 
 
+### Report file example
+
+The report file is a **text file** (.txt) with **information **about the tests you have performed on your server. This is an example of how it looks like:
+
+```
+Test report example
+====================
+
+---> listSpecies endpoint
+
+* TEST 1:
+
+* Input:
+
+http://127.0.0.1:8080/listSpecies?limit=2
+
+* output:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LIST OF SPECIES IN THE BROWSER</title>
+</head>
+<body style="background-color: lightblue;">
+<body>
+   The total number of species in the ensembl is : 267 <br>
+   The limit you have selected is : 2 <br>
+   The names of the species are : <ul><li>Burton's mouthbrooder</li><li>Agassiz's desert tortoise</li>
+</body>
+</html>
+
+...
+...
+Many more test here!
+...
+...
+```
+
+The number of tests you should include here is up to you. You are the engineer, so you are responsible for ensuring that your server works. How many test you should perform at least to guaranteed that your server is working? At least one test per service, but, the more tests, the better...
+
+
 ## Medium level
 
 * **Maximum score**: 8 points

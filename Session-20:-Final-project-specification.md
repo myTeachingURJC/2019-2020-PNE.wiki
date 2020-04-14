@@ -17,6 +17,7 @@
   * [Mandatory files](#mandatory-files)  
 * [Medium Level](#medium-level)  
   * [Examples](#examples-1)
+  * [Mandatory files](#mandatory-files-1)
 * TODO
 * [Author](#author)
 * [Credits](#credits)

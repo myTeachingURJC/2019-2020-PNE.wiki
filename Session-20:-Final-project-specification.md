@@ -15,6 +15,7 @@
 * [Basic Level](#basic-level)
   * [Examples](#examples)  
   * [Mandatory files](#mandatory-files)  
+  * [Report file example](#report-file-example)
 * [Medium Level](#medium-level)  
   * [Examples](#examples-1)
   * [Mandatory files](#mandatory-files-1)

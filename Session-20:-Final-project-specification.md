@@ -18,6 +18,7 @@
 * [Medium Level](#medium-level)  
   * [Examples](#examples-1)
   * [Mandatory files](#mandatory-files-1)
+* [Advanced Level](#advanced-level)
 * TODO
 * [Author](#author)
 * [Credits](#credits)
@@ -137,7 +138,7 @@ Your Medium level application should contains **at least** the following files:
 * **File**: Final-Project/report-medium.py
   * **Description**: Report file. It is a text file that contains **ALL* the endpoints that you have tested and the information returned by your application to the browser. The purpose of this file is to document the functioning of your server, so that other engineer can review it. You should test AGAIN the **basic services** for ensuring that they are still working and write the result in this report along with the information of the new services
 
-## Advance level
+## Advanced level
 
 * **Maximum score**: 10 points
 * **Requirements**: You should have finished the Medium level (with an score equal or greater than 7)

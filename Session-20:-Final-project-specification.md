@@ -19,7 +19,7 @@
   * [Examples](#examples-1)
   * [Mandatory files](#mandatory-files-1)
 * [Advanced Level](#advanced-level)
-* TODO
+  * [Mandatory files](#mandatory-files-2)
 * [Author](#author)
 * [Credits](#credits)
 * [License](#license) 

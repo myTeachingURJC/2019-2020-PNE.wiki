@@ -115,7 +115,7 @@ Extend the **Basic server** with the following **services**. Make sure that the 
 | /geneCalc  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
 | /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
 
-Some endpoints are implemented directly using the REST API from ensamble but for others is neccessary to **perform some calculations** on the data. Use the **Seq class** when needed
+Some endpoints are implemented directly using the REST API from ensamble but for others is neccessary to **perform some calculations** on the data. Use the **Seq class** developed in the practices
 
 ### Examples
 

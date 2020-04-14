@@ -39,5 +39,5 @@
 
 ### Final project
 
-[S20: Final project specification]  
+[S20: Final project specification](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-20:-Final-project-specification) 
 

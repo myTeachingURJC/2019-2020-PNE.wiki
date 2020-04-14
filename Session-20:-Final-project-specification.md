@@ -42,26 +42,24 @@ The project is divided into three levels: **Basic**, **medium** and **advanced**
 
 **Important!** For every level you should include a **Test report**: a text file in which you show the endpoints tested, the argument passed and the response from the server. This is a document that demonstrate that your endpoints are working. Only the **endpoints** shown in this report will be evaluated
 
-## Application API
-
-Your application will be a **web server** that should provided some **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
-
-### Basic LEVEL
+## Basic LEVEL
 
 * **Maximum score**: 6 points
 * **Requirements**: You should have finished all the practices (P0 - P7) and have more than **6 weeks** of activity on github
+
+Your application will be a **web server** that should provided some the following **4 services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
 
 
 |  Endpoint  |  Parameters | Description |
 |---------------|-------------|-------------|
 |  /listSpecies | limit (optional) | List the names of all the species available in the database. The limit parameter (optional) indicates the maximum number of species to show. If it is not specified, all the species will be listed | 
-|  /karyotype   | specie (mandatory) | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |
+|  /karyotype   | specie  | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
 | /         | none | **Main endpoint**. The server should return an HTML page with the forms for accessing to all the previous services |
 
 If other endpoint different than the previous is introduced, the server should response with an **HTML error page**
 
-#### Examples
+### Examples
 
 These are examples of use of the previous endpoints
 
@@ -70,7 +68,28 @@ These are examples of use of the previous endpoints
 * http://localhost:8080/karyotype?specie=mouse
 * http://localhost:8080/chromosomeLength?specie=mouse&chromo=18
 
-#### Mandatory Files
+The **main page** should contain forms for accessing to the services. It should looks like this:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s20-final-project/basic-01.png)
+
+(You can change the colors and the look and feel if you like, of course!)
+
+In this **animation** you can seen an example of getting the names of **10 species** in the database and the **human Kariotype**. Notice that it may take some time (as it has to connect to the remote ensemble database)
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s20-final-project/basic-02.gif)
+
+In this animation we are getting the Length of the chromosome 18th in the mouse
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s20-final-project/basic-03.gif)
+
+Again, notice that it takes some time for the application to get the answer from the data base
+
+Finally, if any requested data is not found, the application should show us an **error page**:
+
+![](https://github.com/myTeachingURJC/2019-2020-PNE/raw/master/s20-final-project/basic-04.gif)
+
+
+### Mandatory Files
 
 Your basic application should contains **at least** the following files:
 
@@ -78,7 +97,6 @@ Your basic application should contains **at least** the following files:
   * **Description**: Main file for executing your application. It implements the 4 basic endpoints mentioned in the specification 
 * **File**: Final-Project/report-basic.py
   * **Description**: Report file. It is a text file that contains the endpoints that you have tested and the information returned by your application to the browser. The purpose of this file is to document the functioning of your server, so that other engineer can review it 
-
 
 ### Medium level
 

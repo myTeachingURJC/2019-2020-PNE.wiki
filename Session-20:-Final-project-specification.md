@@ -15,6 +15,7 @@
 * [Basic Level](#basic-level)
   * [Examples](#examples)  
   * [Mandatory files](#mandatory-files)  
+* [Medium Level](#medium-level)  
 * TODO
 * [Author](#author)
 * [Credits](#credits)

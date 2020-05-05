@@ -57,13 +57,11 @@
 * [Nerea Ortín Asensio](https://github.com/nereaortin)
 * [Alvaro Torres de Miguel](https://github.com/elyoyas)
 * [Marta Rey](https://github.com/mreyp)
-* [Daniel Real Sánchez](https://github.com/DaniRS)
+* [Daniel Real Sánchez](https://github.com/DaniRS4)
 * [Néstor Estévez San Martín](https://github.com/Nestorrrr)
 * [Noelia Garcia Acebes](https://github.com/ngarciaa)
+* [Jose Pinzón](https://github.com/josee-pp)
 * [](https://github.com/)
-
-
-
 
 # Teacher
 

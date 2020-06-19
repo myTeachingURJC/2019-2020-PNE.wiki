@@ -30,7 +30,7 @@
 * [Victoria Anguix López](https://github.com/vanguix)
 * [Alba Osorio Míguez](https://github.com/albiosorio23)
 * [Viktoriya Bohach](https://github.com/vitas19)
-* [Lydia Alba Herrera Gálvez](https://github.com/albaherrera)
+* [Lydia Alba Herrera Gálvez](https://github.com/lydiafg)
 * [Ana Cojocaru](https://github.com/anacrj)
 * [Christina Ingelmo Olivares](https://github.com/cingelmo)
 * [Juliana Sanmiguel González](https://github.com/juliana1701)
